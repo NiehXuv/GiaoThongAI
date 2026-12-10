@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hiệu chuẩn đa giác Google Maps</title>
+    <link rel="stylesheet" href="calibrate.css">
+  </head>
+  <body>
+    <header>
+      <h1>Hiệu chuẩn đa giác</h1>
+      <p>Nhấp lần lượt vào đúng vị trí của từng đỉnh trên ảnh bản đồ.</p>
+      <p id="status" role="status" aria-live="polite"></p>
+      <button id="reset" type="button" class="secondary">Chọn lại điểm</button>
+      <button id="save" type="button" disabled>Lưu hiệu chuẩn</button>
+    </header>
+    <div id="image-wrap"><img id="map-image" alt="Ảnh chụp tab Google Maps"></div>
+    <script src="calibrate.js"></script>
+  </body>
+</html>

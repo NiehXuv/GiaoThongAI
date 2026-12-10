@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<nodes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.20" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/nodes_file.xsd">
+    <location netOffset="-683913.72,-1191127.28" convBoundary="1384.87,568.75,2228.91,1400.42" origBoundary="106.694693,10.775744,106.702452,10.783220" projParameter="+proj=utm +zone=48 +ellps=WGS84 +datum=WGS84 +units=m +no_defs" />
+
+    <node id="C1" x="1413.27" y="992.56" type="traffic_light" tl="C1" />
+    <node id="C1a" x="1384.87" y="1020.73" type="dead_end" />
+    <node id="C1b" x="1385.58" y="963.70" type="dead_end" />
+    <node id="J0" x="2163.67" y="1334.98" type="priority" />
+    <node id="J1" x="2228.91" y="928.77" type="traffic_light" tl="J1" />
+    <node id="J10" x="1934.07" y="990.64" type="priority" />
+    <node id="J11" x="1831.23" y="995.44" type="priority" />
+    <node id="J12" x="1968.78" y="959.36" type="priority" />
+    <node id="J13" x="1682.17" y="938.78" type="traffic_light" tl="J13" />
+    <node id="J14" x="1890.97" y="941.79" type="priority" />
+    <node id="J15" x="1947.89" y="936.92" type="priority" />
+    <node id="J16" x="1563.94" y="945.64" type="priority" />
+    <node id="J17" x="1850.01" y="1270.48" type="priority" />
+    <node id="J18" x="1925.01" y="911.12" type="priority" />
+    <node id="J19" x="1737.26" y="889.07" type="priority" />
+    <node id="J20" x="1515.61" y="891.05" type="traffic_light" tl="J20" />
+    <node id="J21" x="1584.46" y="828.49" type="traffic_light" tl="J21" />
+    <node id="J22" x="1830.74" y="804.34" type="traffic_light" tl="J22" />
+    <node id="J23" x="1639.42" y="778.46" type="priority" />
+    <node id="J24" x="1732.96" y="693.59" type="traffic_light" tl="J24" />
+    <node id="J25" x="1629.32" y="1221.19" type="traffic_light" tl="J25" />
+    <node id="J26" x="1920.20" y="1207.13" type="traffic_light" tl="J26" />
+    <node id="J27" x="1977.96" y="1155.16" type="traffic_light" tl="J27" />
+    <node id="J28" x="1727.82" y="1132.00" type="traffic_light" tl="J28" />
+    <node id="J29" x="1829.43" y="1104.60" type="traffic_light" tl="J29" />
+    <node id="J3" x="2098.73" y="800.15" type="priority" />
+    <node id="J30" x="1513.96" y="1090.39" type="traffic_light" tl="J30" />
+    <node id="J31" x="2069.33" y="1072.78" type="traffic_light" tl="J31" />
+    <node id="J4" x="1954.97" y="691.72" type="dead_end" />
+    <node id="J5" x="1870.91" y="568.75" type="dead_end" />
+    <node id="J6" x="1751.57" y="1359.81" type="traffic_light" tl="J6" />
+    <node id="J7" x="1887.28" y="1052.39" type="priority" />
+    <node id="J8" x="1776.44" y="1044.99" type="traffic_light" tl="J8" />
+    <node id="J9" x="1612.74" y="1001.26" type="traffic_light" tl="J9" />
+    <node id="K0" x="2095.93" y="1400.42" type="traffic_light" tl="K0" />
+    <node id="J6_b312" x="1677.52" y="1427.01" type="dead_end" /><node id="J6_b41" x="1817.71" y="1434.81" type="dead_end" /><node id="J1_b132" x="2303.15" y="861.77" type="dead_end" /><node id="K0_b42" x="2163.20" y="1474.41" type="dead_end" /><node id="J31_b41" x="2135.67" y="1147.61" type="dead_end" /></nodes>

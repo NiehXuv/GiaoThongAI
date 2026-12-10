@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Google Maps Traffic Capture</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main>
+      <h1>Google Maps Traffic Capture</h1>
+      <label for="polygon">Tọa độ đa giác (mỗi dòng: vĩ độ, kinh độ)</label>
+      <textarea id="polygon" rows="6" spellcheck="false"></textarea>
+      <label for="interval">Chu kỳ chụp (phút)</label>
+      <input id="interval" type="number" min="1" max="1440" step="1" value="5" required>
+      <label class="check"><input id="refresh" type="checkbox" checked> Tải lại trang trước mỗi lần chụp (khuyên dùng)</label>
+      <label for="refresh-wait">Đợi lớp giao thông hiện sau khi tải lại (giây, 5–25)</label>
+      <input id="refresh-wait" type="number" min="5" max="25" step="1" value="15" required>
+      <button id="calibrate" type="button" class="secondary">Hiệu chuẩn trên tab Maps hiện tại</button>
+      <button id="start" type="button">Bắt đầu chụp tab nền</button>
+      <button id="capture-now" type="button" class="secondary">Chụp ngay</button>
+      <button id="stop" type="button" class="danger">Dừng</button>
+      <p id="status" role="status" aria-live="polite"></p>
+      <p class="hint">Sau khi bắt đầu, có thể chuyển sang tab hoặc ứng dụng khác. Giữ Cốc Cốc mở và không đóng tab Maps đang chụp. Tab Maps chạy nền không tự cập nhật màu giao thông, vì vậy tiện ích tải lại trang và đợi trước mỗi lần chụp định kỳ.</p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

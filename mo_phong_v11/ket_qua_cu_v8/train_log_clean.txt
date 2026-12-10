@@ -1,0 +1,64 @@
+[val] fixed=43.0  maxpressure=22.8
+ep   1 eps=0.99 buf=1198 loss=0.0273 train_timeloss=62.8 sw=416 t=26s
+ep   2 eps=0.98 buf=2367 loss=0.0197 train_timeloss=62.5 sw=429 t=45s
+ep   3 eps=0.97 buf=3578 loss=0.0208 train_timeloss=51.1 sw=408 t=72s
+ep   4 eps=0.96 buf=4745 loss=0.0232 train_timeloss=69.5 sw=436 t=94s
+ep   5 eps=0.94 buf=5909 loss=0.0308 train_timeloss=45.2 sw=434 t=121s
+ep   6 eps=0.93 buf=7100 loss=0.0288 train_timeloss=47.1 sw=420 t=146s
+ep   7 eps=0.92 buf=8286 loss=0.0269 train_timeloss=37.7 sw=422 t=173s
+ep   8 eps=0.91 buf=9433 loss=0.0240 train_timeloss=37.3 sw=444 t=199s
+ep   9 eps=0.90 buf=10586 loss=0.0217 train_timeloss=32.3 sw=444 t=222s
+ep  10 eps=0.89 buf=11771 loss=0.0216 train_timeloss=52.1 sw=425 t=254s  | VAL rl=17.8 (fixed=43.0, mp=22.8)  *saved*
+ep  11 eps=0.88 buf=12921 loss=0.0237 train_timeloss=51.8 sw=445 t=309s
+ep  12 eps=0.87 buf=14066 loss=0.0237 train_timeloss=47.7 sw=446 t=340s
+ep  13 eps=0.86 buf=15225 loss=0.0255 train_timeloss=24.4 sw=435 t=362s
+ep  14 eps=0.84 buf=16417 loss=0.0245 train_timeloss=24.7 sw=420 t=387s
+ep  15 eps=0.83 buf=17602 loss=0.0241 train_timeloss=38.6 sw=423 t=414s
+ep  16 eps=0.82 buf=18760 loss=0.0225 train_timeloss=34.3 sw=439 t=441s
+ep  17 eps=0.81 buf=19944 loss=0.0209 train_timeloss=37.9 sw=424 t=465s
+ep  18 eps=0.80 buf=21129 loss=0.0192 train_timeloss=44.0 sw=427 t=490s
+ep  19 eps=0.79 buf=22363 loss=0.0204 train_timeloss=43.2 sw=396 t=514s
+ep  20 eps=0.78 buf=23573 loss=0.0207 train_timeloss=38.1 sw=412 t=538s  | VAL rl=17.8 (fixed=43.0, mp=22.8)  *saved*
+ep  21 eps=0.77 buf=24729 loss=0.0206 train_timeloss=74.9 sw=441 t=593s
+ep  22 eps=0.76 buf=25876 loss=0.0224 train_timeloss=50.2 sw=444 t=627s
+ep  23 eps=0.74 buf=27036 loss=0.0240 train_timeloss=25.6 sw=438 t=652s
+ep  24 eps=0.73 buf=28225 loss=0.0222 train_timeloss=35.8 sw=422 t=679s
+ep  25 eps=0.72 buf=29532 loss=0.0210 train_timeloss=23.7 sw=351 t=703s
+ep  26 eps=0.71 buf=30697 loss=0.0217 train_timeloss=26.4 sw=433 t=730s
+ep  27 eps=0.70 buf=31854 loss=0.0207 train_timeloss=36.9 sw=440 t=755s
+ep  28 eps=0.69 buf=33068 loss=0.0216 train_timeloss=34.6 sw=406 t=776s
+ep  29 eps=0.68 buf=34344 loss=0.0218 train_timeloss=55.4 sw=370 t=799s
+ep  30 eps=0.67 buf=35567 loss=0.0207 train_timeloss=24.9 sw=401 t=818s  | VAL rl=19.1 (fixed=43.0, mp=22.8)
+ep  31 eps=0.66 buf=36830 loss=0.0209 train_timeloss=27.1 sw=377 t=875s
+ep  32 eps=0.64 buf=38060 loss=0.0208 train_timeloss=28.9 sw=400 t=902s
+ep  33 eps=0.63 buf=39278 loss=0.0203 train_timeloss=19.8 sw=404 t=922s
+ep  34 eps=0.62 buf=40624 loss=0.0201 train_timeloss=15.3 sw=330 t=944s
+ep  35 eps=0.61 buf=41900 loss=0.0201 train_timeloss=22.3 sw=369 t=971s
+ep  36 eps=0.60 buf=43125 loss=0.0188 train_timeloss=17.6 sw=399 t=994s
+ep  37 eps=0.59 buf=44373 loss=0.0171 train_timeloss=20.2 sw=385 t=1020s
+ep  38 eps=0.58 buf=45577 loss=0.0173 train_timeloss=23.2 sw=413 t=1046s
+ep  39 eps=0.57 buf=46792 loss=0.0154 train_timeloss=16.5 sw=407 t=1071s
+ep  40 eps=0.56 buf=47952 loss=0.0155 train_timeloss=18.9 sw=436 t=1094s  | VAL rl=17.2 (fixed=43.0, mp=22.8)  *saved*
+ep  41 eps=0.54 buf=49151 loss=0.0153 train_timeloss=42.9 sw=416 t=1144s
+ep  42 eps=0.53 buf=50438 loss=0.0157 train_timeloss=17.3 sw=364 t=1168s
+ep  43 eps=0.52 buf=51590 loss=0.0156 train_timeloss=21.3 sw=442 t=1197s
+ep  44 eps=0.51 buf=52808 loss=0.0144 train_timeloss=18.8 sw=403 t=1221s
+ep  45 eps=0.50 buf=54116 loss=0.0146 train_timeloss=23.4 sw=354 t=1248s
+ep  46 eps=0.49 buf=55375 loss=0.0142 train_timeloss=15.7 sw=381 t=1268s
+ep  47 eps=0.48 buf=56601 loss=0.0146 train_timeloss=27.4 sw=401 t=1295s
+ep  48 eps=0.47 buf=58034 loss=0.0135 train_timeloss=21.3 sw=281 t=1315s
+ep  49 eps=0.46 buf=59380 loss=0.0148 train_timeloss=38.9 sw=330 t=1345s
+ep  50 eps=0.44 buf=60752 loss=0.0164 train_timeloss=18.7 sw=314 t=1370s  | VAL rl=17.4 (fixed=43.0, mp=22.8)
+ep  51 eps=0.43 buf=62107 loss=0.0152 train_timeloss=34.7 sw=323 t=1419s
+ep  52 eps=0.42 buf=63325 loss=0.0142 train_timeloss=19.3 sw=404 t=1441s
+ep  53 eps=0.41 buf=64692 loss=0.0143 train_timeloss=21.9 sw=320 t=1466s
+ep  54 eps=0.40 buf=66014 loss=0.0140 train_timeloss=22.5 sw=343 t=1486s
+ep  55 eps=0.39 buf=67229 loss=0.0135 train_timeloss=45.7 sw=409 t=1514s
+ep  56 eps=0.38 buf=68460 loss=0.0143 train_timeloss=29.9 sw=397 t=1541s
+ep  57 eps=0.37 buf=69694 loss=0.0142 train_timeloss=27.1 sw=397 t=1572s
+ep  58 eps=0.36 buf=70837 loss=0.0140 train_timeloss=16.9 sw=447 t=1597s
+ep  59 eps=0.34 buf=72069 loss=0.0123 train_timeloss=14.3 sw=398 t=1618s
+ep  60 eps=0.33 buf=73259 loss=0.0128 train_timeloss=17.1 sw=420 t=1637s  | VAL rl=17.8 (fixed=43.0, mp=22.8)
+ep  61 eps=0.32 buf=74573 loss=0.0127 train_timeloss=29.8 sw=346 t=1689s
+Error: tcpip::Socket::recvAndCheck @ recv: Connection reset by peer
+Quitting (on error).

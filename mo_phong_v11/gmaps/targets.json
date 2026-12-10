@@ -1,0 +1,711 @@
+{
+ "meta": {
+  "source": [
+   "/home/claude/v11/mo_phong_v11/gmaps/traffic_by_capture_17-19_11_zoom17.25.csv"
+  ],
+  "imported": "2026-12-03T01:27:49",
+  "n_captures": 264,
+  "n_frames": 30,
+  "frozen_share": 0.886,
+  "filter_stats": {
+   "fresh": 0,
+   "stale_flagged": 0,
+   "identical_dropped": 234,
+   "no_json": 264
+  },
+  "first": "2026-11-17T20:55:34",
+  "last": "2026-11-19T20:30:49",
+  "frames_by_period": {
+   "weekday|afternoon": [
+    "18/11 15:41",
+    "19/11 15:46",
+    "19/11 15:48",
+    "19/11 15:52",
+    "19/11 15:58",
+    "19/11 16:53"
+   ],
+   "weekday|dusk": [
+    "18/11 17:19",
+    "18/11 17:24",
+    "19/11 17:53",
+    "19/11 18:02"
+   ],
+   "weekday|midnight": [
+    "17/11 23:01",
+    "17/11 23:01",
+    "17/11 23:01",
+    "17/11 23:22",
+    "18/11 23:22"
+   ],
+   "weekday|morning": [
+    "19/11 09:56"
+   ],
+   "weekday|night": [
+    "17/11 20:55",
+    "17/11 21:00",
+    "17/11 21:04",
+    "17/11 21:06",
+    "17/11 21:16",
+    "17/11 21:26",
+    "17/11 21:46",
+    "17/11 22:41",
+    "19/11 20:25",
+    "19/11 20:30"
+   ],
+   "weekday|noon": [
+    "18/11 13:06",
+    "18/11 13:11",
+    "19/11 12:51",
+    "19/11 13:21"
+   ]
+  },
+  "min_frames": 2,
+  "min_coverage": 3.0
+ },
+ "targets": {
+  "weekday": {
+   "night": {
+    "Alexandre - làn phía dưới-phải ảnh": {
+     "score": 1.32,
+     "n": 10,
+     "sd": 0.079
+    },
+    "Alexandre - làn phía trên-trái ảnh": {
+     "score": 1.033,
+     "n": 10,
+     "sd": 0.103
+    },
+    "Hai Bà Trưng - làn phía dưới-trái ảnh": {
+     "score": 1.52,
+     "n": 10,
+     "sd": 0.421
+    },
+    "Hai Bà Trưng - làn phía trên-phải ảnh": {
+     "score": 1.355,
+     "n": 10,
+     "sd": 0.134
+    },
+    "Hàn Thuyên": {
+     "score": 1.311,
+     "n": 10,
+     "sd": 0.254
+    },
+    "Lê Duẩn 1 - làn phía dưới-phải ảnh": {
+     "score": 1.294,
+     "n": 10,
+     "sd": 0.094
+    },
+    "Lê Duẩn 1 - làn phía trên-trái ảnh": {
+     "score": 1.303,
+     "n": 10,
+     "sd": 0.213
+    },
+    "Lê Duẩn 2 - làn phía dưới-phải ảnh": {
+     "score": 1.212,
+     "n": 10,
+     "sd": 0.036
+    },
+    "Lê Duẩn 2 - làn phía trên-trái ảnh": {
+     "score": 1.314,
+     "n": 10,
+     "sd": 0.124
+    },
+    "Lý Tự Trọng": {
+     "score": 1.566,
+     "n": 10,
+     "sd": 0.189
+    },
+    "Nam Kỳ Khởi Nghĩa": {
+     "score": 1.442,
+     "n": 10,
+     "sd": 0.385
+    },
+    "Nguyễn Du": {
+     "score": 1.61,
+     "n": 10,
+     "sd": 0.181
+    },
+    "Nguyễn Thị Minh Khai - làn phía dưới-phải ảnh": {
+     "score": 1.206,
+     "n": 10,
+     "sd": 0.059
+    },
+    "Nguyễn Thị Minh Khai - làn phía trên-trái ảnh": {
+     "score": 1.367,
+     "n": 10,
+     "sd": 0.148
+    },
+    "Nguyễn Văn Chiêm - làn phía dưới ảnh": {
+     "score": 1.0,
+     "n": 9,
+     "sd": 0.0
+    },
+    "Nguyễn Văn Chiêm - làn phía trên ảnh": {
+     "score": 1.0,
+     "n": 9,
+     "sd": 0.0
+    },
+    "Paris 1": {
+     "score": 1.0,
+     "n": 10,
+     "sd": 0.0
+    },
+    "Paris 2": {
+     "score": 1.249,
+     "n": 10,
+     "sd": 0.192
+    },
+    "Phạm Ngọc Thạch": {
+     "score": 1.493,
+     "n": 10,
+     "sd": 0.02
+    },
+    "Phạm Ngọc Thạch 2": {
+     "score": 1.4,
+     "n": 10,
+     "sd": 0.516
+    },
+    "Platauer": {
+     "score": 1.253,
+     "n": 10,
+     "sd": 0.082
+    }
+   },
+   "midnight": {
+    "Alexandre - làn phía dưới-phải ảnh": {
+     "score": 1.312,
+     "n": 4,
+     "sd": 0.282
+    },
+    "Alexandre - làn phía trên-trái ảnh": {
+     "score": 1.0,
+     "n": 4,
+     "sd": 0.0
+    },
+    "Hai Bà Trưng - làn phía dưới-trái ảnh": {
+     "score": 1.219,
+     "n": 5,
+     "sd": 0.119
+    },
+    "Hai Bà Trưng - làn phía trên-phải ảnh": {
+     "score": 1.334,
+     "n": 5,
+     "sd": 0.095
+    },
+    "Hàn Thuyên": {
+     "score": 1.0,
+     "n": 4,
+     "sd": 0.0
+    },
+    "Lê Duẩn 1 - làn phía dưới-phải ảnh": {
+     "score": 1.233,
+     "n": 5,
+     "sd": 0.05
+    },
+    "Lê Duẩn 1 - làn phía trên-trái ảnh": {
+     "score": 1.17,
+     "n": 5,
+     "sd": 0.095
+    },
+    "Lê Duẩn 2 - làn phía dưới-phải ảnh": {
+     "score": 1.225,
+     "n": 5,
+     "sd": 0.028
+    },
+    "Lê Duẩn 2 - làn phía trên-trái ảnh": {
+     "score": 1.228,
+     "n": 5,
+     "sd": 0.083
+    },
+    "Lý Tự Trọng": {
+     "score": 1.233,
+     "n": 5,
+     "sd": 0.047
+    },
+    "Nam Kỳ Khởi Nghĩa": {
+     "score": 1.235,
+     "n": 5,
+     "sd": 0.031
+    },
+    "Nguyễn Du": {
+     "score": 1.24,
+     "n": 5,
+     "sd": 0.047
+    },
+    "Nguyễn Thị Minh Khai - làn phía dưới-phải ảnh": {
+     "score": 1.125,
+     "n": 4,
+     "sd": 0.039
+    },
+    "Nguyễn Thị Minh Khai - làn phía trên-trái ảnh": {
+     "score": 1.104,
+     "n": 4,
+     "sd": 0.031
+    },
+    "Nguyễn Văn Chiêm - làn phía dưới ảnh": {
+     "score": 1.166,
+     "n": 4,
+     "sd": 0.114
+    },
+    "Nguyễn Văn Chiêm - làn phía trên ảnh": {
+     "score": 1.75,
+     "n": 4,
+     "sd": 0.5
+    },
+    "Paris 1": {
+     "score": 1.0,
+     "n": 5,
+     "sd": 0.0
+    },
+    "Paris 2": {
+     "score": 1.139,
+     "n": 4,
+     "sd": 0.0
+    },
+    "Phạm Ngọc Thạch": {
+     "score": 1.499,
+     "n": 5,
+     "sd": 0.063
+    },
+    "Phạm Ngọc Thạch 2": {
+     "score": 1.0,
+     "n": 5,
+     "sd": 0.0
+    },
+    "Platauer": {
+     "score": 1.123,
+     "n": 5,
+     "sd": 0.131
+    }
+   },
+   "noon": {
+    "Alexandre - làn phía dưới-phải ảnh": {
+     "score": 1.585,
+     "n": 4,
+     "sd": 0.281
+    },
+    "Alexandre - làn phía trên-trái ảnh": {
+     "score": 1.055,
+     "n": 4,
+     "sd": 0.072
+    },
+    "Hai Bà Trưng - làn phía dưới-trái ảnh": {
+     "score": 2.643,
+     "n": 4,
+     "sd": 0.487
+    },
+    "Hai Bà Trưng - làn phía trên-phải ảnh": {
+     "score": 2.046,
+     "n": 4,
+     "sd": 0.336
+    },
+    "Hàn Thuyên": {
+     "score": 1.598,
+     "n": 4,
+     "sd": 0.291
+    },
+    "Lê Duẩn 1 - làn phía dưới-phải ảnh": {
+     "score": 1.649,
+     "n": 4,
+     "sd": 0.111
+    },
+    "Lê Duẩn 1 - làn phía trên-trái ảnh": {
+     "score": 1.894,
+     "n": 4,
+     "sd": 0.02
+    },
+    "Lê Duẩn 2 - làn phía dưới-phải ảnh": {
+     "score": 1.55,
+     "n": 4,
+     "sd": 0.182
+    },
+    "Lê Duẩn 2 - làn phía trên-trái ảnh": {
+     "score": 1.774,
+     "n": 4,
+     "sd": 0.173
+    },
+    "Lý Tự Trọng": {
+     "score": 2.51,
+     "n": 4,
+     "sd": 0.194
+    },
+    "Nam Kỳ Khởi Nghĩa": {
+     "score": 2.148,
+     "n": 4,
+     "sd": 0.483
+    },
+    "Nguyễn Du": {
+     "score": 2.182,
+     "n": 4,
+     "sd": 0.047
+    },
+    "Nguyễn Thị Minh Khai - làn phía dưới-phải ảnh": {
+     "score": 2.065,
+     "n": 4,
+     "sd": 0.629
+    },
+    "Nguyễn Thị Minh Khai - làn phía trên-trái ảnh": {
+     "score": 2.192,
+     "n": 4,
+     "sd": 0.881
+    },
+    "Nguyễn Văn Chiêm - làn phía dưới ảnh": {
+     "score": 1.987,
+     "n": 4,
+     "sd": 0.992
+    },
+    "Nguyễn Văn Chiêm - làn phía trên ảnh": {
+     "score": 1.411,
+     "n": 4,
+     "sd": 0.518
+    },
+    "Paris 1": {
+     "score": 1.181,
+     "n": 4,
+     "sd": 0.21
+    },
+    "Paris 2": {
+     "score": 1.343,
+     "n": 4,
+     "sd": 0.183
+    },
+    "Phạm Ngọc Thạch": {
+     "score": 1.957,
+     "n": 4,
+     "sd": 0.258
+    },
+    "Phạm Ngọc Thạch 2": {
+     "score": 2.5,
+     "n": 4,
+     "sd": 1.0
+    },
+    "Platauer": {
+     "score": 1.767,
+     "n": 4,
+     "sd": 0.417
+    }
+   },
+   "afternoon": {
+    "Alexandre - làn phía dưới-phải ảnh": {
+     "score": 1.48,
+     "n": 6,
+     "sd": 0.251
+    },
+    "Alexandre - làn phía trên-trái ảnh": {
+     "score": 1.079,
+     "n": 6,
+     "sd": 0.078
+    },
+    "Hai Bà Trưng - làn phía dưới-trái ảnh": {
+     "score": 2.639,
+     "n": 6,
+     "sd": 0.602
+    },
+    "Hai Bà Trưng - làn phía trên-phải ảnh": {
+     "score": 3.183,
+     "n": 6,
+     "sd": 0.621
+    },
+    "Hàn Thuyên": {
+     "score": 1.542,
+     "n": 6,
+     "sd": 0.348
+    },
+    "Lê Duẩn 1 - làn phía dưới-phải ảnh": {
+     "score": 1.723,
+     "n": 6,
+     "sd": 0.336
+    },
+    "Lê Duẩn 1 - làn phía trên-trái ảnh": {
+     "score": 1.589,
+     "n": 6,
+     "sd": 0.314
+    },
+    "Lê Duẩn 2 - làn phía dưới-phải ảnh": {
+     "score": 1.703,
+     "n": 6,
+     "sd": 0.153
+    },
+    "Lê Duẩn 2 - làn phía trên-trái ảnh": {
+     "score": 2.671,
+     "n": 6,
+     "sd": 0.58
+    },
+    "Lý Tự Trọng": {
+     "score": 2.401,
+     "n": 6,
+     "sd": 0.232
+    },
+    "Nam Kỳ Khởi Nghĩa": {
+     "score": 1.574,
+     "n": 6,
+     "sd": 0.149
+    },
+    "Nguyễn Du": {
+     "score": 2.369,
+     "n": 6,
+     "sd": 0.298
+    },
+    "Nguyễn Thị Minh Khai - làn phía dưới-phải ảnh": {
+     "score": 1.865,
+     "n": 6,
+     "sd": 0.691
+    },
+    "Nguyễn Thị Minh Khai - làn phía trên-trái ảnh": {
+     "score": 2.091,
+     "n": 6,
+     "sd": 0.861
+    },
+    "Nguyễn Văn Chiêm - làn phía dưới ảnh": {
+     "score": 1.679,
+     "n": 6,
+     "sd": 0.383
+    },
+    "Nguyễn Văn Chiêm - làn phía trên ảnh": {
+     "score": 1.268,
+     "n": 6,
+     "sd": 0.312
+    },
+    "Paris 1": {
+     "score": 1.745,
+     "n": 6,
+     "sd": 0.467
+    },
+    "Paris 2": {
+     "score": 1.271,
+     "n": 6,
+     "sd": 0.195
+    },
+    "Phạm Ngọc Thạch": {
+     "score": 1.946,
+     "n": 6,
+     "sd": 0.172
+    },
+    "Phạm Ngọc Thạch 2": {
+     "score": 3.667,
+     "n": 6,
+     "sd": 0.816
+    },
+    "Platauer": {
+     "score": 1.612,
+     "n": 6,
+     "sd": 0.167
+    }
+   },
+   "dusk": {
+    "Alexandre - làn phía dưới-phải ảnh": {
+     "score": 2.786,
+     "n": 4,
+     "sd": 0.69
+    },
+    "Alexandre - làn phía trên-trái ảnh": {
+     "score": 1.651,
+     "n": 4,
+     "sd": 0.479
+    },
+    "Hai Bà Trưng - làn phía dưới-trái ảnh": {
+     "score": 3.201,
+     "n": 4,
+     "sd": 0.357
+    },
+    "Hai Bà Trưng - làn phía trên-phải ảnh": {
+     "score": 3.001,
+     "n": 4,
+     "sd": 0.266
+    },
+    "Hàn Thuyên": {
+     "score": 1.396,
+     "n": 4,
+     "sd": 0.075
+    },
+    "Lê Duẩn 1 - làn phía dưới-phải ảnh": {
+     "score": 2.667,
+     "n": 4,
+     "sd": 0.47
+    },
+    "Lê Duẩn 1 - làn phía trên-trái ảnh": {
+     "score": 2.391,
+     "n": 4,
+     "sd": 0.408
+    },
+    "Lê Duẩn 2 - làn phía dưới-phải ảnh": {
+     "score": 1.979,
+     "n": 4,
+     "sd": 0.375
+    },
+    "Lê Duẩn 2 - làn phía trên-trái ảnh": {
+     "score": 2.743,
+     "n": 4,
+     "sd": 0.274
+    },
+    "Lý Tự Trọng": {
+     "score": 2.468,
+     "n": 4,
+     "sd": 0.095
+    },
+    "Nam Kỳ Khởi Nghĩa": {
+     "score": 2.462,
+     "n": 4,
+     "sd": 0.987
+    },
+    "Nguyễn Du": {
+     "score": 2.481,
+     "n": 4,
+     "sd": 0.077
+    },
+    "Nguyễn Thị Minh Khai - làn phía dưới-phải ảnh": {
+     "score": 3.397,
+     "n": 4,
+     "sd": 0.267
+    },
+    "Nguyễn Thị Minh Khai - làn phía trên-trái ảnh": {
+     "score": 3.819,
+     "n": 4,
+     "sd": 0.056
+    },
+    "Nguyễn Văn Chiêm - làn phía dưới ảnh": {
+     "score": 2.063,
+     "n": 4,
+     "sd": 0.909
+    },
+    "Nguyễn Văn Chiêm - làn phía trên ảnh": {
+     "score": 1.823,
+     "n": 4,
+     "sd": 0.292
+    },
+    "Paris 1": {
+     "score": 1.566,
+     "n": 4,
+     "sd": 0.211
+    },
+    "Paris 2": {
+     "score": 1.214,
+     "n": 4,
+     "sd": 0.145
+    },
+    "Phạm Ngọc Thạch": {
+     "score": 2.581,
+     "n": 4,
+     "sd": 0.465
+    },
+    "Phạm Ngọc Thạch 2": {
+     "score": 3.0,
+     "n": 4,
+     "sd": 1.155
+    },
+    "Platauer": {
+     "score": 2.753,
+     "n": 4,
+     "sd": 0.313
+    }
+   },
+   "morning": {
+    "Alexandre - làn phía dưới-phải ảnh": {
+     "score": 3.505,
+     "n": 1,
+     "sd": 0.0
+    },
+    "Alexandre - làn phía trên-trái ảnh": {
+     "score": 1.386,
+     "n": 1,
+     "sd": 0.0
+    },
+    "Hai Bà Trưng - làn phía dưới-trái ảnh": {
+     "score": 3.917,
+     "n": 1,
+     "sd": 0.0
+    },
+    "Hai Bà Trưng - làn phía trên-phải ảnh": {
+     "score": 3.555,
+     "n": 1,
+     "sd": 0.0
+    },
+    "Hàn Thuyên": {
+     "score": 1.877,
+     "n": 1,
+     "sd": 0.0
+    },
+    "Lê Duẩn 1 - làn phía dưới-phải ảnh": {
+     "score": 2.182,
+     "n": 1,
+     "sd": 0.0
+    },
+    "Lê Duẩn 1 - làn phía trên-trái ảnh": {
+     "score": 1.786,
+     "n": 1,
+     "sd": 0.0
+    },
+    "Lê Duẩn 2 - làn phía dưới-phải ảnh": {
+     "score": 2.615,
+     "n": 1,
+     "sd": 0.0
+    },
+    "Lê Duẩn 2 - làn phía trên-trái ảnh": {
+     "score": 3.103,
+     "n": 1,
+     "sd": 0.0
+    },
+    "Lý Tự Trọng": {
+     "score": 2.165,
+     "n": 1,
+     "sd": 0.0
+    },
+    "Nam Kỳ Khởi Nghĩa": {
+     "score": 2.468,
+     "n": 1,
+     "sd": 0.0
+    },
+    "Nguyễn Du": {
+     "score": 2.535,
+     "n": 1,
+     "sd": 0.0
+    },
+    "Nguyễn Thị Minh Khai - làn phía dưới-phải ảnh": {
+     "score": 1.737,
+     "n": 1,
+     "sd": 0.0
+    },
+    "Nguyễn Thị Minh Khai - làn phía trên-trái ảnh": {
+     "score": 1.842,
+     "n": 1,
+     "sd": 0.0
+    },
+    "Nguyễn Văn Chiêm - làn phía dưới ảnh": {
+     "score": 2.899,
+     "n": 1,
+     "sd": 0.0
+    },
+    "Nguyễn Văn Chiêm - làn phía trên ảnh": {
+     "score": 1.81,
+     "n": 1,
+     "sd": 0.0
+    },
+    "Paris 1": {
+     "score": 1.363,
+     "n": 1,
+     "sd": 0.0
+    },
+    "Paris 2": {
+     "score": 1.578,
+     "n": 1,
+     "sd": 0.0
+    },
+    "Phạm Ngọc Thạch": {
+     "score": 3.339,
+     "n": 1,
+     "sd": 0.0
+    },
+    "Phạm Ngọc Thạch 2": {
+     "score": 2.0,
+     "n": 1,
+     "sd": 0.0
+    },
+    "Platauer": {
+     "score": 1.479,
+     "n": 1,
+     "sd": 0.0
+    }
+   }
+  }
+ }
+}

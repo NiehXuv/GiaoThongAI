@@ -1,0 +1,35 @@
+﻿camera,name,zone,time,vehicles,motorcycle,car,bus_truck,pcu,occupancy,pcu_per_km
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,,2026-11-17T19:29:24,2,0,2,0,2.0,0.0941,
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,-E14a,2026-11-17T19:29:24,1,0,1,0,1.0,0.248,24.4
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,-E14s1,2026-11-17T19:29:24,0,0,0,0,0,0.0,0.0
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,,2026-11-17T19:29:25,10,0,9,1,11.5,0.1375,
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,-E14s2,2026-11-17T19:29:25,0,0,0,0,0,0.0,0.0
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,,2026-11-17T19:29:25,4,0,4,0,4.0,0.1508,
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,E5,2026-11-17T19:29:25,0,0,0,0,0,0.0,0.0
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,,2026-11-17T19:29:25,1,0,0,1,2.5,0.0476,
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,-E2,2026-11-17T19:29:25,0,0,0,0,0,0.0,0.0
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,,2026-11-17T19:29:25,7,3,4,0,4.9,0.1352,
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,-E1,2026-11-17T19:29:25,1,0,1,0,1.0,0.1263,8.3
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,,2026-11-17T19:29:25,14,10,4,0,7.0,0.1553,
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,E0_1,2026-11-17T19:29:25,2,2,0,0,0.6,0.0742,4.8
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,-E0_1,2026-11-17T19:29:25,4,3,1,0,1.9,0.1387,16.1
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,,2026-11-17T19:29:31,5,3,0,2,5.9,0.0322,
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,-E0_1,2026-11-17T19:29:31,3,3,0,0,0.9,0.0496,64.3
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,E0_1,2026-11-17T19:29:31,0,0,0,0,0,0.0,0.0
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,,2026-11-17T19:29:31,18,4,12,2,18.2,0.1487,
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,Enew,2026-11-17T19:29:31,6,0,5,1,7.5,0.1575,78.1
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,-Enew,2026-11-17T19:29:31,8,4,4,0,5.2,0.1892,55.3
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,,2026-11-17T19:29:31,3,1,2,0,2.3,0.0104,
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,E22,2026-11-17T19:29:31,0,0,0,0,0,0.0,0.0
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,J13,2026-11-17T19:29:31,1,1,0,0,0.3,0.0034,
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,,2026-11-17T19:29:32,2,0,2,0,2.0,0.0077,
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,E43,2026-11-17T19:29:32,0,0,0,0,0,0.0,0.0
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,,2026-11-17T19:29:32,3,0,3,0,3.0,0.1265,
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,,2026-11-17T19:29:32,13,6,7,0,8.8,0.4068,
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,J3,2026-11-17T19:29:32,12,5,7,0,8.5,0.7214,
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,,2026-11-17T19:29:32,4,2,2,0,2.6,0.1107,
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,E16,2026-11-17T19:29:32,0,0,0,0,0,0.0,0.0
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,,2026-11-17T19:29:32,4,0,4,0,4.0,0.2137,
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,,2026-11-17T19:29:32,7,5,2,0,3.5,0.039,
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,E27,2026-11-17T19:29:32,4,3,1,0,1.9,0.0252,82.6
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,E24,2026-11-17T19:29:32,0,0,0,0,0,0.0,0.0

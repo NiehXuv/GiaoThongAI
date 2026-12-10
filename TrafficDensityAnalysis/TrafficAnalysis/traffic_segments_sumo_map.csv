@@ -1,0 +1,22 @@
+region,candidate_edges,candidate_lanes,overlap_evidence,status
+Nam Kỳ Khởi Nghĩa,"-E40; E38; E28; -E38; -E28; -E32; E32; E14b","-E40_0; -E40_1; E38_0; E38_1; E28_0; E28_1; -E38_0; -E38_1; -E28_0; -E28_1; -E32_0; -E32_1; E32_0; E32_1; E14b_0; E14b_1","-E40 10% (27.0 px); E38 9% (24.9 px); E28 9% (23.9 px); -E38 9% (23.9 px); -E28 8% (22.9 px); -E32 16% (21.9 px); E32 15% (20.9 px); E14b 7% (18.9 px)",no-clear-match
+Nguyễn Thị Minh Khai - làn phía trên-trái ảnh,"E5; -E2","E5_0; E5_1; -E2_0; -E2_1","E5 57% (167.7 px); -E2 9% (28.9 px)",candidate-needs-visual-confirmation
+Nguyễn Thị Minh Khai - làn phía dưới-phải ảnh,"E14b; E5; -E6; E6","E14b_0; E14b_1; E5_0; E5_1; -E6_0; -E6_1; E6_0; E6_1","E14b 100% (254.4 px); E5 43% (127.7 px); -E6 7% (15.9 px); E6 7% (15.9 px)",candidate-needs-visual-confirmation
+Alexandre - làn phía trên-trái ảnh,"E11; -E11","E11_0; E11_1; -E11_0; -E11_1","E11 65% (190.4 px); -E11 35% (103.5 px)",candidate-needs-visual-confirmation
+Alexandre - làn phía dưới-phải ảnh,"-E11; E21; E32; E11; -E21","-E11_0; -E11_1; E21_0; E21_1; E32_0; E32_1; E11_0; E11_1; -E21_0; -E21_1","-E11 59% (172.5 px); E21 93% (125.7 px); E32 23% (31.9 px); E11 11% (31.0 px); -E21 13% (17.8 px)",candidate-needs-visual-confirmation
+Lê Duẩn 1 - làn phía trên-trái ảnh,,,,no-clear-match
+Lê Duẩn 1 - làn phía dưới-phải ảnh,,,,no-clear-match
+Lê Duẩn 2 - làn phía trên-trái ảnh,"-E0_1; -E7; E0_1","-E0_1_0; -E0_1_1; -E7_0; -E7_1; E0_1_0; E0_1_1","-E0_1 70% (318.7 px); -E7 68% (149.8 px); E0_1 25% (114.9 px)",candidate-needs-visual-confirmation
+Lê Duẩn 2 - làn phía dưới-phải ảnh,"E7; -E7","E7_0; E7_1; -E7_0; -E7_1","E7 83% (182.7 px); -E7 26% (57.9 px)",candidate-needs-visual-confirmation
+Hàn Thuyên,"E29; E20","E29_0; E29_1; E20_0; E20_1","E29 29% (29.7 px); E20 21% (20.7 px)",candidate-needs-visual-confirmation
+Nguyễn Du,"E17; -E31; E35; -E37; E27; -E30","E17_0; E17_1; -E31_0; -E31_1; E35_0; E35_1; -E37_0; -E37_1; E27_0; E27_1; -E30_0; -E30_1","E17 95% (234.1 px); -E31 100% (42.7 px); E35 17% (39.9 px); -E37 18% (35.7 px); E27 100% (35.1 px); -E30 42% (21.8 px)",candidate-needs-visual-confirmation
+Lý Tự Trọng,"E33; E41; -E33; E16","E33_0; E33_1; E41_0; E41_1; -E33_0; -E33_1; E16_0; E16_1","E33 7% (27.9 px); E41 9% (27.9 px); -E33 7% (27.9 px); E16 7% (27.0 px)",no-clear-match
+Hai Bà Trưng - làn phía trên-phải ảnh,"E9; -E9; -E16; -E8","E9_0; E9_1; -E9_0; -E9_1; -E16_0; -E16_1; -E8_0; -E8_1","E9 75% (156.7 px); -E9 69% (145.8 px); -E16 21% (82.9 px); -E8 63% (79.8 px)",candidate-needs-visual-confirmation
+Hai Bà Trưng - làn phía dưới-trái ảnh,"E16; -E16; E9","E16_0; E16_1; -E16_0; -E16_1; E9_0; E9_1","E16 60% (232.8 px); -E16 51% (196.8 px); E9 25% (53.6 px)",candidate-needs-visual-confirmation
+Phạm Ngọc Thạch,"-E6; -Enew; Enew; E6","-E6_0; -E6_1; -Enew_0; -Enew_1; Enew_0; Enew_1; E6_0; E6_1","-E6 70% (150.1 px); -Enew 49% (72.9 px); Enew 32% (46.9 px); E6 8% (18.0 px)",candidate-needs-visual-confirmation
+Platauer,"E15; -E19; E19; E26; -E26; E35","E15_0; E15_1; -E19_0; -E19_1; E19_0; E19_1; E26_0; E26_1; -E26_0; -E26_1; E35_0; E35_1","E15 58% (124.5 px); -E19 10% (24.0 px); E19 10% (24.0 px); E26 10% (23.9 px); -E26 10% (23.9 px); E35 9% (22.0 px)",candidate-needs-visual-confirmation
+Phạm Ngọc Thạch 2,-E33,-E33_0; -E33_1,"-E33 26% (95.7 px)",candidate-needs-visual-confirmation
+Paris 1,"E20; -E25; E25","E20_0; E20_1; -E25_0; -E25_1; E25_0; E25_1","E20 24% (23.6 px); -E25 17% (19.9 px); E25 17% (19.9 px)",candidate-needs-visual-confirmation
+Paris 2,"-E18; E24","-E18_0; -E18_1; E24_0; E24_1","-E18 45% (59.9 px); E24 78% (41.2 px)",candidate-needs-visual-confirmation
+Nguyễn Văn Chiêm - làn phía trên ảnh,-E4b,-E4b_0; -E4b_1,-E4b 30% (92.7 px),candidate-needs-visual-confirmation
+Nguyễn Văn Chiêm - làn phía dưới ảnh,"-E4b; E4b","-E4b_0; -E4b_1; E4b_0; E4b_1","-E4b 56% (169.5 px); E4b 50% (151.5 px)",candidate-needs-visual-confirmation

@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Google Maps Traffic Capture",
+  "version": "2.5.0",
+  "description": "Capture a Google Maps tab periodically in the background and mark a calibrated geographic polygon.",
+  "permissions": [
+    "activeTab",
+    "alarms",
+    "downloads",
+    "offscreen",
+    "storage",
+    "tabCapture",
+    "tabs"
+  ],
+  "background": {
+    "service_worker": "service_worker.js"
+  },
+  "action": {
+    "default_title": "Google Maps Traffic Capture",
+    "default_popup": "popup.html"
+  }
+}

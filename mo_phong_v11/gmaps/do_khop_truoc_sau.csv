@@ -1,0 +1,6 @@
+﻿day,period,period_vi,google_mean,sim_mean_before,sim_mean_after,gm_err_before,gm_err_after,gm_within05_before,gm_within05_after,n_segments,cam_err_before,cam_err_after,cam_within50_before,cam_within50_after,teleports_before,teleports_after,best_iter
+weekday,noon,trưa,1.83,1.68,1.68,0.503,0.503,11,11,20,0.685,0.685,8,8,0,0,0
+weekday,afternoon,chiều,1.93,1.79,1.79,0.653,0.653,9,9,20,0.476,0.476,6,6,1,1,0
+weekday,dusk,cao điểm chiều,2.45,1.65,1.65,0.873,0.873,6,6,20,0.942,0.942,4,4,1,1,0
+weekday,night,tối,1.28,1.31,1.27,0.212,0.191,19,19,20,0.522,0.535,9,9,0,0,5
+weekday,midnight,khuya,1.21,1.18,1.18,0.103,0.103,20,20,20,0.23,0.23,13,13,0,0,0

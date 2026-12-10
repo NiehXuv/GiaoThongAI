@@ -1,0 +1,88 @@
+{
+ "t_green": 0.95,
+ "t_jam": 0.1,
+ "err_fitted": 0.378,
+ "err_default": 0.459,
+ "by_period_fitted": {
+  "noon": 0.288,
+  "afternoon": 0.438,
+  "dusk": 0.74,
+  "night": 0.274,
+  "midnight": 0.153
+ },
+ "by_period_default": {
+  "noon": 0.446,
+  "afternoon": 0.63,
+  "dusk": 0.89,
+  "night": 0.222,
+  "midnight": 0.108
+ },
+ "n_obs": 100,
+ "seeds": [
+  1,
+  2
+ ],
+ "cross_validation": {
+  "noon": {
+   "t_green": 0.95,
+   "t_jam": 0.1,
+   "err_heldout": 0.288,
+   "err_default": 0.446
+  },
+  "afternoon": {
+   "t_green": 0.95,
+   "t_jam": 0.1,
+   "err_heldout": 0.438,
+   "err_default": 0.63
+  },
+  "dusk": {
+   "t_green": 0.9,
+   "t_jam": 0.1,
+   "err_heldout": 0.911,
+   "err_default": 0.89
+  },
+  "night": {
+   "t_green": 0.95,
+   "t_jam": 0.1,
+   "err_heldout": 0.274,
+   "err_default": 0.222
+  },
+  "midnight": {
+   "t_green": 0.95,
+   "t_jam": 0.1,
+   "err_heldout": 0.153,
+   "err_default": 0.108
+  }
+ },
+ "cv_err_mean": 0.413,
+ "spearman_google_vs_sim_slowness": 0.672,
+ "spearman_p": 2.0112218916258682e-14,
+ "top5": [
+  {
+   "err": 0.378,
+   "t_green": 0.95,
+   "t_jam": 0.1
+  },
+  {
+   "err": 0.39,
+   "t_green": 0.95,
+   "t_jam": 0.15
+  },
+  {
+   "err": 0.403,
+   "t_green": 0.95,
+   "t_jam": 0.2
+  },
+  {
+   "err": 0.407,
+   "t_green": 0.9,
+   "t_jam": 0.15
+  },
+  {
+   "err": 0.407,
+   "t_green": 0.9,
+   "t_jam": 0.1
+  }
+ ],
+ "note": "nguong uoc luong tu luong xe camera (khong dung Google de chinh luong); dung de doi ti so toc do mo phong ra mau Google"
+}

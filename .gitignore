@@ -1,0 +1,22 @@
+# Dependencies & build artifacts
+node_modules/
+**/__pycache__/
+*.py[cod]
+*$py.class
+TrafficViz3D/frontend/dist/
+
+# Environment & secrets
+.env
+.env.*
+*.key
+*.pem
+
+# OS & temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.log
+
+# Private course reports & personal student documents
+Document/

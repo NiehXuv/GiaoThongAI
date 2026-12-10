@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Camera zones of the HCMC portal cameras as lane-area detectors (one per lane); made 2026-11-17 by study/sumo_package.py; see camera_zones_sumo.csv -->
+<additional>
+    <laneAreaDetector id="cam_TTH101_2_E16_0" lane="E16_0" pos="100.93" endPos="210.92" period="60" file="camera_detectors_out.xml"/>
+    <laneAreaDetector id="cam_TTH101_2_E16_1" lane="E16_1" pos="100.93" endPos="210.92" period="60" file="camera_detectors_out.xml"/>
+    <laneAreaDetector id="cam_TTH250_-E0_1_0" lane="-E0_1_0" pos="230.20" endPos="244.19" period="60" file="camera_detectors_out.xml"/>
+    <laneAreaDetector id="cam_TTH250_-E0_1_1" lane="-E0_1_1" pos="230.20" endPos="244.19" period="60" file="camera_detectors_out.xml"/>
+    <laneAreaDetector id="cam_TTH250_E0_1_0" lane="E0_1_0" pos="0.00" endPos="35.00" period="60" file="camera_detectors_out.xml"/>
+    <laneAreaDetector id="cam_TTH250_E0_1_1" lane="E0_1_1" pos="0.00" endPos="35.00" period="60" file="camera_detectors_out.xml"/>
+    <laneAreaDetector id="cam_TTH394_Enew_0" lane="Enew_0" pos="0.00" endPos="74.51" period="60" file="camera_detectors_out.xml"/>
+    <laneAreaDetector id="cam_TTH394_Enew_1" lane="Enew_1" pos="0.00" endPos="74.51" period="60" file="camera_detectors_out.xml"/>
+    <laneAreaDetector id="cam_TTH394_-Enew_0" lane="-Enew_0" pos="0.00" endPos="74.51" period="60" file="camera_detectors_out.xml"/>
+    <laneAreaDetector id="cam_TTH394_-Enew_1" lane="-Enew_1" pos="0.00" endPos="74.51" period="60" file="camera_detectors_out.xml"/>
+    <laneAreaDetector id="cam_TTH35_7_-E14a_0" lane="-E14a_0" pos="0.00" endPos="41.00" period="60" file="camera_detectors_out.xml"/>
+    <laneAreaDetector id="cam_TTH35_7_-E14a_1" lane="-E14a_1" pos="0.00" endPos="41.00" period="60" file="camera_detectors_out.xml"/>
+    <laneAreaDetector id="cam_TTH35_7_-E14s1_0" lane="-E14s1_0" pos="0.00" endPos="35.99" period="60" file="camera_detectors_out.xml"/>
+    <laneAreaDetector id="cam_TTH35_7_-E14s1_1" lane="-E14s1_1" pos="0.00" endPos="35.99" period="60" file="camera_detectors_out.xml"/>
+    <laneAreaDetector id="cam_TTH35_6_-E14s2_0" lane="-E14s2_0" pos="0.00" endPos="29.48" period="60" file="camera_detectors_out.xml"/>
+    <laneAreaDetector id="cam_TTH35_6_-E14s2_1" lane="-E14s2_1" pos="0.00" endPos="29.48" period="60" file="camera_detectors_out.xml"/>
+    <laneAreaDetector id="cam_ITS8_4_E5_0" lane="E5_0" pos="0.00" endPos="123.00" period="60" file="camera_detectors_out.xml"/>
+    <laneAreaDetector id="cam_ITS8_4_E5_1" lane="E5_1" pos="0.00" endPos="123.00" period="60" file="camera_detectors_out.xml"/>
+    <laneAreaDetector id="cam_TTH397_-E2_0" lane="-E2_0" pos="0.00" endPos="100.00" period="60" file="camera_detectors_out.xml"/>
+    <laneAreaDetector id="cam_TTH397_-E2_1" lane="-E2_1" pos="0.00" endPos="100.00" period="60" file="camera_detectors_out.xml"/>
+    <laneAreaDetector id="cam_ITS8_5_-E1_0" lane="-E1_0" pos="0.00" endPos="112.12" period="60" file="camera_detectors_out.xml"/>
+    <laneAreaDetector id="cam_ITS8_5_-E1_1" lane="-E1_1" pos="0.00" endPos="112.12" period="60" file="camera_detectors_out.xml"/>
+    <laneAreaDetector id="cam_ITS8_6_E0_1_0" lane="E0_1_0" pos="120.20" endPos="244.19" period="60" file="camera_detectors_out.xml"/>
+    <laneAreaDetector id="cam_ITS8_6_E0_1_1" lane="E0_1_1" pos="120.20" endPos="244.19" period="60" file="camera_detectors_out.xml"/>
+    <laneAreaDetector id="cam_ITS8_6_-E0_1_0" lane="-E0_1_0" pos="0.00" endPos="118.00" period="60" file="camera_detectors_out.xml"/>
+    <laneAreaDetector id="cam_ITS8_6_-E0_1_1" lane="-E0_1_1" pos="0.00" endPos="118.00" period="60" file="camera_detectors_out.xml"/>
+    <laneAreaDetector id="cam_ITS8_51_E22_0" lane="E22_0" pos="0.00" endPos="72.55" period="60" file="camera_detectors_out.xml"/>
+    <laneAreaDetector id="cam_ITS8_51_E22_1" lane="E22_1" pos="0.00" endPos="72.55" period="60" file="camera_detectors_out.xml"/>
+    <laneAreaDetector id="cam_TTH377_E43_0" lane="E43_0" pos="0.00" endPos="59.00" period="60" file="camera_detectors_out.xml"/>
+    <laneAreaDetector id="cam_TTH377_E43_1" lane="E43_1" pos="0.00" endPos="59.00" period="60" file="camera_detectors_out.xml"/>
+    <laneAreaDetector id="cam_TTH396_E27_0" lane="E27_0" pos="0.00" endPos="18.63" period="60" file="camera_detectors_out.xml"/>
+    <laneAreaDetector id="cam_TTH396_E27_1" lane="E27_1" pos="0.00" endPos="18.63" period="60" file="camera_detectors_out.xml"/>
+    <laneAreaDetector id="cam_TTH396_E24_0" lane="E24_0" pos="0.00" endPos="28.36" period="60" file="camera_detectors_out.xml"/>
+    <laneAreaDetector id="cam_TTH396_E24_1" lane="E24_1" pos="0.00" endPos="28.36" period="60" file="camera_detectors_out.xml"/>
+    <laneAreaDetector id="cam_TTH396_-E18_0" lane="-E18_0" pos="0.00" endPos="46.63" period="60" file="camera_detectors_out.xml"/>
+    <laneAreaDetector id="cam_TTH396_-E18_1" lane="-E18_1" pos="0.00" endPos="46.63" period="60" file="camera_detectors_out.xml"/>
+</additional>

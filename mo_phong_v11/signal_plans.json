@@ -1,0 +1,2252 @@
+{
+ "weekday": {
+  "C1": {
+   "name": "Nam Kỳ Khởi Nghĩa × Nguyễn Thị Minh Khai",
+   "tier": "B",
+   "follow": "J1",
+   "notes": [
+    "camera: 27/86 lần đo ra ≈84 s → cùng chu kỳ ban ngày với J1; giờ đổi kế hoạch mượn của J1"
+   ],
+   "plans": [
+    {
+     "span": "00:00–06:00",
+     "cycle": 60,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 27,
+       "state": "GGGrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyrrr"
+      },
+      {
+       "duration": 27.0,
+       "state": "rrrGGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrryyy"
+      }
+     ]
+    },
+    {
+     "span": "06:00–00:00",
+     "cycle": 84,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 39,
+       "state": "GGGrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyrrr"
+      },
+      {
+       "duration": 39.0,
+       "state": "rrrGGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrryyy"
+      }
+     ]
+    }
+   ]
+  },
+  "J1": {
+   "name": "Hai Bà Trưng × Lý Tự Trọng",
+   "tier": "A",
+   "follow": null,
+   "notes": [
+    "bỏ 2 dòng đèn có sharpness < 0.6",
+    "giờ không có lần đo được lấp từ loại ngày kia hoặc giờ gần nhất: ngày thường 10/24 giờ, cuối tuần 10/24 giờ"
+   ],
+   "plans": [
+    {
+     "span": "00:00–06:00",
+     "cycle": 60,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 25,
+       "state": "GGGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyy"
+      },
+      {
+       "duration": 32.0,
+       "state": "rrrr"
+      }
+     ]
+    },
+    {
+     "span": "06:00–00:00",
+     "cycle": 84,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 34,
+       "state": "GGGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyy"
+      },
+      {
+       "duration": 47.0,
+       "state": "rrrr"
+      }
+     ]
+    }
+   ]
+  },
+  "J13": {
+   "name": "Lê Duẩn × Pasteur",
+   "tier": "C",
+   "follow": "J1",
+   "notes": [
+    "camera có 51 lần đo nhưng không nhất quán (nhiều nhất 14 lần trùng ≈84 s) → không dùng",
+    "dùng lịch của nút mẫu J1"
+   ],
+   "plans": [
+    {
+     "span": "00:00–06:00",
+     "cycle": 60,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 27,
+       "state": "GGGgrrrrGGgg"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyyrrrryyyy"
+      },
+      {
+       "duration": 27.0,
+       "state": "rrrrGGGGrrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrrryyyyrrrr"
+      }
+     ]
+    },
+    {
+     "span": "06:00–00:00",
+     "cycle": 84,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 39,
+       "state": "GGGgrrrrGGgg"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyyrrrryyyy"
+      },
+      {
+       "duration": 39.0,
+       "state": "rrrrGGGGrrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrrryyyyrrrr"
+      }
+     ]
+    }
+   ]
+  },
+  "J20": {
+   "name": "Alexandre de Rhodes × Nam Kỳ Khởi Nghĩa",
+   "tier": "C",
+   "follow": "J1",
+   "notes": [
+    "không có camera",
+    "dùng lịch của nút mẫu J1"
+   ],
+   "plans": [
+    {
+     "span": "00:00–06:00",
+     "cycle": 60,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 27,
+       "state": "GGGrrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyrrrr"
+      },
+      {
+       "duration": 27.0,
+       "state": "rrrGGGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrryyyy"
+      }
+     ]
+    },
+    {
+     "span": "06:00–00:00",
+     "cycle": 84,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 39,
+       "state": "GGGrrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyrrrr"
+      },
+      {
+       "duration": 39.0,
+       "state": "rrrGGGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrryyyy"
+      }
+     ]
+    }
+   ]
+  },
+  "J21": {
+   "name": "Lê Duẩn × Nam Kỳ Khởi Nghĩa",
+   "tier": "C",
+   "follow": "J1",
+   "notes": [
+    "không có camera",
+    "dùng lịch của nút mẫu J1"
+   ],
+   "plans": [
+    {
+     "span": "00:00–06:00",
+     "cycle": 60,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 27,
+       "state": "GGGrrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyrrrr"
+      },
+      {
+       "duration": 27.0,
+       "state": "rrrGGGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrryyyy"
+      }
+     ]
+    },
+    {
+     "span": "06:00–00:00",
+     "cycle": 84,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 39,
+       "state": "GGGrrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyrrrr"
+      },
+      {
+       "duration": 39.0,
+       "state": "rrrGGGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrryyyy"
+      }
+     ]
+    }
+   ]
+  },
+  "J22": {
+   "name": "Nguyễn Du × Pasteur",
+   "tier": "C",
+   "follow": "J1",
+   "notes": [
+    "không có camera",
+    "dùng lịch của nút mẫu J1"
+   ],
+   "plans": [
+    {
+     "span": "00:00–06:00",
+     "cycle": 60,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 27,
+       "state": "GGGrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyrrr"
+      },
+      {
+       "duration": 27.0,
+       "state": "rrrGGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrryyy"
+      }
+     ]
+    },
+    {
+     "span": "06:00–00:00",
+     "cycle": 84,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 39,
+       "state": "GGGrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyrrr"
+      },
+      {
+       "duration": 39.0,
+       "state": "rrrGGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrryyy"
+      }
+     ]
+    }
+   ]
+  },
+  "J24": {
+   "name": "Nam Kỳ Khởi Nghĩa × Nguyễn Du",
+   "tier": "C",
+   "follow": "J1",
+   "notes": [
+    "camera có 37 lần đo nhưng không nhất quán (nhiều nhất 7 lần trùng ≈84 s) → không dùng",
+    "dùng lịch của nút mẫu J1"
+   ],
+   "plans": [
+    {
+     "span": "00:00–06:00",
+     "cycle": 60,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 27,
+       "state": "GGrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyrr"
+      },
+      {
+       "duration": 27.0,
+       "state": "rrGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "rryy"
+      }
+     ]
+    },
+    {
+     "span": "06:00–00:00",
+     "cycle": 84,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 39,
+       "state": "GGrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyrr"
+      },
+      {
+       "duration": 39.0,
+       "state": "rrGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "rryy"
+      }
+     ]
+    }
+   ]
+  },
+  "J25": {
+   "name": "Nguyễn Thị Minh Khai × Phạm Ngọc Thạch",
+   "tier": "B",
+   "follow": "J1",
+   "notes": [
+    "camera: 19/36 lần đo ra ≈84 s → cùng chu kỳ ban ngày với J1; giờ đổi kế hoạch mượn của J1"
+   ],
+   "plans": [
+    {
+     "span": "00:00–06:00",
+     "cycle": 60,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 27,
+       "state": "GGgGGrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyGGrr"
+      },
+      {
+       "duration": 27.0,
+       "state": "rrrGGGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrrGGyy"
+      }
+     ]
+    },
+    {
+     "span": "06:00–00:00",
+     "cycle": 84,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 39,
+       "state": "GGgGGrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyGGrr"
+      },
+      {
+       "duration": 39.0,
+       "state": "rrrGGGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrrGGyy"
+      }
+     ]
+    }
+   ]
+  },
+  "J26": {
+   "name": "Hai Bà Trưng × Lê Duẩn",
+   "tier": "B",
+   "follow": "J1",
+   "notes": [
+    "camera: 70/93 lần đo ra ≈84 s → cùng chu kỳ ban ngày với J1; giờ đổi kế hoạch mượn của J1"
+   ],
+   "plans": [
+    {
+     "span": "00:00–06:00",
+     "cycle": 60,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 27,
+       "state": "rrrrrGGGggrrrrrGGGgg"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrrrryyyyyrrrrryyyyy"
+      },
+      {
+       "duration": 27.0,
+       "state": "GGGggrrrrrGGGggrrrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyyyrrrrryyyyyrrrrr"
+      }
+     ]
+    },
+    {
+     "span": "06:00–00:00",
+     "cycle": 84,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 39,
+       "state": "rrrrrGGGggrrrrrGGGgg"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrrrryyyyyrrrrryyyyy"
+      },
+      {
+       "duration": 39.0,
+       "state": "GGGggrrrrrGGGggrrrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyyyrrrrryyyyyrrrrr"
+      }
+     ]
+    }
+   ]
+  },
+  "J27": {
+   "name": "Hai Bà Trưng (đường cắt ngang chưa rõ)",
+   "tier": "C",
+   "follow": "J1",
+   "notes": [
+    "không có camera",
+    "dùng lịch của nút mẫu J1"
+   ],
+   "plans": [
+    {
+     "span": "00:00–06:00",
+     "cycle": 60,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 52,
+       "state": "GGGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyy"
+      },
+      {
+       "duration": 5.0,
+       "state": "rrrr"
+      }
+     ]
+    },
+    {
+     "span": "06:00–00:00",
+     "cycle": 84,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 76,
+       "state": "GGGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyy"
+      },
+      {
+       "duration": 5.0,
+       "state": "rrrr"
+      }
+     ]
+    }
+   ]
+  },
+  "J28": {
+   "name": "Alexandre de Rhodes × Phạm Ngọc Thạch",
+   "tier": "C",
+   "follow": "J1",
+   "notes": [
+    "không có camera",
+    "dùng lịch của nút mẫu J1"
+   ],
+   "plans": [
+    {
+     "span": "00:00–06:00",
+     "cycle": 60,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 27,
+       "state": "GGGgrrrrGGGgrrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyyrrrryyyyrrrr"
+      },
+      {
+       "duration": 27.0,
+       "state": "rrrrGGGgrrrrGGGg"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrrryyyyrrrryyyy"
+      }
+     ]
+    },
+    {
+     "span": "06:00–00:00",
+     "cycle": 84,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 39,
+       "state": "GGGgrrrrGGGgrrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyyrrrryyyyrrrr"
+      },
+      {
+       "duration": 39.0,
+       "state": "rrrrGGGgrrrrGGGg"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrrryyyyrrrryyyy"
+      }
+     ]
+    }
+   ]
+  },
+  "J29": {
+   "name": "Lê Duẩn (đường cắt ngang chưa rõ)",
+   "tier": "C",
+   "follow": "J1",
+   "notes": [
+    "không có camera",
+    "dùng lịch của nút mẫu J1"
+   ],
+   "plans": [
+    {
+     "span": "00:00–06:00",
+     "cycle": 60,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 27,
+       "state": "GGgrrrGGg"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyrrryyy"
+      },
+      {
+       "duration": 27.0,
+       "state": "rrrGGGrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrryyyrrr"
+      }
+     ]
+    },
+    {
+     "span": "06:00–00:00",
+     "cycle": 84,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 39,
+       "state": "GGgrrrGGg"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyrrryyy"
+      },
+      {
+       "duration": 39.0,
+       "state": "rrrGGGrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrryyyrrr"
+      }
+     ]
+    }
+   ]
+  },
+  "J30": {
+   "name": "Nguyễn Thị Minh Khai × Pasteur",
+   "tier": "C",
+   "follow": "J1",
+   "notes": [
+    "camera có 51 lần đo nhưng không nhất quán (nhiều nhất 10 lần trùng ≈168 s) → không dùng",
+    "dùng lịch của nút mẫu J1"
+   ],
+   "plans": [
+    {
+     "span": "00:00–06:00",
+     "cycle": 60,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 27,
+       "state": "GGrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyrr"
+      },
+      {
+       "duration": 27.0,
+       "state": "rrGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "rryy"
+      }
+     ]
+    },
+    {
+     "span": "06:00–00:00",
+     "cycle": 84,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 39,
+       "state": "GGrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyrr"
+      },
+      {
+       "duration": 39.0,
+       "state": "rrGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "rryy"
+      }
+     ]
+    }
+   ]
+  },
+  "J31": {
+   "name": "Hai Bà Trưng × Nguyễn Du",
+   "tier": "C",
+   "follow": "J1",
+   "notes": [
+    "không có camera",
+    "dùng lịch của nút mẫu J1"
+   ],
+   "plans": [
+    {
+     "span": "00:00–06:00",
+     "cycle": 60,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 27,
+       "state": "rrrrGGgGGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrrryyyyyy"
+      },
+      {
+       "duration": 27.0,
+       "state": "GGGGrrrrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyyrrrrrr"
+      }
+     ]
+    },
+    {
+     "span": "06:00–00:00",
+     "cycle": 84,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 39,
+       "state": "rrrrGGgGGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrrryyyyyy"
+      },
+      {
+       "duration": 39.0,
+       "state": "GGGGrrrrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyyrrrrrr"
+      }
+     ]
+    }
+   ]
+  },
+  "J6": {
+   "name": "Hai Bà Trưng × Nguyễn Thị Minh Khai",
+   "tier": "B",
+   "follow": "J1",
+   "notes": [
+    "camera: 62/94 lần đo ra ≈84 s → cùng chu kỳ ban ngày với J1; giờ đổi kế hoạch mượn của J1"
+   ],
+   "plans": [
+    {
+     "span": "00:00–06:00",
+     "cycle": 60,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 27,
+       "state": "GGGrrrrGGg"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyrrrryyy"
+      },
+      {
+       "duration": 27.0,
+       "state": "rrrGGGGrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrryyyyrrr"
+      }
+     ]
+    },
+    {
+     "span": "06:00–00:00",
+     "cycle": 84,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 39,
+       "state": "GGGrrrrGGg"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyrrrryyy"
+      },
+      {
+       "duration": 39.0,
+       "state": "rrrGGGGrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrryyyyrrr"
+      }
+     ]
+    }
+   ]
+  },
+  "J8": {
+   "name": "Lê Duẩn × Phạm Ngọc Thạch",
+   "tier": "A",
+   "follow": null,
+   "notes": [
+    "bỏ 1 dòng đèn có sharpness < 0.6",
+    "bỏ 1 lần đo có chu kỳ gấp 2–3 lần một kế hoạch khác (camera bỏ lỡ một lần đổi màu): ngày thường 00:30 → 96 s",
+    "giờ không có lần đo được lấp từ loại ngày kia hoặc giờ gần nhất: ngày thường 10/24 giờ, cuối tuần 17/24 giờ"
+   ],
+   "plans": [
+    {
+     "span": "06:00–10:00",
+     "cycle": 81,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 42,
+       "state": "GGGggGGGggrrrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "Gyyyyyyyyyrrrrr"
+      },
+      {
+       "duration": 33.0,
+       "state": "GrrrrrrrrrGGGGg"
+      },
+      {
+       "duration": 3.0,
+       "state": "Grrrrrrrrryyyyy"
+      }
+     ]
+    },
+    {
+     "span": "10:00–15:00",
+     "cycle": 60,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 30,
+       "state": "GGGggGGGggrrrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "Gyyyyyyyyyrrrrr"
+      },
+      {
+       "duration": 24.0,
+       "state": "GrrrrrrrrrGGGGg"
+      },
+      {
+       "duration": 3.0,
+       "state": "Grrrrrrrrryyyyy"
+      }
+     ]
+    },
+    {
+     "span": "15:00–20:00",
+     "cycle": 78,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 32,
+       "state": "GGGggGGGggrrrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "Gyyyyyyyyyrrrrr"
+      },
+      {
+       "duration": 40.0,
+       "state": "GrrrrrrrrrGGGGg"
+      },
+      {
+       "duration": 3.0,
+       "state": "Grrrrrrrrryyyyy"
+      }
+     ]
+    },
+    {
+     "span": "20:00–23:00",
+     "cycle": 60,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 30,
+       "state": "GGGggGGGggrrrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "Gyyyyyyyyyrrrrr"
+      },
+      {
+       "duration": 24.0,
+       "state": "GrrrrrrrrrGGGGg"
+      },
+      {
+       "duration": 3.0,
+       "state": "Grrrrrrrrryyyyy"
+      }
+     ]
+    },
+    {
+     "span": "23:00–06:00",
+     "cycle": 48,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 22,
+       "state": "GGGggGGGggrrrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "Gyyyyyyyyyrrrrr"
+      },
+      {
+       "duration": 20.0,
+       "state": "GrrrrrrrrrGGGGg"
+      },
+      {
+       "duration": 3.0,
+       "state": "Grrrrrrrrryyyyy"
+      }
+     ]
+    }
+   ]
+  },
+  "J9": {
+   "name": "Alexandre de Rhodes × Pasteur",
+   "tier": "C",
+   "follow": "J1",
+   "notes": [
+    "không có camera",
+    "dùng lịch của nút mẫu J1"
+   ],
+   "plans": [
+    {
+     "span": "00:00–06:00",
+     "cycle": 60,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 27,
+       "state": "GGGgrrrrGGgg"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyyrrrryyyy"
+      },
+      {
+       "duration": 27.0,
+       "state": "rrrrGGGGrrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrrryyyyrrrr"
+      }
+     ]
+    },
+    {
+     "span": "06:00–00:00",
+     "cycle": 84,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 39,
+       "state": "GGGgrrrrGGgg"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyyrrrryyyy"
+      },
+      {
+       "duration": 39.0,
+       "state": "rrrrGGGGrrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrrryyyyrrrr"
+      }
+     ]
+    }
+   ]
+  },
+  "K0": {
+   "name": "Lê Duẩn × Mạc Đĩnh Chi",
+   "tier": "A",
+   "follow": null,
+   "notes": [
+    "bỏ 2 dòng đèn có sharpness < 0.6",
+    "bỏ 1 lần đo có chu kỳ gấp 2–3 lần một kế hoạch khác (camera bỏ lỡ một lần đổi màu): ngày thường 00:30 → 96 s",
+    "giờ không có lần đo được lấp từ loại ngày kia hoặc giờ gần nhất: ngày thường 10/24 giờ, cuối tuần 13/24 giờ"
+   ],
+   "plans": [
+    {
+     "span": "06:00–10:00",
+     "cycle": 81,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 33,
+       "state": "GGgrrrGGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyrrrGyy"
+      },
+      {
+       "duration": 42.0,
+       "state": "rrrGGGGrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrryyyGrr"
+      }
+     ]
+    },
+    {
+     "span": "10:00–20:00",
+     "cycle": 77,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 38,
+       "state": "GGgrrrGGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyrrrGyy"
+      },
+      {
+       "duration": 33.0,
+       "state": "rrrGGGGrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrryyyGrr"
+      }
+     ]
+    },
+    {
+     "span": "20:00–23:00",
+     "cycle": 57,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 26,
+       "state": "GGgrrrGGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyrrrGyy"
+      },
+      {
+       "duration": 25.0,
+       "state": "rrrGGGGrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrryyyGrr"
+      }
+     ]
+    },
+    {
+     "span": "23:00–06:00",
+     "cycle": 48,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 22,
+       "state": "GGgrrrGGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyrrrGyy"
+      },
+      {
+       "duration": 20.0,
+       "state": "rrrGGGGrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrryyyGrr"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "weekend": {
+  "C1": {
+   "name": "Nam Kỳ Khởi Nghĩa × Nguyễn Thị Minh Khai",
+   "tier": "B",
+   "follow": "J1",
+   "notes": [
+    "camera: 27/86 lần đo ra ≈84 s → cùng chu kỳ ban ngày với J1; giờ đổi kế hoạch mượn của J1"
+   ],
+   "plans": [
+    {
+     "span": "00:00–03:00",
+     "cycle": 60,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 27,
+       "state": "GGGrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyrrr"
+      },
+      {
+       "duration": 27.0,
+       "state": "rrrGGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrryyy"
+      }
+     ]
+    },
+    {
+     "span": "03:00–00:00",
+     "cycle": 84,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 39,
+       "state": "GGGrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyrrr"
+      },
+      {
+       "duration": 39.0,
+       "state": "rrrGGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrryyy"
+      }
+     ]
+    }
+   ]
+  },
+  "J1": {
+   "name": "Hai Bà Trưng × Lý Tự Trọng",
+   "tier": "A",
+   "follow": null,
+   "notes": [
+    "bỏ 2 dòng đèn có sharpness < 0.6",
+    "giờ không có lần đo được lấp từ loại ngày kia hoặc giờ gần nhất: ngày thường 10/24 giờ, cuối tuần 10/24 giờ"
+   ],
+   "plans": [
+    {
+     "span": "00:00–03:00",
+     "cycle": 60,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 25,
+       "state": "GGGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyy"
+      },
+      {
+       "duration": 32.0,
+       "state": "rrrr"
+      }
+     ]
+    },
+    {
+     "span": "03:00–00:00",
+     "cycle": 84,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 34,
+       "state": "GGGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyy"
+      },
+      {
+       "duration": 47.0,
+       "state": "rrrr"
+      }
+     ]
+    }
+   ]
+  },
+  "J13": {
+   "name": "Lê Duẩn × Pasteur",
+   "tier": "C",
+   "follow": "J1",
+   "notes": [
+    "camera có 51 lần đo nhưng không nhất quán (nhiều nhất 14 lần trùng ≈84 s) → không dùng",
+    "dùng lịch của nút mẫu J1"
+   ],
+   "plans": [
+    {
+     "span": "00:00–03:00",
+     "cycle": 60,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 27,
+       "state": "GGGgrrrrGGgg"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyyrrrryyyy"
+      },
+      {
+       "duration": 27.0,
+       "state": "rrrrGGGGrrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrrryyyyrrrr"
+      }
+     ]
+    },
+    {
+     "span": "03:00–00:00",
+     "cycle": 84,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 39,
+       "state": "GGGgrrrrGGgg"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyyrrrryyyy"
+      },
+      {
+       "duration": 39.0,
+       "state": "rrrrGGGGrrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrrryyyyrrrr"
+      }
+     ]
+    }
+   ]
+  },
+  "J20": {
+   "name": "Alexandre de Rhodes × Nam Kỳ Khởi Nghĩa",
+   "tier": "C",
+   "follow": "J1",
+   "notes": [
+    "không có camera",
+    "dùng lịch của nút mẫu J1"
+   ],
+   "plans": [
+    {
+     "span": "00:00–03:00",
+     "cycle": 60,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 27,
+       "state": "GGGrrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyrrrr"
+      },
+      {
+       "duration": 27.0,
+       "state": "rrrGGGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrryyyy"
+      }
+     ]
+    },
+    {
+     "span": "03:00–00:00",
+     "cycle": 84,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 39,
+       "state": "GGGrrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyrrrr"
+      },
+      {
+       "duration": 39.0,
+       "state": "rrrGGGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrryyyy"
+      }
+     ]
+    }
+   ]
+  },
+  "J21": {
+   "name": "Lê Duẩn × Nam Kỳ Khởi Nghĩa",
+   "tier": "C",
+   "follow": "J1",
+   "notes": [
+    "không có camera",
+    "dùng lịch của nút mẫu J1"
+   ],
+   "plans": [
+    {
+     "span": "00:00–03:00",
+     "cycle": 60,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 27,
+       "state": "GGGrrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyrrrr"
+      },
+      {
+       "duration": 27.0,
+       "state": "rrrGGGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrryyyy"
+      }
+     ]
+    },
+    {
+     "span": "03:00–00:00",
+     "cycle": 84,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 39,
+       "state": "GGGrrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyrrrr"
+      },
+      {
+       "duration": 39.0,
+       "state": "rrrGGGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrryyyy"
+      }
+     ]
+    }
+   ]
+  },
+  "J22": {
+   "name": "Nguyễn Du × Pasteur",
+   "tier": "C",
+   "follow": "J1",
+   "notes": [
+    "không có camera",
+    "dùng lịch của nút mẫu J1"
+   ],
+   "plans": [
+    {
+     "span": "00:00–03:00",
+     "cycle": 60,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 27,
+       "state": "GGGrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyrrr"
+      },
+      {
+       "duration": 27.0,
+       "state": "rrrGGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrryyy"
+      }
+     ]
+    },
+    {
+     "span": "03:00–00:00",
+     "cycle": 84,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 39,
+       "state": "GGGrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyrrr"
+      },
+      {
+       "duration": 39.0,
+       "state": "rrrGGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrryyy"
+      }
+     ]
+    }
+   ]
+  },
+  "J24": {
+   "name": "Nam Kỳ Khởi Nghĩa × Nguyễn Du",
+   "tier": "C",
+   "follow": "J1",
+   "notes": [
+    "camera có 37 lần đo nhưng không nhất quán (nhiều nhất 7 lần trùng ≈84 s) → không dùng",
+    "dùng lịch của nút mẫu J1"
+   ],
+   "plans": [
+    {
+     "span": "00:00–03:00",
+     "cycle": 60,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 27,
+       "state": "GGrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyrr"
+      },
+      {
+       "duration": 27.0,
+       "state": "rrGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "rryy"
+      }
+     ]
+    },
+    {
+     "span": "03:00–00:00",
+     "cycle": 84,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 39,
+       "state": "GGrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyrr"
+      },
+      {
+       "duration": 39.0,
+       "state": "rrGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "rryy"
+      }
+     ]
+    }
+   ]
+  },
+  "J25": {
+   "name": "Nguyễn Thị Minh Khai × Phạm Ngọc Thạch",
+   "tier": "B",
+   "follow": "J1",
+   "notes": [
+    "camera: 19/36 lần đo ra ≈84 s → cùng chu kỳ ban ngày với J1; giờ đổi kế hoạch mượn của J1"
+   ],
+   "plans": [
+    {
+     "span": "00:00–03:00",
+     "cycle": 60,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 27,
+       "state": "GGgGGrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyGGrr"
+      },
+      {
+       "duration": 27.0,
+       "state": "rrrGGGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrrGGyy"
+      }
+     ]
+    },
+    {
+     "span": "03:00–00:00",
+     "cycle": 84,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 39,
+       "state": "GGgGGrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyGGrr"
+      },
+      {
+       "duration": 39.0,
+       "state": "rrrGGGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrrGGyy"
+      }
+     ]
+    }
+   ]
+  },
+  "J26": {
+   "name": "Hai Bà Trưng × Lê Duẩn",
+   "tier": "B",
+   "follow": "J1",
+   "notes": [
+    "camera: 70/93 lần đo ra ≈84 s → cùng chu kỳ ban ngày với J1; giờ đổi kế hoạch mượn của J1"
+   ],
+   "plans": [
+    {
+     "span": "00:00–03:00",
+     "cycle": 60,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 27,
+       "state": "rrrrrGGGggrrrrrGGGgg"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrrrryyyyyrrrrryyyyy"
+      },
+      {
+       "duration": 27.0,
+       "state": "GGGggrrrrrGGGggrrrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyyyrrrrryyyyyrrrrr"
+      }
+     ]
+    },
+    {
+     "span": "03:00–00:00",
+     "cycle": 84,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 39,
+       "state": "rrrrrGGGggrrrrrGGGgg"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrrrryyyyyrrrrryyyyy"
+      },
+      {
+       "duration": 39.0,
+       "state": "GGGggrrrrrGGGggrrrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyyyrrrrryyyyyrrrrr"
+      }
+     ]
+    }
+   ]
+  },
+  "J27": {
+   "name": "Hai Bà Trưng (đường cắt ngang chưa rõ)",
+   "tier": "C",
+   "follow": "J1",
+   "notes": [
+    "không có camera",
+    "dùng lịch của nút mẫu J1"
+   ],
+   "plans": [
+    {
+     "span": "00:00–03:00",
+     "cycle": 60,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 52,
+       "state": "GGGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyy"
+      },
+      {
+       "duration": 5.0,
+       "state": "rrrr"
+      }
+     ]
+    },
+    {
+     "span": "03:00–00:00",
+     "cycle": 84,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 76,
+       "state": "GGGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyy"
+      },
+      {
+       "duration": 5.0,
+       "state": "rrrr"
+      }
+     ]
+    }
+   ]
+  },
+  "J28": {
+   "name": "Alexandre de Rhodes × Phạm Ngọc Thạch",
+   "tier": "C",
+   "follow": "J1",
+   "notes": [
+    "không có camera",
+    "dùng lịch của nút mẫu J1"
+   ],
+   "plans": [
+    {
+     "span": "00:00–03:00",
+     "cycle": 60,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 27,
+       "state": "GGGgrrrrGGGgrrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyyrrrryyyyrrrr"
+      },
+      {
+       "duration": 27.0,
+       "state": "rrrrGGGgrrrrGGGg"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrrryyyyrrrryyyy"
+      }
+     ]
+    },
+    {
+     "span": "03:00–00:00",
+     "cycle": 84,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 39,
+       "state": "GGGgrrrrGGGgrrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyyrrrryyyyrrrr"
+      },
+      {
+       "duration": 39.0,
+       "state": "rrrrGGGgrrrrGGGg"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrrryyyyrrrryyyy"
+      }
+     ]
+    }
+   ]
+  },
+  "J29": {
+   "name": "Lê Duẩn (đường cắt ngang chưa rõ)",
+   "tier": "C",
+   "follow": "J1",
+   "notes": [
+    "không có camera",
+    "dùng lịch của nút mẫu J1"
+   ],
+   "plans": [
+    {
+     "span": "00:00–03:00",
+     "cycle": 60,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 27,
+       "state": "GGgrrrGGg"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyrrryyy"
+      },
+      {
+       "duration": 27.0,
+       "state": "rrrGGGrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrryyyrrr"
+      }
+     ]
+    },
+    {
+     "span": "03:00–00:00",
+     "cycle": 84,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 39,
+       "state": "GGgrrrGGg"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyrrryyy"
+      },
+      {
+       "duration": 39.0,
+       "state": "rrrGGGrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrryyyrrr"
+      }
+     ]
+    }
+   ]
+  },
+  "J30": {
+   "name": "Nguyễn Thị Minh Khai × Pasteur",
+   "tier": "C",
+   "follow": "J1",
+   "notes": [
+    "camera có 51 lần đo nhưng không nhất quán (nhiều nhất 10 lần trùng ≈168 s) → không dùng",
+    "dùng lịch của nút mẫu J1"
+   ],
+   "plans": [
+    {
+     "span": "00:00–03:00",
+     "cycle": 60,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 27,
+       "state": "GGrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyrr"
+      },
+      {
+       "duration": 27.0,
+       "state": "rrGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "rryy"
+      }
+     ]
+    },
+    {
+     "span": "03:00–00:00",
+     "cycle": 84,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 39,
+       "state": "GGrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyrr"
+      },
+      {
+       "duration": 39.0,
+       "state": "rrGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "rryy"
+      }
+     ]
+    }
+   ]
+  },
+  "J31": {
+   "name": "Hai Bà Trưng × Nguyễn Du",
+   "tier": "C",
+   "follow": "J1",
+   "notes": [
+    "không có camera",
+    "dùng lịch của nút mẫu J1"
+   ],
+   "plans": [
+    {
+     "span": "00:00–03:00",
+     "cycle": 60,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 27,
+       "state": "rrrrGGgGGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrrryyyyyy"
+      },
+      {
+       "duration": 27.0,
+       "state": "GGGGrrrrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyyrrrrrr"
+      }
+     ]
+    },
+    {
+     "span": "03:00–00:00",
+     "cycle": 84,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 39,
+       "state": "rrrrGGgGGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrrryyyyyy"
+      },
+      {
+       "duration": 39.0,
+       "state": "GGGGrrrrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyyrrrrrr"
+      }
+     ]
+    }
+   ]
+  },
+  "J6": {
+   "name": "Hai Bà Trưng × Nguyễn Thị Minh Khai",
+   "tier": "B",
+   "follow": "J1",
+   "notes": [
+    "camera: 62/94 lần đo ra ≈84 s → cùng chu kỳ ban ngày với J1; giờ đổi kế hoạch mượn của J1"
+   ],
+   "plans": [
+    {
+     "span": "00:00–03:00",
+     "cycle": 60,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 27,
+       "state": "GGGrrrrGGg"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyrrrryyy"
+      },
+      {
+       "duration": 27.0,
+       "state": "rrrGGGGrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrryyyyrrr"
+      }
+     ]
+    },
+    {
+     "span": "03:00–00:00",
+     "cycle": 84,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 39,
+       "state": "GGGrrrrGGg"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyrrrryyy"
+      },
+      {
+       "duration": 39.0,
+       "state": "rrrGGGGrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrryyyyrrr"
+      }
+     ]
+    }
+   ]
+  },
+  "J8": {
+   "name": "Lê Duẩn × Phạm Ngọc Thạch",
+   "tier": "A",
+   "follow": null,
+   "notes": [
+    "bỏ 1 dòng đèn có sharpness < 0.6",
+    "bỏ 1 lần đo có chu kỳ gấp 2–3 lần một kế hoạch khác (camera bỏ lỡ một lần đổi màu): ngày thường 00:30 → 96 s",
+    "giờ không có lần đo được lấp từ loại ngày kia hoặc giờ gần nhất: ngày thường 10/24 giờ, cuối tuần 17/24 giờ"
+   ],
+   "plans": [
+    {
+     "span": "06:00–10:00",
+     "cycle": 81,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 42,
+       "state": "GGGggGGGggrrrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "Gyyyyyyyyyrrrrr"
+      },
+      {
+       "duration": 33.0,
+       "state": "GrrrrrrrrrGGGGg"
+      },
+      {
+       "duration": 3.0,
+       "state": "Grrrrrrrrryyyyy"
+      }
+     ]
+    },
+    {
+     "span": "10:00–15:00",
+     "cycle": 60,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 30,
+       "state": "GGGggGGGggrrrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "Gyyyyyyyyyrrrrr"
+      },
+      {
+       "duration": 24.0,
+       "state": "GrrrrrrrrrGGGGg"
+      },
+      {
+       "duration": 3.0,
+       "state": "Grrrrrrrrryyyyy"
+      }
+     ]
+    },
+    {
+     "span": "15:00–20:00",
+     "cycle": 78,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 31,
+       "state": "GGGggGGGggrrrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "Gyyyyyyyyyrrrrr"
+      },
+      {
+       "duration": 41.0,
+       "state": "GrrrrrrrrrGGGGg"
+      },
+      {
+       "duration": 3.0,
+       "state": "Grrrrrrrrryyyyy"
+      }
+     ]
+    },
+    {
+     "span": "20:00–23:00",
+     "cycle": 60,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 30,
+       "state": "GGGggGGGggrrrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "Gyyyyyyyyyrrrrr"
+      },
+      {
+       "duration": 24.0,
+       "state": "GrrrrrrrrrGGGGg"
+      },
+      {
+       "duration": 3.0,
+       "state": "Grrrrrrrrryyyyy"
+      }
+     ]
+    },
+    {
+     "span": "23:00–06:00",
+     "cycle": 48,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 22,
+       "state": "GGGggGGGggrrrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "Gyyyyyyyyyrrrrr"
+      },
+      {
+       "duration": 20.0,
+       "state": "GrrrrrrrrrGGGGg"
+      },
+      {
+       "duration": 3.0,
+       "state": "Grrrrrrrrryyyyy"
+      }
+     ]
+    }
+   ]
+  },
+  "J9": {
+   "name": "Alexandre de Rhodes × Pasteur",
+   "tier": "C",
+   "follow": "J1",
+   "notes": [
+    "không có camera",
+    "dùng lịch của nút mẫu J1"
+   ],
+   "plans": [
+    {
+     "span": "00:00–03:00",
+     "cycle": 60,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 27,
+       "state": "GGGgrrrrGGgg"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyyrrrryyyy"
+      },
+      {
+       "duration": 27.0,
+       "state": "rrrrGGGGrrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrrryyyyrrrr"
+      }
+     ]
+    },
+    {
+     "span": "03:00–00:00",
+     "cycle": 84,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 39,
+       "state": "GGGgrrrrGGgg"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyyrrrryyyy"
+      },
+      {
+       "duration": 39.0,
+       "state": "rrrrGGGGrrrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrrryyyyrrrr"
+      }
+     ]
+    }
+   ]
+  },
+  "K0": {
+   "name": "Lê Duẩn × Mạc Đĩnh Chi",
+   "tier": "A",
+   "follow": null,
+   "notes": [
+    "bỏ 2 dòng đèn có sharpness < 0.6",
+    "bỏ 1 lần đo có chu kỳ gấp 2–3 lần một kế hoạch khác (camera bỏ lỡ một lần đổi màu): ngày thường 00:30 → 96 s",
+    "giờ không có lần đo được lấp từ loại ngày kia hoặc giờ gần nhất: ngày thường 10/24 giờ, cuối tuần 13/24 giờ"
+   ],
+   "plans": [
+    {
+     "span": "06:00–10:00",
+     "cycle": 81,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 32,
+       "state": "GGgrrrGGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyrrrGyy"
+      },
+      {
+       "duration": 43.0,
+       "state": "rrrGGGGrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrryyyGrr"
+      }
+     ]
+    },
+    {
+     "span": "10:00–20:00",
+     "cycle": 77,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 38,
+       "state": "GGgrrrGGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyrrrGyy"
+      },
+      {
+       "duration": 33.0,
+       "state": "rrrGGGGrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrryyyGrr"
+      }
+     ]
+    },
+    {
+     "span": "20:00–23:00",
+     "cycle": 57,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 27,
+       "state": "GGgrrrGGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyrrrGyy"
+      },
+      {
+       "duration": 24.0,
+       "state": "rrrGGGGrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrryyyGrr"
+      }
+     ]
+    },
+    {
+     "span": "23:00–06:00",
+     "cycle": 48,
+     "exact": null,
+     "phases": [
+      {
+       "duration": 21,
+       "state": "GGgrrrGGG"
+      },
+      {
+       "duration": 3.0,
+       "state": "yyyrrrGyy"
+      },
+      {
+       "duration": 21.0,
+       "state": "rrrGGGGrr"
+      },
+      {
+       "duration": 3.0,
+       "state": "rrryyyGrr"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

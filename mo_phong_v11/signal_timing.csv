@@ -1,0 +1,1346 @@
+﻿camera,name,source,day_type,period,date,from,to,samples,cycle_s,green_s,amber_s,red_s,edge_gap_s,sharpness
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,view,weekday,afternoon,2026-11-09,14:00,14:29,132,84.1,,,,,0.18
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,view,weekday,afternoon,2026-11-10,15:30,15:59,141,43.8,,,,,0.33
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,view,weekday,afternoon,2026-11-11,15:00,15:29,137,235.9,,,,,0.2
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,view,weekday,afternoon,2026-11-12,14:30,15:00,130,83.7,,,,,0.16
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,view,weekday,afternoon,2026-11-13,14:00,14:29,143,84.2,,,,,0.27
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,view,weekday,afternoon,2026-11-16,14:30,14:59,75,84.2,,,,,0.28
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,view,weekday,afternoon,2026-11-17,14:00,14:29,81,84.8,,,,,0.21
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,view,weekday,dusk,2026-11-09,17:00,17:29,125,78.6,,,,,0.18
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,view,weekday,dusk,2026-11-11,18:00,18:29,89,101.3,,,,,0.31
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,view,weekday,dusk,2026-11-12,17:30,17:59,130,211.8,,,,,0.23
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,view,weekday,dusk,2026-11-13,17:00,17:29,90,89.3,,,,,0.23
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,view,weekday,dusk,2026-11-17,17:00,17:29,142,58.2,,,,,0.21
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,view,weekday,early_morning,2026-11-10,06:30,06:59,133,83.5,,,,,0.22
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,view,weekday,early_morning,2026-11-11,06:00,06:29,114,168.3,,,,,0.34
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,view,weekday,morning,2026-11-09,07:00,07:29,138,135.0,,,,,0.26
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,view,weekday,morning,2026-11-10,08:30,08:44,66,78.7,,,,,0.26
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,view,weekday,morning,2026-11-11,08:00,08:29,139,207.9,,,,,0.19
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,view,weekday,morning,2026-11-12,07:30,07:59,136,176.4,,,,,0.2
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,view,weekday,morning,2026-11-16,07:30,07:59,143,229.8,,,,,0.23
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,view,weekday,morning,2026-11-17,07:00,07:29,143,106.7,,,,,0.18
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,view,weekday,night,2026-11-09,20:00,20:29,76,116.6,,,,,0.28
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,view,weekday,night,2026-11-10,21:30,21:59,74,168.9,,,,,0.37
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,view,weekday,night,2026-11-11,21:00,21:29,84,145.5,,,,,0.29
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,view,weekday,night,2026-11-13,20:00,20:29,116,74.8,,,,,0.25
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,view,weekday,night,2026-11-16,20:30,20:59,87,63.6,,,,,0.36
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,view,weekday,noon,2026-11-09,11:00,11:29,135,168.4,,,,,0.25
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,view,weekday,noon,2026-11-10,12:30,12:59,143,83.5,,,,,0.24
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,view,weekday,noon,2026-11-12,11:30,11:59,144,204.4,,,,,0.2
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,view,weekday,noon,2026-11-13,11:00,11:29,145,83.8,,,,,0.22
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,view,weekday,noon,2026-11-17,11:00,11:29,145,83.9,,,,,0.24
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,view,weekend,afternoon,2026-11-08,14:30,14:59,98,173.5,,,,,0.23
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,view,weekend,afternoon,2026-11-14,15:30,15:59,143,83.7,,,,,0.22
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,view,weekend,afternoon,2026-11-15,15:00,15:29,114,169.6,,,,,0.22
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,view,weekend,dusk,2026-11-07,18:00,18:29,96,208.3,,,,,0.3
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,view,weekend,dusk,2026-11-08,17:30,17:59,106,58.2,,,,,0.2
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,view,weekend,dusk,2026-11-15,18:00,18:29,113,125.5,,,,,0.23
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,view,weekend,early_morning,2026-11-14,06:30,06:59,122,210.2,,,,,0.23
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,view,weekend,morning,2026-11-08,07:30,07:59,101,127.8,,,,,0.43
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,view,weekend,morning,2026-11-14,08:30,08:59,143,168.7,,,,,0.23
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,view,weekend,morning,2026-11-15,08:00,08:29,87,173.7,,,,,0.22
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,view,weekend,night,2026-11-07,21:00,21:29,116,173.1,,,,,0.23
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,view,weekend,night,2026-11-15,21:00,21:29,88,43.8,,,,,0.31
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,view,weekend,noon,2026-11-08,11:30,11:59,129,84.0,,,,,0.26
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,view,weekend,noon,2026-11-14,12:30,12:59,137,82.3,,,,,0.18
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,view,weekend,noon,2026-11-15,12:00,12:29,142,84.2,,,,,0.17
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,zone:-E14s2,weekday,afternoon,2026-11-09,14:00,14:29,75,83.7,46.5,0.0,37.2,5.8,0.63
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,zone:-E14s2,weekday,afternoon,2026-11-10,15:30,15:59,76,83.8,52.3,0.0,31.5,3.2,0.75
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,zone:-E14s2,weekday,afternoon,2026-11-11,15:00,15:29,85,42.5,37.5,0.0,5.0,2.0,0.32
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,zone:-E14s2,weekday,afternoon,2026-11-13,14:01,14:29,85,82.8,50.7,0.0,32.0,6.5,0.68
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,zone:-E14s2,weekday,noon,2026-11-09,11:02,11:29,64,83.0,62.5,0.0,20.5,5.0,0.87
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,zone:-E14s2,weekday,noon,2026-11-10,12:30,12:59,64,83.6,56.5,0.0,27.1,5.4,0.62
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,zone:-E14s2,weekday,noon,2026-11-12,11:30,11:59,78,168.8,141.4,0.0,27.4,8.0,0.49
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,zone:-E14s2,weekday,noon,2026-11-13,11:00,11:29,71,83.3,55.4,0.0,27.9,8.5,0.62
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,zone:-E14s2,weekday,noon,2026-11-17,11:00,11:29,67,83.4,58.7,0.0,24.7,10.8,0.47
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,zone:-E14s2,weekend,afternoon,2026-11-14,15:30,15:59,60,166.0,149.0,0.0,17.0,18.0,0.64
+58af8eb2bd82540010390c30,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1,zone:-E14s2,weekend,noon,2026-11-15,12:00,12:29,71,83.2,35.1,0.0,48.1,6.8,0.53
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,view,weekday,afternoon,2026-11-09,15:30,15:59,109,128.9,,,,,0.25
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,view,weekday,afternoon,2026-11-10,15:00,15:29,122,169.1,,,,,0.22
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,view,weekday,afternoon,2026-11-11,14:30,15:00,129,57.3,,,,,0.18
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,view,weekday,afternoon,2026-11-12,14:00,14:29,112,57.2,,,,,0.22
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,view,weekday,afternoon,2026-11-13,15:30,15:59,134,84.5,,,,,0.21
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,view,weekday,afternoon,2026-11-16,14:00,14:29,93,74.8,,,,,0.24
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,view,weekday,afternoon,2026-11-17,15:30,15:59,124,160.3,,,,,0.18
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,view,weekday,dusk,2026-11-12,17:00,17:28,74,84.5,,,,,0.34
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,view,weekday,early_morning,2026-11-09,06:30,06:59,88,85.9,,,,,0.26
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,view,weekday,early_morning,2026-11-17,06:30,06:59,111,125.0,,,,,0.3
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,view,weekday,morning,2026-11-09,08:30,08:59,120,44.8,,,,,0.26
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,view,weekday,morning,2026-11-10,08:00,08:29,132,149.9,,,,,0.19
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,view,weekday,morning,2026-11-11,07:30,07:59,134,199.5,,,,,0.23
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,view,weekday,morning,2026-11-12,07:00,07:29,89,61.7,,,,,0.36
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,view,weekday,morning,2026-11-16,07:00,07:29,137,83.3,,,,,0.23
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,view,weekday,morning,2026-11-17,08:30,08:59,146,135.4,,,,,0.2
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,view,weekday,noon,2026-11-09,12:30,12:59,112,44.1,,,,,0.25
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,view,weekday,noon,2026-11-10,12:00,12:29,135,145.5,,,,,0.23
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,view,weekday,noon,2026-11-11,11:31,11:59,116,121.3,,,,,0.2
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,view,weekday,noon,2026-11-12,11:00,11:29,142,50.0,,,,,0.19
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,view,weekday,noon,2026-11-13,12:30,12:59,144,85.8,,,,,0.29
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,view,weekday,noon,2026-11-17,12:30,12:59,124,199.4,,,,,0.21
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,view,weekend,afternoon,2026-11-08,14:00,14:29,118,225.4,,,,,0.21
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,view,weekend,afternoon,2026-11-14,15:00,15:29,127,57.8,,,,,0.27
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,view,weekend,afternoon,2026-11-15,14:30,14:59,105,41.8,,,,,0.21
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,view,weekend,dusk,2026-11-08,17:00,17:28,89,83.6,,,,,0.23
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,view,weekend,morning,2026-11-14,08:00,08:29,104,92.4,,,,,0.24
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,view,weekend,noon,2026-11-08,11:00,11:29,105,48.9,,,,,0.18
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,view,weekend,noon,2026-11-14,12:00,12:29,142,196.6,,,,,0.18
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,view,weekend,noon,2026-11-15,11:30,11:59,141,108.3,,,,,0.15
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,zone:-E14a,weekday,afternoon,2026-11-11,14:30,14:59,76,38.1,38.0,0.0,0.1,2.3,0.5
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,zone:-E14a,weekday,afternoon,2026-11-12,14:00,14:29,66,40.7,38.4,0.0,2.3,2.8,0.39
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,zone:-E14a,weekday,afternoon,2026-11-13,15:30,15:59,63,38.1,37.1,0.0,1.0,2.5,0.5
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,zone:-E14a,weekday,early_morning,2026-11-17,06:30,06:59,65,38.0,37.5,0.0,0.5,2.0,1.0
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,zone:-E14a,weekday,morning,2026-11-09,08:30,08:59,86,38.0,37.0,0.0,1.0,2.0,1.0
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,zone:-E14a,weekday,morning,2026-11-10,08:00,08:29,99,38.0,37.5,0.0,0.5,2.0,1.0
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,zone:-E14a,weekday,morning,2026-11-11,07:30,07:59,89,38.0,37.0,0.0,1.0,2.0,1.0
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,zone:-E14a,weekday,morning,2026-11-16,07:00,07:29,103,38.0,37.5,0.0,0.5,2.0,1.0
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,zone:-E14a,weekday,morning,2026-11-17,08:30,08:59,114,40.3,39.3,0.0,1.0,2.2,0.5
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,zone:-E14a,weekday,noon,2026-11-10,12:00,12:29,73,96.0,90.0,0.0,6.0,5.0,0.75
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,zone:-E14a,weekday,noon,2026-11-11,11:35,11:59,74,39.7,39.1,0.0,0.6,2.2,0.5
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,zone:-E14a,weekday,noon,2026-11-12,11:00,11:29,99,42.5,42.0,0.0,0.5,2.5,0.32
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,zone:-E14a,weekday,noon,2026-11-13,12:30,12:59,85,121.2,112.7,0.0,8.5,4.8,0.42
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,zone:-E14a,weekday,noon,2026-11-17,12:30,12:59,62,42.4,41.3,0.0,1.1,3.4,0.5
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,zone:-E14a,weekend,afternoon,2026-11-14,15:00,15:29,61,54.5,52.1,0.0,2.4,2.9,0.5
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,zone:-E14a,weekend,noon,2026-11-14,12:00,12:29,104,45.0,42.1,0.0,3.0,2.3,0.33
+58b5752e17139d0010f35d5f,Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2,zone:-E14a,weekend,noon,2026-11-15,11:30,11:59,114,145.0,130.0,0.0,15.0,4.0,0.29
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,view,weekday,afternoon,2026-11-09,14:30,15:00,141,82.6,,,,,0.19
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,view,weekday,afternoon,2026-11-10,14:00,14:29,116,84.5,,,,,0.29
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,view,weekday,afternoon,2026-11-11,15:30,15:59,115,125.0,,,,,0.22
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,view,weekday,afternoon,2026-11-12,15:00,15:29,108,82.7,,,,,0.26
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,view,weekday,afternoon,2026-11-16,15:00,15:29,112,85.0,,,,,0.27
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,view,weekday,afternoon,2026-11-17,14:30,14:59,142,84.2,,,,,0.42
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,view,weekday,dusk,2026-11-09,17:30,17:59,107,43.9,,,,,0.19
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,view,weekday,dusk,2026-11-10,17:00,17:29,144,167.3,,,,,0.16
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,view,weekday,dusk,2026-11-11,18:30,18:49,78,84.2,,,,,0.34
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,view,weekday,dusk,2026-11-12,18:00,18:29,138,83.0,,,,,0.36
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,view,weekday,dusk,2026-11-13,17:30,17:59,119,141.0,,,,,0.19
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,view,weekday,dusk,2026-11-17,17:30,17:59,141,83.5,,,,,0.27
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,view,weekday,early_morning,2026-11-11,06:30,06:59,122,162.6,,,,,0.19
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,view,weekday,early_morning,2026-11-12,06:00,06:29,75,44.8,,,,,0.32
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,view,weekday,morning,2026-11-09,07:30,07:59,127,115.7,,,,,0.25
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,view,weekday,morning,2026-11-10,07:00,07:29,138,83.6,,,,,0.19
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,view,weekday,morning,2026-11-11,08:30,08:59,142,108.5,,,,,0.14
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,view,weekday,morning,2026-11-12,08:00,08:29,121,86.1,,,,,0.19
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,view,weekday,morning,2026-11-16,08:00,08:29,140,82.9,,,,,0.14
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,view,weekday,morning,2026-11-17,07:30,07:59,137,84.0,,,,,0.2
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,view,weekday,night,2026-11-09,20:30,20:59,93,70.1,,,,,0.22
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,view,weekday,night,2026-11-10,20:00,20:29,98,166.9,,,,,0.25
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,view,weekday,night,2026-11-11,21:30,21:59,104,84.9,,,,,0.26
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,view,weekday,night,2026-11-13,20:30,20:59,126,75.4,,,,,0.21
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,view,weekday,night,2026-11-16,21:00,21:29,96,80.0,,,,,0.21
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,view,weekday,noon,2026-11-09,11:30,11:59,141,223.3,,,,,0.17
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,view,weekday,noon,2026-11-10,11:00,11:29,138,84.0,,,,,0.34
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,view,weekday,noon,2026-11-12,12:00,12:29,97,204.0,,,,,0.22
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,view,weekday,noon,2026-11-13,11:30,11:59,102,83.3,,,,,0.27
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,view,weekday,noon,2026-11-16,12:00,12:29,122,83.8,,,,,0.2
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,view,weekday,noon,2026-11-17,11:30,11:59,143,84.2,,,,,0.17
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,view,weekend,afternoon,2026-11-08,15:00,15:29,146,84.0,,,,,0.46
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,view,weekend,afternoon,2026-11-14,14:09,14:29,95,83.3,,,,,0.5
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,view,weekend,afternoon,2026-11-15,15:30,15:59,145,84.1,,,,,0.44
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,view,weekend,dusk,2026-11-07,18:30,18:59,70,119.8,,,,,0.28
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,view,weekend,dusk,2026-11-08,18:00,18:29,97,83.7,,,,,0.27
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,view,weekend,dusk,2026-11-15,18:30,18:59,132,84.0,,,,,0.29
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,view,weekend,morning,2026-11-14,07:00,07:29,94,77.5,,,,,0.22
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,view,weekend,night,2026-11-07,21:30,21:59,137,84.1,,,,,0.41
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,view,weekend,night,2026-11-08,21:00,21:30,125,84.0,,,,,0.39
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,view,weekend,night,2026-11-15,21:30,21:59,142,46.3,,,,,0.15
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,view,weekend,noon,2026-11-08,12:00,12:29,123,83.7,,,,,0.21
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,view,weekend,noon,2026-11-14,11:00,11:29,136,169.1,,,,,0.2
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,view,weekend,noon,2026-11-15,12:30,12:59,135,84.1,,,,,0.2
+5a823d555058170011f6eaa2,Lý Tự Trọng - Hai Bà Trưng 1,view,weekend,other,2026-11-07,16:00,19:00,63,85.2,,,,,0.38
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekday,afternoon,2026-11-09,14:00,14:29,134,83.6,36.5,2.5,44.6,2.8,0.82
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekday,afternoon,2026-11-10,15:30,15:59,144,84.0,34.2,3.5,46.2,2.9,0.89
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekday,afternoon,2026-11-11,15:00,15:29,133,83.9,32.8,2.5,48.6,2.7,0.9
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekday,afternoon,2026-11-12,14:30,15:00,139,84.2,36.9,3.0,44.2,2.5,0.86
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekday,afternoon,2026-11-13,14:00,14:29,144,83.8,34.2,2.9,46.7,2.6,0.88
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekday,afternoon,2026-11-16,14:30,14:59,63,84.2,30.4,5.3,48.5,4.8,0.94
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekday,afternoon,2026-11-17,14:00,14:29,77,83.7,36.1,4.3,43.3,5.1,0.9
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekday,dusk,2026-11-09,17:00,17:29,116,83.7,36.6,4.3,42.8,4.5,0.86
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekday,dusk,2026-11-11,18:00,18:30,133,83.8,33.9,3.8,46.1,3.0,0.87
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekday,dusk,2026-11-12,17:30,17:59,142,84.1,34.4,3.6,46.2,2.4,0.86
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekday,dusk,2026-11-13,17:01,17:29,94,83.7,36.2,2.7,44.8,4.2,0.84
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekday,dusk,2026-11-17,17:00,17:29,144,83.9,36.6,2.9,44.4,1.7,0.97
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekday,early_morning,2026-11-09,05:00,05:29,144,59.9,25.2,2.9,31.7,2.0,0.92
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekday,early_morning,2026-11-10,06:30,06:59,143,84.1,34.7,2.9,46.5,2.3,0.79
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekday,early_morning,2026-11-11,06:00,06:29,143,83.8,33.9,2.3,47.6,2.6,0.95
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekday,early_morning,2026-11-12,05:30,05:59,145,83.8,34.8,3.5,45.5,2.3,0.78
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekday,early_morning,2026-11-16,05:30,05:59,139,83.9,34.7,3.6,45.5,2.2,0.75
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekday,early_morning,2026-11-17,05:00,05:29,145,59.9,25.3,2.1,32.5,1.9,0.87
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekday,midnight,2026-11-09,23:00,23:29,143,83.8,33.7,2.3,47.7,2.3,0.89
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekday,midnight,2026-11-10,00:30,00:59,144,59.8,24.8,4.2,30.8,2.2,0.92
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekday,midnight,2026-11-11,00:00,00:29,145,59.9,25.9,2.5,31.4,1.7,0.92
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekday,midnight,2026-11-13,23:00,23:29,145,83.9,35.4,2.9,45.7,2.2,0.95
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekday,midnight,2026-11-16,23:30,23:59,145,60.0,23.3,2.5,34.2,2.0,0.43
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekday,morning,2026-11-09,07:00,07:29,144,83.8,33.1,3.5,47.1,2.3,0.89
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekday,morning,2026-11-10,08:30,08:44,67,83.8,30.2,3.8,49.8,5.2,0.82
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekday,morning,2026-11-11,08:00,08:29,142,83.9,32.0,3.0,48.9,3.3,0.97
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekday,morning,2026-11-12,07:30,07:59,145,83.9,31.2,2.9,49.8,2.4,0.94
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekday,morning,2026-11-16,07:30,07:59,145,84.1,31.4,2.9,49.8,1.9,0.97
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekday,morning,2026-11-17,07:00,07:29,144,84.0,31.6,2.9,49.4,2.5,0.86
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekday,night,2026-11-09,20:00,20:29,129,83.7,33.7,3.2,46.8,2.2,0.91
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekday,night,2026-11-10,21:30,21:59,142,83.8,34.5,2.4,46.9,2.7,0.86
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekday,night,2026-11-11,21:00,21:29,144,84.0,33.3,2.9,47.7,2.2,0.92
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekday,night,2026-11-13,20:00,20:29,126,83.8,34.6,3.3,45.8,2.5,0.88
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekday,night,2026-11-16,20:30,20:59,145,83.9,34.1,2.9,46.9,3.0,0.92
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekday,noon,2026-11-09,11:00,11:29,144,83.9,36.1,2.9,44.8,3.1,0.86
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekday,noon,2026-11-10,12:30,12:59,143,84.0,34.0,3.5,46.5,3.0,0.89
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekday,noon,2026-11-12,11:30,11:59,144,84.0,32.7,3.5,47.8,2.2,0.92
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekday,noon,2026-11-13,11:00,11:29,144,84.0,34.5,2.9,46.6,3.0,0.95
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekday,noon,2026-11-17,11:00,11:29,145,84.0,35.5,2.9,45.6,3.0,0.95
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekend,afternoon,2026-11-08,14:30,14:59,145,83.9,33.5,2.9,47.5,2.4,0.92
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekend,afternoon,2026-11-14,15:30,15:59,144,83.7,36.2,2.3,45.1,2.4,0.92
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekend,afternoon,2026-11-15,15:00,15:29,145,83.9,36.7,2.9,44.3,3.1,0.97
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekend,dusk,2026-11-07,18:00,18:29,127,84.0,38.1,2.0,43.9,2.2,0.85
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekend,dusk,2026-11-08,17:30,17:59,145,84.0,36.0,2.9,45.0,2.7,0.92
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekend,dusk,2026-11-15,18:00,18:29,144,84.0,34.1,3.5,46.3,2.2,0.92
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekend,early_morning,2026-11-08,05:30,05:59,144,84.0,35.5,2.9,45.6,3.0,0.85
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekend,early_morning,2026-11-14,06:30,06:59,145,84.0,34.5,3.5,46.0,2.0,0.95
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekend,early_morning,2026-11-15,06:00,06:29,143,84.0,35.0,2.3,46.7,3.0,0.95
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekend,midnight,2026-11-07,00:00,00:29,143,60.1,23.1,3.4,33.6,1.9,0.81
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekend,midnight,2026-11-08,23:30,23:59,143,236.0,34.5,13.2,188.3,11.0,0.39
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekend,midnight,2026-11-15,00:00,00:29,145,60.0,26.5,1.7,31.8,2.0,0.84
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekend,morning,2026-11-08,07:30,08:00,144,84.1,32.1,3.5,48.5,3.3,0.89
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekend,morning,2026-11-14,08:30,08:59,145,84.0,31.5,2.3,50.2,3.0,0.97
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekend,morning,2026-11-15,08:00,08:29,143,83.8,30.9,3.5,49.4,1.8,0.96
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekend,night,2026-11-07,21:00,21:29,144,84.0,35.5,2.9,45.6,2.0,0.95
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekend,night,2026-11-08,20:30,20:59,144,83.9,39.5,2.3,42.0,2.6,0.84
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekend,night,2026-11-15,21:00,21:29,138,83.9,33.4,3.0,47.4,3.2,0.97
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekend,noon,2026-11-08,11:30,11:59,142,83.8,33.0,3.0,47.8,2.0,0.93
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekend,noon,2026-11-14,12:30,12:59,143,84.0,36.6,2.3,45.0,2.5,0.92
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekend,noon,2026-11-15,12:00,12:29,144,83.9,33.7,3.5,46.7,2.5,0.93
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,light:lamp,weekend,other,2026-11-07,16:00,16:14,67,83.7,33.9,2.5,47.3,4.4,0.86
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekday,afternoon,2026-11-09,14:00,14:29,132,83.6,,,,,0.29
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekday,afternoon,2026-11-10,15:30,15:59,142,87.5,,,,,0.18
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekday,afternoon,2026-11-11,15:00,15:29,133,84.0,,,,,0.23
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekday,afternoon,2026-11-12,14:30,15:00,139,83.2,,,,,0.22
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekday,afternoon,2026-11-13,14:00,14:29,144,83.3,,,,,0.29
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekday,afternoon,2026-11-16,14:30,14:59,71,85.0,,,,,0.26
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekday,afternoon,2026-11-17,14:00,14:29,76,84.6,,,,,0.28
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekday,dusk,2026-11-09,17:00,17:29,113,146.6,,,,,0.19
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekday,dusk,2026-11-11,18:00,18:30,121,124.2,,,,,0.24
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekday,dusk,2026-11-12,17:30,17:59,126,83.4,,,,,0.27
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekday,dusk,2026-11-13,17:01,17:29,91,85.2,,,,,0.23
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekday,dusk,2026-11-17,17:00,17:29,141,87.9,,,,,0.23
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekday,early_morning,2026-11-10,06:30,06:59,140,168.6,,,,,0.24
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekday,early_morning,2026-11-11,06:00,06:29,139,85.4,,,,,0.12
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekday,early_morning,2026-11-12,05:31,05:59,81,86.4,,,,,0.23
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekday,early_morning,2026-11-16,05:36,05:59,62,62.7,,,,,0.39
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekday,midnight,2026-11-13,23:00,23:29,62,133.5,,,,,0.43
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekday,morning,2026-11-09,07:00,07:29,141,83.1,,,,,0.26
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekday,morning,2026-11-10,08:30,08:44,67,83.4,,,,,0.41
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekday,morning,2026-11-11,08:00,08:29,140,83.7,,,,,0.32
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekday,morning,2026-11-12,07:30,07:59,135,84.1,,,,,0.32
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekday,morning,2026-11-16,07:30,07:59,144,84.1,,,,,0.52
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekday,morning,2026-11-17,07:00,07:29,144,84.1,,,,,0.25
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekday,night,2026-11-09,20:00,20:29,95,84.2,,,,,0.25
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekday,night,2026-11-10,21:30,21:59,102,146.5,,,,,0.28
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekday,night,2026-11-11,21:00,21:29,114,84.0,,,,,0.28
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekday,night,2026-11-13,20:01,20:29,115,41.9,,,,,0.21
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekday,night,2026-11-16,20:30,20:59,111,41.7,,,,,0.27
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekday,noon,2026-11-09,11:00,11:29,143,84.4,,,,,0.17
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekday,noon,2026-11-10,12:30,12:59,143,85.2,,,,,0.16
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekday,noon,2026-11-12,11:30,11:59,144,83.6,,,,,0.28
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekday,noon,2026-11-13,11:00,11:29,144,84.5,,,,,0.25
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekday,noon,2026-11-17,11:00,11:29,145,84.1,,,,,0.35
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekend,afternoon,2026-11-08,14:30,14:59,142,233.9,,,,,0.19
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekend,afternoon,2026-11-14,15:30,15:59,144,83.4,,,,,0.16
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekend,afternoon,2026-11-15,15:00,15:29,144,66.2,,,,,0.15
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekend,dusk,2026-11-07,18:01,18:29,105,62.5,,,,,0.22
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekend,dusk,2026-11-08,17:30,17:59,109,99.4,,,,,0.3
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekend,dusk,2026-11-15,18:00,18:29,119,74.4,,,,,0.22
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekend,early_morning,2026-11-08,05:31,05:59,86,140.8,,,,,0.24
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekend,early_morning,2026-11-14,06:30,06:59,140,83.8,,,,,0.24
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekend,morning,2026-11-08,07:30,08:00,135,84.8,,,,,0.41
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekend,morning,2026-11-14,08:30,08:59,142,84.1,,,,,0.34
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekend,morning,2026-11-15,08:00,08:29,107,84.1,,,,,0.22
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekend,night,2026-11-07,21:00,21:29,120,125.5,,,,,0.35
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekend,night,2026-11-08,20:30,20:59,82,67.5,,,,,0.25
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekend,night,2026-11-15,21:00,21:29,113,88.1,,,,,0.25
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekend,noon,2026-11-08,11:30,11:59,140,87.7,,,,,0.2
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekend,noon,2026-11-14,12:30,12:59,143,83.0,,,,,0.24
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekend,noon,2026-11-15,12:00,12:29,144,83.7,,,,,0.22
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,view,weekend,other,2026-11-07,16:00,16:14,67,77.0,,,,,0.26
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,zone:E16,weekday,afternoon,2026-11-09,14:00,14:29,109,83.4,52.7,0.0,30.7,2.6,0.39
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,zone:E16,weekday,afternoon,2026-11-10,15:30,15:59,68,48.1,46.0,0.0,2.1,3.3,0.62
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,zone:E16,weekday,afternoon,2026-11-11,15:00,15:29,118,58.4,53.5,0.0,4.9,2.4,0.34
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,zone:E16,weekday,afternoon,2026-11-12,14:30,15:00,122,84.5,55.8,0.0,28.7,3.3,0.52
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,zone:E16,weekday,afternoon,2026-11-13,14:00,14:29,133,165.9,117.0,0.0,48.9,4.9,0.33
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,zone:E16,weekday,afternoon,2026-11-17,14:00,14:29,70,78.5,51.0,0.0,27.5,4.5,0.32
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,zone:E16,weekday,dusk,2026-11-09,17:00,17:27,65,88.8,84.6,0.0,4.1,5.8,0.44
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,zone:E16,weekday,dusk,2026-11-17,17:00,17:29,76,60.4,48.2,0.0,12.1,3.5,0.32
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,zone:E16,weekday,early_morning,2026-11-10,06:30,06:59,86,83.6,75.8,0.0,7.7,3.3,0.39
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,zone:E16,weekday,morning,2026-11-09,07:01,07:29,83,84.6,53.4,0.0,31.2,5.4,0.34
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,zone:E16,weekday,morning,2026-11-11,08:00,08:29,93,43.9,38.1,0.0,5.8,3.0,0.33
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,zone:E16,weekday,morning,2026-11-16,07:30,07:59,88,40.6,34.5,0.0,6.0,1.8,0.32
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,zone:E16,weekday,morning,2026-11-17,07:00,07:29,91,84.3,63.4,0.0,20.9,3.0,0.44
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,zone:E16,weekday,noon,2026-11-09,11:00,11:29,95,84.0,79.5,0.0,4.4,5.1,0.47
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,zone:E16,weekday,noon,2026-11-10,12:30,12:59,102,84.9,66.6,0.0,18.3,3.4,0.31
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,zone:E16,weekday,noon,2026-11-12,11:30,11:59,120,83.3,68.1,0.0,15.1,3.0,0.28
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,zone:E16,weekday,noon,2026-11-13,11:00,11:29,119,166.5,136.8,0.0,29.7,6.0,0.39
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,zone:E16,weekday,noon,2026-11-17,11:00,11:29,121,84.8,70.0,0.0,14.8,3.2,0.41
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,zone:E16,weekend,afternoon,2026-11-08,14:30,14:59,94,84.6,41.2,0.0,43.4,4.8,0.38
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,zone:E16,weekend,afternoon,2026-11-14,15:30,15:59,109,83.4,39.3,0.0,44.1,3.1,0.45
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,zone:E16,weekend,afternoon,2026-11-15,15:00,15:29,111,83.7,47.5,0.0,36.2,3.8,0.37
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,zone:E16,weekend,morning,2026-11-08,07:30,07:59,84,84.8,57.2,0.0,27.6,3.2,0.7
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,zone:E16,weekend,morning,2026-11-14,08:30,08:59,106,83.9,60.1,0.0,23.8,2.7,0.43
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,zone:E16,weekend,noon,2026-11-08,11:30,11:58,74,71.1,66.9,0.0,4.2,3.3,0.31
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,zone:E16,weekend,noon,2026-11-14,12:30,12:59,120,84.9,43.8,0.0,41.1,3.4,0.35
+5ad0621c98d8fc001102e268,Lý Tự Trọng - Hai Bà Trưng 2,zone:E16,weekend,noon,2026-11-15,12:00,12:29,106,165.3,139.3,0.0,26.0,7.2,0.35
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekday,afternoon,2026-11-09,14:30,15:00,136,168.3,,,,,0.23
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekday,afternoon,2026-11-10,14:00,14:30,120,84.3,,,,,0.27
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekday,afternoon,2026-11-11,15:30,15:59,111,83.4,,,,,0.28
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekday,afternoon,2026-11-12,15:00,15:29,125,47.0,,,,,0.2
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekday,afternoon,2026-11-16,15:00,15:29,107,77.6,,,,,0.22
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekday,afternoon,2026-11-17,14:30,14:59,135,209.1,,,,,0.22
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekday,dusk,2026-11-09,17:30,17:59,98,61.9,,,,,0.23
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekday,dusk,2026-11-10,17:00,17:29,141,164.4,,,,,0.3
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekday,dusk,2026-11-11,18:30,18:49,72,42.0,,,,,0.3
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekday,dusk,2026-11-12,18:00,18:29,125,83.1,,,,,0.19
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekday,dusk,2026-11-13,17:30,17:59,123,67.0,,,,,0.22
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekday,dusk,2026-11-17,17:30,17:59,131,222.8,,,,,0.17
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekday,early_morning,2026-11-09,05:30,05:59,61,111.7,,,,,0.37
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekday,early_morning,2026-11-11,06:30,06:59,111,83.8,,,,,0.31
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekday,early_morning,2026-11-12,06:00,06:29,80,84.4,,,,,0.28
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekday,early_morning,2026-11-16,06:00,06:29,86,84.0,,,,,0.29
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekday,midnight,2026-11-10,23:00,23:29,67,202.8,,,,,0.3
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekday,midnight,2026-11-13,23:30,23:59,78,236.8,,,,,0.29
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekday,morning,2026-11-09,07:30,07:59,130,84.2,,,,,0.2
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekday,morning,2026-11-10,07:00,07:29,123,168.5,,,,,0.26
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekday,morning,2026-11-11,08:30,08:59,140,83.8,,,,,0.36
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekday,morning,2026-11-12,08:00,08:29,139,164.6,,,,,0.26
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekday,morning,2026-11-16,08:00,08:29,140,83.7,,,,,0.25
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekday,morning,2026-11-17,07:30,07:59,136,84.2,,,,,0.33
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekday,night,2026-11-09,20:30,20:59,111,147.5,,,,,0.19
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekday,night,2026-11-10,20:00,20:29,94,84.9,,,,,0.25
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekday,night,2026-11-11,21:30,21:59,108,87.8,,,,,0.27
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekday,night,2026-11-13,20:30,20:59,126,88.2,,,,,0.2
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekday,night,2026-11-16,21:00,21:29,106,84.0,,,,,0.29
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekday,noon,2026-11-09,11:30,11:59,133,83.4,,,,,0.21
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekday,noon,2026-11-10,11:00,11:29,134,84.3,,,,,0.32
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekday,noon,2026-11-12,12:00,12:29,86,152.0,,,,,0.21
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekday,noon,2026-11-13,11:30,11:59,96,127.2,,,,,0.26
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekday,noon,2026-11-16,12:00,12:29,116,84.3,,,,,0.25
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekday,noon,2026-11-17,11:30,11:59,131,83.4,,,,,0.28
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekend,afternoon,2026-11-08,15:00,15:29,100,78.2,,,,,0.26
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekend,afternoon,2026-11-14,14:09,14:29,78,91.0,,,,,0.24
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekend,afternoon,2026-11-15,15:30,15:59,117,209.9,,,,,0.23
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekend,dusk,2026-11-07,18:30,18:59,79,190.0,,,,,0.23
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekend,dusk,2026-11-08,18:00,18:29,111,72.5,,,,,0.31
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekend,dusk,2026-11-15,18:30,18:59,101,76.2,,,,,0.22
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekend,early_morning,2026-11-08,06:00,06:29,76,82.8,,,,,0.23
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekend,early_morning,2026-11-15,06:30,06:59,70,125.2,,,,,0.42
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekend,morning,2026-11-08,08:00,08:29,104,84.0,,,,,0.48
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekend,morning,2026-11-14,07:00,07:29,116,84.2,,,,,0.34
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekend,morning,2026-11-15,08:30,08:59,100,210.1,,,,,0.36
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekend,night,2026-11-07,21:30,21:59,138,73.4,,,,,0.16
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekend,night,2026-11-08,21:00,21:29,101,179.3,,,,,0.29
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekend,night,2026-11-15,21:30,21:59,98,41.2,,,,,0.29
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekend,noon,2026-11-08,12:00,12:29,124,140.3,,,,,0.21
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekend,noon,2026-11-14,11:00,11:29,132,84.0,,,,,0.25
+5deb576d1dc17d7c5515ad0b,Nam Kỳ Khởi Nghĩa - Lý Tự Trọng,view,weekend,noon,2026-11-15,12:30,12:59,141,164.8,,,,,0.28
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,view,weekday,afternoon,2026-11-09,15:30,15:59,131,61.9,,,,,0.2
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,view,weekday,afternoon,2026-11-10,15:00,15:29,144,162.0,,,,,0.21
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,view,weekday,afternoon,2026-11-11,14:36,14:59,109,44.5,,,,,0.19
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,view,weekday,afternoon,2026-11-12,14:00,14:29,124,85.3,,,,,0.23
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,view,weekday,afternoon,2026-11-13,15:30,15:59,144,83.2,,,,,0.2
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,view,weekday,afternoon,2026-11-16,14:00,14:29,106,43.8,,,,,0.18
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,view,weekday,afternoon,2026-11-17,15:30,15:59,135,162.7,,,,,0.18
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,view,weekday,dusk,2026-11-09,18:30,18:59,112,84.8,,,,,0.27
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,view,weekday,dusk,2026-11-11,17:33,17:59,100,168.5,,,,,0.2
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,view,weekday,dusk,2026-11-12,17:00,17:29,126,83.6,,,,,0.17
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,view,weekday,dusk,2026-11-17,18:30,18:59,121,238.8,,,,,0.22
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,view,weekday,early_morning,2026-11-09,06:30,06:59,112,125.8,,,,,0.21
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,view,weekday,early_morning,2026-11-10,06:00,06:29,82,168.3,,,,,0.28
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,view,weekday,early_morning,2026-11-17,06:30,06:59,123,86.3,,,,,0.34
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,view,weekday,morning,2026-11-09,07:00,08:59,105,82.9,,,,,0.32
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,view,weekday,morning,2026-11-10,08:00,08:29,120,114.5,,,,,0.22
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,view,weekday,morning,2026-11-11,07:30,07:59,120,209.9,,,,,0.32
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,view,weekday,morning,2026-11-12,07:00,07:29,127,193.5,,,,,0.18
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,view,weekday,morning,2026-11-16,07:00,07:30,134,84.7,,,,,0.27
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,view,weekday,morning,2026-11-17,08:30,08:59,138,75.9,,,,,0.25
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,view,weekday,night,2026-11-09,21:30,21:59,101,72.3,,,,,0.37
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,view,weekday,night,2026-11-10,21:00,21:29,107,200.9,,,,,0.2
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,view,weekday,night,2026-11-11,20:30,20:59,110,92.8,,,,,0.23
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,view,weekday,night,2026-11-13,21:30,21:59,118,47.5,,,,,0.23
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,view,weekday,night,2026-11-16,20:00,20:29,108,105.9,,,,,0.25
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,view,weekday,noon,2026-11-09,12:30,12:59,118,95.9,,,,,0.22
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,view,weekday,noon,2026-11-10,12:00,12:29,136,102.9,,,,,0.17
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,view,weekday,noon,2026-11-11,11:34,11:59,111,102.8,,,,,0.21
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,view,weekday,noon,2026-11-12,11:00,11:30,130,125.0,,,,,0.19
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,view,weekday,noon,2026-11-13,12:30,12:59,138,223.3,,,,,0.2
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,view,weekday,noon,2026-11-17,12:30,12:59,135,74.1,,,,,0.17
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,view,weekend,afternoon,2026-11-08,14:00,14:29,142,146.8,,,,,0.18
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,view,weekend,afternoon,2026-11-14,15:00,15:29,141,87.6,,,,,0.21
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,view,weekend,afternoon,2026-11-15,14:30,14:59,139,53.8,,,,,0.21
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,view,weekend,dusk,2026-11-07,17:39,18:00,81,229.5,,,,,0.28
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,view,weekend,dusk,2026-11-08,17:00,17:29,136,72.4,,,,,0.18
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,view,weekend,dusk,2026-11-15,17:30,18:00,130,53.4,,,,,0.22
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,view,weekend,morning,2026-11-14,08:00,08:29,87,84.4,,,,,0.27
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,view,weekend,morning,2026-11-15,07:30,07:59,75,170.6,,,,,0.41
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,view,weekend,night,2026-11-07,20:30,20:59,141,84.3,,,,,0.29
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,view,weekend,night,2026-11-08,20:00,20:30,135,62.4,,,,,0.19
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,view,weekend,night,2026-11-15,20:30,20:59,146,83.2,,,,,0.18
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,view,weekend,noon,2026-11-08,11:00,11:29,118,167.9,,,,,0.23
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,view,weekend,noon,2026-11-14,12:00,12:29,141,78.8,,,,,0.17
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,view,weekend,noon,2026-11-15,11:30,11:59,136,84.6,,,,,0.24
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,zone:J3,weekday,afternoon,2026-11-09,15:30,15:59,85,38.0,37.0,0.0,1.0,3.0,1.0
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,zone:J3,weekday,afternoon,2026-11-10,15:00,15:29,129,83.9,79.0,0.0,5.0,2.5,0.38
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,zone:J3,weekday,afternoon,2026-11-11,14:36,14:59,98,40.3,39.6,0.0,0.7,1.7,0.38
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,zone:J3,weekday,afternoon,2026-11-12,14:00,14:29,113,163.8,161.0,0.0,2.8,7.4,0.39
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,zone:J3,weekday,afternoon,2026-11-13,15:30,15:59,140,83.3,80.6,0.0,2.6,2.3,0.4
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,zone:J3,weekday,afternoon,2026-11-16,14:00,14:29,76,58.1,55.0,0.0,3.1,2.6,0.46
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,zone:J3,weekday,afternoon,2026-11-17,15:30,15:59,107,162.0,159.5,0.0,2.5,8.0,0.44
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,zone:J3,weekday,dusk,2026-11-09,18:30,18:59,103,59.7,56.0,0.0,3.7,2.2,0.35
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,zone:J3,weekday,dusk,2026-11-11,17:33,17:59,87,49.8,49.1,0.0,0.7,4.4,0.5
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,zone:J3,weekday,dusk,2026-11-12,17:00,17:29,119,46.1,45.7,0.0,0.5,1.5,0.5
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,zone:J3,weekday,dusk,2026-11-17,18:30,18:59,86,38.0,36.0,0.0,2.0,3.0,1.0
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,zone:J3,weekday,early_morning,2026-11-17,06:30,06:59,70,38.3,37.7,0.0,0.6,3.2,0.5
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,zone:J3,weekday,morning,2026-11-09,08:30,08:59,89,38.0,37.5,0.0,0.5,2.0,1.0
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,zone:J3,weekday,morning,2026-11-10,08:00,08:29,98,38.0,37.5,0.0,0.5,2.0,1.0
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,zone:J3,weekday,morning,2026-11-11,07:30,07:59,93,45.5,44.5,0.0,1.0,2.5,0.5
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,zone:J3,weekday,morning,2026-11-12,07:00,07:29,91,38.0,37.5,0.0,0.5,1.0,1.0
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,zone:J3,weekday,morning,2026-11-16,07:00,07:29,95,41.2,40.5,0.0,0.7,1.6,0.5
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,zone:J3,weekday,morning,2026-11-17,08:30,08:59,112,38.0,37.5,0.0,0.5,2.0,1.0
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,zone:J3,weekday,night,2026-11-10,21:00,21:29,61,38.0,36.5,0.0,1.5,3.0,1.0
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,zone:J3,weekday,night,2026-11-11,20:31,20:59,64,38.0,37.5,0.0,0.5,3.0,1.0
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,zone:J3,weekday,night,2026-11-13,21:30,21:59,85,38.0,37.0,0.0,1.0,2.0,1.0
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,zone:J3,weekday,night,2026-11-16,20:00,20:29,72,38.0,37.5,0.0,0.5,2.0,1.0
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,zone:J3,weekday,noon,2026-11-09,12:30,12:59,69,38.0,37.0,0.0,1.0,2.0,1.0
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,zone:J3,weekday,noon,2026-11-10,12:00,12:29,113,59.7,57.9,0.0,1.8,2.5,0.5
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,zone:J3,weekday,noon,2026-11-11,11:34,11:59,75,38.0,37.5,0.0,0.5,3.0,1.0
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,zone:J3,weekday,noon,2026-11-12,11:00,11:30,95,44.4,43.7,0.0,0.7,2.2,0.5
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,zone:J3,weekday,noon,2026-11-13,12:30,12:58,116,168.2,155.0,0.0,13.1,5.9,0.5
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,zone:J3,weekday,noon,2026-11-17,12:30,12:59,98,98.2,94.5,0.0,3.7,4.4,0.43
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,zone:J3,weekend,afternoon,2026-11-08,14:00,14:29,108,70.3,68.1,0.0,2.1,2.8,0.38
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,zone:J3,weekend,afternoon,2026-11-14,15:00,15:29,136,87.7,85.8,0.0,1.9,2.1,0.32
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,zone:J3,weekend,afternoon,2026-11-15,14:30,14:59,130,43.5,43.1,0.0,0.4,2.1,0.35
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,zone:J3,weekend,dusk,2026-11-07,17:39,18:00,67,73.3,70.9,0.0,2.4,7.0,0.75
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,zone:J3,weekend,dusk,2026-11-08,17:00,17:29,94,49.0,49.0,0.0,0.0,2.0,0.5
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,zone:J3,weekend,dusk,2026-11-15,17:30,18:00,106,42.2,41.2,0.0,1.0,1.8,0.33
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,zone:J3,weekend,night,2026-11-07,20:30,20:59,140,168.8,148.1,0.0,20.6,4.7,0.37
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,zone:J3,weekend,night,2026-11-08,20:00,20:30,121,72.4,69.5,0.0,2.9,2.6,0.57
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,zone:J3,weekend,night,2026-11-15,20:30,20:59,143,79.4,77.6,0.0,1.7,2.2,0.4
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,zone:J3,weekend,noon,2026-11-08,11:00,11:28,67,38.1,38.0,0.0,0.1,2.5,0.5
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,zone:J3,weekend,noon,2026-11-14,12:00,12:29,103,127.0,122.5,0.0,4.5,5.0,0.67
+5deb576d1dc17d7c5515ad14,Lý Tự Trọng - Đồng Khởi,zone:J3,weekend,noon,2026-11-15,11:30,11:59,103,42.9,42.3,0.0,0.5,1.3,0.5
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekday,afternoon,2026-11-09,14:30,14:59,120,83.4,,,,,0.24
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekday,afternoon,2026-11-10,14:00,14:29,122,53.6,,,,,0.19
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekday,afternoon,2026-11-11,15:30,15:59,107,81.5,,,,,0.18
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekday,afternoon,2026-11-12,15:00,15:29,112,84.6,,,,,0.18
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekday,afternoon,2026-11-16,15:02,15:28,93,58.0,,,,,0.23
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekday,afternoon,2026-11-17,14:30,14:59,119,168.9,,,,,0.34
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekday,dusk,2026-11-09,17:30,17:59,118,69.5,,,,,0.18
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekday,dusk,2026-11-10,17:00,17:29,139,170.2,,,,,0.17
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekday,dusk,2026-11-11,18:30,18:49,78,49.2,,,,,0.22
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekday,dusk,2026-11-12,18:00,18:29,139,167.5,,,,,0.23
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekday,dusk,2026-11-13,17:30,17:59,123,48.5,,,,,0.16
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekday,dusk,2026-11-17,17:30,17:59,138,99.9,,,,,0.18
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekday,early_morning,2026-11-09,05:30,05:59,70,63.5,,,,,0.25
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekday,early_morning,2026-11-11,06:30,06:59,132,168.4,,,,,0.26
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekday,early_morning,2026-11-12,06:00,06:29,105,168.1,,,,,0.27
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekday,early_morning,2026-11-16,06:00,06:29,91,114.7,,,,,0.22
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekday,midnight,2026-11-13,23:30,23:59,60,102.8,,,,,0.36
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekday,morning,2026-11-09,07:30,07:59,129,64.7,,,,,0.19
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekday,morning,2026-11-10,07:00,07:29,132,126.1,,,,,0.19
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekday,morning,2026-11-11,08:30,08:59,129,141.9,,,,,0.19
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekday,morning,2026-11-12,08:00,08:29,140,168.4,,,,,0.21
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekday,morning,2026-11-16,08:00,08:29,141,168.2,,,,,0.18
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekday,morning,2026-11-17,07:30,07:59,138,168.7,,,,,0.23
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekday,night,2026-11-09,20:30,20:59,101,159.6,,,,,0.23
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekday,night,2026-11-10,20:00,20:29,102,226.2,,,,,0.24
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekday,night,2026-11-11,21:30,21:59,109,90.1,,,,,0.23
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekday,night,2026-11-13,20:30,20:59,117,100.8,,,,,0.25
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekday,night,2026-11-16,21:00,21:29,118,48.4,,,,,0.22
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekday,noon,2026-11-09,11:30,11:59,134,84.1,,,,,0.21
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekday,noon,2026-11-10,11:00,11:29,134,83.0,,,,,0.22
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekday,noon,2026-11-12,12:00,12:29,92,70.3,,,,,0.19
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekday,noon,2026-11-13,11:30,11:59,97,76.0,,,,,0.23
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekday,noon,2026-11-16,12:00,12:29,115,125.8,,,,,0.28
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekday,noon,2026-11-17,11:30,11:59,134,126.7,,,,,0.18
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekend,afternoon,2026-11-08,15:00,15:29,114,189.2,,,,,0.2
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekend,afternoon,2026-11-14,14:09,14:29,80,72.7,,,,,0.22
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekend,afternoon,2026-11-15,15:30,15:59,118,198.9,,,,,0.22
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekend,dusk,2026-11-07,18:30,18:59,72,66.3,,,,,0.24
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekend,dusk,2026-11-08,18:00,18:29,111,77.8,,,,,0.27
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekend,dusk,2026-11-15,18:30,18:59,112,77.7,,,,,0.21
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekend,early_morning,2026-11-08,06:00,06:29,70,169.8,,,,,0.27
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekend,early_morning,2026-11-15,06:30,06:59,64,204.0,,,,,0.32
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekend,morning,2026-11-08,08:00,08:29,94,126.5,,,,,0.23
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekend,morning,2026-11-14,07:00,07:29,112,167.8,,,,,0.23
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekend,morning,2026-11-15,08:30,08:59,111,78.2,,,,,0.23
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekend,night,2026-11-07,21:30,21:59,109,210.1,,,,,0.27
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekend,night,2026-11-08,21:00,21:29,88,126.8,,,,,0.29
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekend,night,2026-11-15,21:30,21:59,97,182.3,,,,,0.27
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekend,noon,2026-11-08,12:00,12:29,122,78.0,,,,,0.22
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekend,noon,2026-11-14,11:00,11:29,121,55.5,,,,,0.2
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,view,weekend,noon,2026-11-15,12:30,12:59,129,112.0,,,,,0.26
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,zone:E5,weekday,afternoon,2026-11-09,14:30,14:59,60,38.0,36.5,0.0,1.5,3.0,1.0
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,zone:E5,weekday,afternoon,2026-11-11,15:31,15:57,61,40.3,39.7,0.0,0.6,3.1,0.5
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,zone:E5,weekday,dusk,2026-11-10,17:00,17:29,85,62.0,60.5,0.0,1.5,3.0,0.5
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,zone:E5,weekday,morning,2026-11-09,07:30,07:59,73,38.0,37.5,0.0,0.5,2.0,1.0
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,zone:E5,weekday,morning,2026-11-10,07:00,07:29,70,38.0,37.5,0.0,0.5,2.0,1.0
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,zone:E5,weekday,morning,2026-11-12,08:00,08:29,63,40.6,40.2,0.0,0.4,2.8,0.5
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,zone:E5,weekday,morning,2026-11-16,08:00,08:29,85,38.0,37.0,0.0,1.0,3.0,1.0
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,zone:E5,weekday,morning,2026-11-17,07:30,07:59,89,100.5,97.5,0.0,3.0,4.0,0.38
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,zone:E5,weekday,noon,2026-11-09,11:30,11:59,71,38.0,37.5,0.0,0.5,3.0,1.0
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,zone:E5,weekday,noon,2026-11-10,11:00,11:29,78,39.8,39.4,0.0,0.4,2.6,0.5
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,zone:E5,weekday,noon,2026-11-17,11:30,11:59,67,38.1,37.5,0.0,0.6,2.1,0.5
+5deb576d1dc17d7c5515ad16,Nguyễn Thị Minh Khai - Pasteur,zone:E5,weekend,noon,2026-11-14,11:00,11:29,64,38.6,38.3,0.0,0.3,6.8,0.5
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekday,afternoon,2026-11-09,15:30,15:59,142,84.2,,,,,0.44
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekday,afternoon,2026-11-10,15:00,15:29,145,83.7,,,,,0.36
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekday,afternoon,2026-11-11,14:30,14:59,136,83.8,,,,,0.36
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekday,afternoon,2026-11-12,14:00,14:29,125,84.7,,,,,0.31
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekday,afternoon,2026-11-13,15:30,15:59,144,84.0,,,,,0.5
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekday,afternoon,2026-11-16,14:00,14:29,110,84.1,,,,,0.35
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekday,afternoon,2026-11-17,15:30,15:59,144,84.6,,,,,0.37
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekday,dusk,2026-11-09,18:30,18:59,117,85.6,,,,,0.21
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekday,dusk,2026-11-11,17:33,17:59,101,84.2,,,,,0.21
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekday,dusk,2026-11-12,17:00,17:29,127,84.5,,,,,0.43
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekday,dusk,2026-11-17,18:30,18:59,138,40.1,,,,,0.16
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekday,early_morning,2026-11-09,06:30,06:59,134,84.1,,,,,0.29
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekday,early_morning,2026-11-10,06:00,06:29,114,72.8,,,,,0.26
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekday,early_morning,2026-11-11,05:30,05:59,81,84.4,,,,,0.36
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekday,early_morning,2026-11-17,06:30,06:59,136,84.3,,,,,0.29
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekday,midnight,2026-11-11,23:30,23:58,70,41.0,,,,,0.3
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekday,midnight,2026-11-13,00:30,00:59,76,59.9,,,,,0.36
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekday,midnight,2026-11-16,23:00,23:29,65,167.2,,,,,0.44
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekday,morning,2026-11-09,08:30,08:59,144,84.3,,,,,0.17
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekday,morning,2026-11-10,08:00,08:29,145,84.1,,,,,0.27
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekday,morning,2026-11-11,07:30,07:59,143,83.3,,,,,0.19
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekday,morning,2026-11-12,07:00,07:29,136,84.1,,,,,0.27
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekday,morning,2026-11-16,07:00,07:29,144,83.9,,,,,0.31
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekday,morning,2026-11-17,08:30,08:59,145,84.5,,,,,0.41
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekday,night,2026-11-09,21:30,21:59,117,211.0,,,,,0.21
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekday,night,2026-11-10,21:00,21:29,119,102.0,,,,,0.26
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekday,night,2026-11-11,20:30,20:59,115,83.8,,,,,0.31
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekday,night,2026-11-13,21:30,21:59,133,84.0,,,,,0.24
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekday,night,2026-11-16,20:00,20:29,132,168.6,,,,,0.2
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekday,noon,2026-11-09,12:30,12:59,141,84.3,,,,,0.36
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekday,noon,2026-11-10,12:00,12:30,141,84.4,,,,,0.31
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekday,noon,2026-11-11,11:31,11:59,118,84.0,,,,,0.31
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekday,noon,2026-11-12,11:00,11:29,143,84.2,,,,,0.31
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekday,noon,2026-11-13,12:30,12:59,144,83.7,,,,,0.28
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekday,noon,2026-11-17,12:30,12:59,144,84.6,,,,,0.21
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekend,afternoon,2026-11-08,14:00,14:29,144,84.2,,,,,0.4
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekend,afternoon,2026-11-14,15:00,15:29,144,84.1,,,,,0.45
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekend,afternoon,2026-11-15,14:30,14:59,138,84.3,,,,,0.36
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekend,dusk,2026-11-07,17:38,17:59,76,80.9,,,,,0.25
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekend,dusk,2026-11-08,17:00,17:29,144,84.1,,,,,0.35
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekend,dusk,2026-11-15,17:30,17:59,120,73.0,,,,,0.21
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekend,early_morning,2026-11-14,06:00,06:29,113,83.9,,,,,0.32
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekend,midnight,2026-11-07,23:30,23:59,104,191.9,,,,,0.24
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekend,midnight,2026-11-08,23:00,23:29,94,83.8,,,,,0.29
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekend,midnight,2026-11-15,23:30,23:59,61,66.2,,,,,0.4
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekend,morning,2026-11-08,07:00,07:29,78,102.5,,,,,0.34
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekend,morning,2026-11-14,08:00,08:29,119,87.8,,,,,0.24
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekend,morning,2026-11-15,07:30,07:59,134,84.1,,,,,0.28
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekend,night,2026-11-07,20:30,20:59,97,167.2,,,,,0.25
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekend,night,2026-11-08,20:00,20:29,124,151.6,,,,,0.23
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekend,night,2026-11-15,20:30,20:59,127,166.3,,,,,0.24
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekend,noon,2026-11-08,11:00,11:29,143,116.9,,,,,0.2
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekend,noon,2026-11-14,12:00,12:29,145,84.0,,,,,0.33
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,view,weekend,noon,2026-11-15,11:30,11:59,142,84.0,,,,,0.39
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,zone:-E1,weekday,afternoon,2026-11-09,15:30,15:59,139,84.0,51.0,0.0,33.0,3.0,0.66
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,zone:-E1,weekday,afternoon,2026-11-10,15:00,15:29,142,84.0,48.4,0.0,35.6,2.4,0.59
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,zone:-E1,weekday,afternoon,2026-11-11,14:30,14:59,133,83.9,53.2,0.0,30.6,2.8,0.52
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,zone:-E1,weekday,afternoon,2026-11-12,14:00,14:29,106,84.0,44.8,0.0,39.2,2.9,0.44
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,zone:-E1,weekday,afternoon,2026-11-13,15:30,15:59,144,84.0,45.9,0.0,38.0,2.7,0.54
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,zone:-E1,weekday,afternoon,2026-11-16,14:00,14:29,105,73.1,64.4,0.0,8.7,3.8,0.48
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,zone:-E1,weekday,afternoon,2026-11-17,15:30,15:59,131,84.2,46.0,0.0,38.1,2.2,0.51
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,zone:-E1,weekday,dusk,2026-11-09,18:30,18:58,62,83.6,62.1,0.0,21.5,5.4,0.64
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,zone:-E1,weekday,dusk,2026-11-12,17:00,17:29,114,84.2,52.1,0.0,32.1,3.8,0.55
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,zone:-E1,weekday,dusk,2026-11-17,18:30,18:59,83,81.2,61.9,0.0,19.2,4.5,0.37
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,zone:-E1,weekday,early_morning,2026-11-09,06:30,06:59,100,86.2,79.4,0.0,6.8,4.2,0.41
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,zone:-E1,weekday,early_morning,2026-11-10,06:00,06:29,75,50.3,47.9,0.0,2.4,2.3,0.5
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,zone:-E1,weekday,early_morning,2026-11-17,06:30,06:59,108,43.6,41.1,0.0,2.5,1.7,0.31
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,zone:-E1,weekday,morning,2026-11-09,08:30,08:59,118,83.8,43.8,0.0,40.0,3.2,0.49
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,zone:-E1,weekday,morning,2026-11-10,08:00,08:29,117,84.9,68.2,0.0,16.6,3.0,0.33
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,zone:-E1,weekday,morning,2026-11-11,07:30,07:59,98,116.8,110.1,0.0,6.6,4.5,0.33
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,zone:-E1,weekday,morning,2026-11-12,07:00,07:29,87,54.0,51.5,0.0,2.5,3.0,0.38
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,zone:-E1,weekday,morning,2026-11-16,07:00,07:29,133,84.5,59.2,0.0,25.3,3.0,0.43
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,zone:-E1,weekday,morning,2026-11-17,08:30,08:59,140,84.1,55.8,0.0,28.3,2.2,0.46
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,zone:-E1,weekday,night,2026-11-09,21:31,21:59,65,94.4,84.1,0.0,10.3,7.4,0.38
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,zone:-E1,weekday,night,2026-11-10,21:00,21:29,64,57.0,56.1,0.0,0.9,4.7,0.43
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,zone:-E1,weekday,night,2026-11-11,20:30,20:59,65,83.8,67.3,0.0,16.5,7.5,0.53
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,zone:-E1,weekday,night,2026-11-13,21:30,21:59,74,64.9,59.8,0.0,5.1,3.2,0.69
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,zone:-E1,weekday,noon,2026-11-09,12:30,12:59,133,84.3,54.2,0.0,30.2,2.4,0.55
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,zone:-E1,weekday,noon,2026-11-10,12:00,12:30,137,84.3,54.8,0.0,29.5,2.3,0.45
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,zone:-E1,weekday,noon,2026-11-11,11:31,11:59,117,83.3,46.8,0.0,36.5,3.1,0.5
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,zone:-E1,weekday,noon,2026-11-12,11:00,11:29,134,83.4,51.8,0.0,31.6,2.5,0.54
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,zone:-E1,weekday,noon,2026-11-13,12:30,12:59,134,83.7,51.4,0.0,32.3,2.6,0.43
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,zone:-E1,weekday,noon,2026-11-17,12:30,12:59,115,58.6,54.3,0.0,4.3,2.4,0.26
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,zone:-E1,weekend,afternoon,2026-11-08,14:00,14:29,135,83.5,56.0,0.0,27.4,3.4,0.46
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,zone:-E1,weekend,afternoon,2026-11-14,15:00,15:29,141,83.6,50.1,0.0,33.4,2.4,0.49
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,zone:-E1,weekend,afternoon,2026-11-15,14:30,14:59,115,84.0,57.8,0.0,26.2,3.6,0.37
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,zone:-E1,weekend,dusk,2026-11-08,17:00,17:29,137,83.4,74.7,0.0,8.6,3.6,0.56
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,zone:-E1,weekend,dusk,2026-11-15,17:30,17:59,60,78.7,74.7,0.0,4.0,4.7,0.36
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,zone:-E1,weekend,early_morning,2026-11-14,06:00,06:29,76,59.0,57.0,0.0,2.0,3.0,0.46
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,zone:-E1,weekend,morning,2026-11-15,07:30,07:59,97,42.1,38.3,0.0,3.8,2.0,0.4
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,zone:-E1,weekend,night,2026-11-08,20:00,20:29,63,83.0,68.1,0.0,14.9,4.9,0.64
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,zone:-E1,weekend,noon,2026-11-08,11:00,11:29,120,81.7,71.0,0.0,10.7,3.5,0.35
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,zone:-E1,weekend,noon,2026-11-14,12:00,12:29,141,83.3,45.4,0.0,37.9,2.5,0.51
+5deb576d1dc17d7c5515ad17,Nguyễn Thị Minh Khai - Hai Bà Trưng,zone:-E1,weekend,noon,2026-11-15,11:30,11:59,131,83.9,56.8,0.0,27.1,3.0,0.39
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekday,afternoon,2026-11-09,14:00,14:30,138,84.0,,,,,0.44
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekday,afternoon,2026-11-10,15:30,15:59,144,84.2,,,,,0.44
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekday,afternoon,2026-11-11,15:00,15:29,137,83.3,,,,,0.38
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekday,afternoon,2026-11-12,14:30,15:00,142,83.9,,,,,0.46
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekday,afternoon,2026-11-13,14:00,14:29,145,84.5,,,,,0.41
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekday,dusk,2026-11-09,17:00,17:29,125,84.1,,,,,0.38
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekday,dusk,2026-11-11,18:00,18:29,138,54.3,,,,,0.21
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekday,dusk,2026-11-12,17:30,17:59,144,175.4,,,,,0.21
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekday,dusk,2026-11-13,17:12,17:29,73,83.9,,,,,0.37
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekday,dusk,2026-11-17,17:00,17:29,144,84.1,,,,,0.56
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekday,early_morning,2026-11-10,06:30,06:59,143,87.1,,,,,0.37
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekday,early_morning,2026-11-11,06:00,06:29,139,84.3,,,,,0.35
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekday,early_morning,2026-11-12,05:30,05:59,114,83.4,,,,,0.23
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekday,early_morning,2026-11-16,05:31,05:59,118,83.6,,,,,0.29
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekday,midnight,2026-11-09,23:00,23:29,87,41.9,,,,,0.34
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekday,midnight,2026-11-13,23:00,23:29,109,83.2,,,,,0.31
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekday,midnight,2026-11-16,23:30,23:59,71,43.9,,,,,0.41
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekday,morning,2026-11-09,07:00,07:29,145,84.6,,,,,0.36
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekday,morning,2026-11-10,08:30,08:44,66,84.6,,,,,0.54
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekday,morning,2026-11-11,08:00,08:29,144,83.9,,,,,0.47
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekday,morning,2026-11-12,07:30,07:59,146,84.2,,,,,0.46
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekday,morning,2026-11-16,07:30,07:59,145,83.8,,,,,0.54
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekday,morning,2026-11-17,07:00,07:29,145,83.9,,,,,0.51
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekday,night,2026-11-09,20:00,20:29,118,83.8,,,,,0.26
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekday,night,2026-11-10,21:30,21:59,132,125.9,,,,,0.29
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekday,night,2026-11-11,21:00,21:29,131,70.6,,,,,0.23
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekday,night,2026-11-13,20:01,20:29,127,80.0,,,,,0.18
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekday,night,2026-11-16,20:30,20:59,131,66.9,,,,,0.24
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekday,noon,2026-11-09,11:00,11:29,145,83.9,,,,,0.41
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekday,noon,2026-11-10,12:30,12:59,144,83.9,,,,,0.36
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekday,noon,2026-11-12,11:30,11:59,145,83.8,,,,,0.4
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekday,noon,2026-11-13,11:00,11:29,145,84.2,,,,,0.42
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekday,noon,2026-11-17,11:00,11:29,145,84.3,,,,,0.41
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekend,afternoon,2026-11-08,14:30,14:59,139,84.0,,,,,0.44
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekend,afternoon,2026-11-14,15:30,15:59,146,84.0,,,,,0.47
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekend,afternoon,2026-11-15,15:00,15:29,138,84.5,,,,,0.42
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekend,dusk,2026-11-07,18:00,18:29,129,83.8,,,,,0.19
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekend,dusk,2026-11-08,17:30,17:59,144,43.7,,,,,0.2
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekend,dusk,2026-11-15,18:00,18:29,139,169.1,,,,,0.19
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekend,early_morning,2026-11-08,05:30,05:59,98,84.1,,,,,0.37
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekend,early_morning,2026-11-14,06:30,06:59,140,83.9,,,,,0.47
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekend,early_morning,2026-11-15,06:00,06:29,101,87.4,,,,,0.24
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekend,midnight,2026-11-07,00:00,00:29,94,211.0,,,,,0.32
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekend,midnight,2026-11-08,23:30,23:59,73,130.6,,,,,0.42
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekend,midnight,2026-11-15,00:00,00:28,71,61.8,,,,,0.33
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekend,morning,2026-11-08,07:30,07:59,124,84.1,,,,,0.4
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekend,morning,2026-11-14,08:30,08:59,146,84.2,,,,,0.37
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekend,morning,2026-11-15,08:00,08:29,130,85.1,,,,,0.45
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekend,night,2026-11-07,21:00,21:29,133,83.4,,,,,0.21
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekend,night,2026-11-08,20:30,20:59,100,87.1,,,,,0.25
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekend,night,2026-11-15,21:00,21:29,122,41.7,,,,,0.2
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekend,noon,2026-11-08,11:30,11:59,145,83.7,,,,,0.35
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekend,noon,2026-11-14,12:30,12:59,145,83.6,,,,,0.46
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekend,noon,2026-11-15,12:00,12:29,145,83.8,,,,,0.33
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,view,weekend,other,2026-11-07,16:00,16:14,67,82.4,,,,,0.27
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:-E0_1,weekday,afternoon,2026-11-10,15:30,15:59,85,65.2,64.7,0.0,0.5,5.0,0.5
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:-E0_1,weekday,afternoon,2026-11-11,15:00,15:29,62,38.0,37.0,0.0,1.0,2.0,1.0
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:-E0_1,weekday,afternoon,2026-11-12,14:30,15:00,94,130.2,128.4,0.0,1.8,4.6,0.4
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:-E0_1,weekday,afternoon,2026-11-13,14:00,14:29,87,38.0,37.5,0.0,0.5,2.0,1.0
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:-E0_1,weekday,dusk,2026-11-17,17:01,17:29,69,38.0,37.5,0.0,0.5,2.0,1.0
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:-E0_1,weekday,morning,2026-11-11,08:00,08:29,60,38.0,37.0,0.0,1.0,2.0,0.5
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:-E0_1,weekday,morning,2026-11-16,07:30,07:59,68,38.8,37.9,0.0,0.9,2.6,0.5
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:-E0_1,weekday,morning,2026-11-17,07:00,07:29,63,38.0,37.5,0.0,0.5,2.0,1.0
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:-E0_1,weekday,noon,2026-11-09,11:01,11:29,67,43.1,41.2,0.0,1.9,3.0,0.5
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:-E0_1,weekday,noon,2026-11-10,12:30,12:59,65,38.0,37.5,0.0,0.5,3.0,1.0
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:-E0_1,weekday,noon,2026-11-12,11:30,11:59,88,74.8,72.9,0.0,1.9,6.4,0.5
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:-E0_1,weekday,noon,2026-11-13,11:01,11:29,82,38.0,37.0,0.0,1.0,2.0,1.0
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:-E0_1,weekday,noon,2026-11-17,11:00,11:29,80,42.1,41.4,0.0,0.7,2.7,0.5
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:E0_1,weekday,afternoon,2026-11-09,14:00,14:30,127,84.0,69.5,0.0,14.5,4.0,0.52
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:E0_1,weekday,afternoon,2026-11-10,15:30,15:59,141,83.8,66.0,0.0,17.8,2.4,0.5
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:E0_1,weekday,afternoon,2026-11-11,15:00,15:29,134,83.9,61.3,0.0,22.5,2.7,0.61
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:E0_1,weekday,afternoon,2026-11-12,14:30,14:59,134,83.6,58.1,0.0,25.5,2.6,0.51
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:E0_1,weekday,afternoon,2026-11-13,14:00,14:29,145,83.7,60.8,0.0,22.8,2.3,0.5
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:E0_1,weekday,dusk,2026-11-09,17:00,17:29,123,84.4,54.5,0.0,29.9,2.6,0.54
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:E0_1,weekday,dusk,2026-11-12,17:30,17:59,68,84.0,53.5,0.0,30.5,6.0,0.41
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:E0_1,weekday,dusk,2026-11-13,17:12,17:29,68,79.9,65.9,0.0,14.0,4.4,0.43
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:E0_1,weekday,dusk,2026-11-17,17:00,17:29,143,83.3,43.9,0.0,39.4,2.5,0.65
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:E0_1,weekday,early_morning,2026-11-10,06:30,06:59,129,83.5,59.9,0.0,23.6,2.2,0.43
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:E0_1,weekday,early_morning,2026-11-11,06:00,06:29,95,165.8,150.9,0.0,14.9,14.0,0.38
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:E0_1,weekday,morning,2026-11-09,07:00,07:29,130,84.0,70.5,0.0,13.5,3.0,0.44
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:E0_1,weekday,morning,2026-11-10,08:30,08:44,66,84.0,49.0,0.0,35.0,4.0,0.65
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:E0_1,weekday,morning,2026-11-11,08:00,08:29,144,83.7,50.1,0.0,33.6,3.3,0.72
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:E0_1,weekday,morning,2026-11-12,07:30,07:59,145,84.1,57.1,0.0,27.0,2.3,0.48
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:E0_1,weekday,morning,2026-11-16,07:30,07:59,145,83.6,51.8,0.0,31.8,2.6,0.61
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:E0_1,weekday,morning,2026-11-17,07:00,07:29,144,83.6,56.3,0.0,27.3,2.4,0.56
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:E0_1,weekday,night,2026-11-10,21:30,21:59,65,58.0,49.5,0.0,8.5,3.0,0.56
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:E0_1,weekday,night,2026-11-13,20:00,20:29,64,78.2,72.9,0.0,5.3,4.8,0.43
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:E0_1,weekday,night,2026-11-16,20:30,20:59,67,84.3,75.6,0.0,8.7,8.8,0.41
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:E0_1,weekday,noon,2026-11-09,11:00,11:29,141,83.7,61.6,0.0,22.1,2.7,0.53
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:E0_1,weekday,noon,2026-11-10,12:30,12:59,135,84.2,58.7,0.0,25.4,3.2,0.51
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:E0_1,weekday,noon,2026-11-12,11:30,11:59,143,83.6,52.3,0.0,31.3,2.4,0.54
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:E0_1,weekday,noon,2026-11-13,11:00,11:29,144,83.6,56.4,0.0,27.2,2.2,0.54
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:E0_1,weekday,noon,2026-11-17,11:00,11:29,140,83.5,55.3,0.0,28.3,3.5,0.6
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:E0_1,weekend,afternoon,2026-11-08,14:30,14:59,99,83.9,76.1,0.0,7.8,4.3,0.37
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:E0_1,weekend,afternoon,2026-11-14,15:30,15:59,132,83.9,69.3,0.0,14.6,2.9,0.55
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:E0_1,weekend,afternoon,2026-11-15,15:00,15:29,99,84.3,63.7,0.0,20.5,4.5,0.42
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:E0_1,weekend,dusk,2026-11-07,18:00,18:29,88,77.0,72.0,0.0,5.0,4.0,0.37
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:E0_1,weekend,dusk,2026-11-08,17:30,17:59,95,83.3,74.1,0.0,9.2,3.6,0.41
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:E0_1,weekend,dusk,2026-11-15,18:00,18:29,68,46.2,43.4,0.0,2.8,2.4,0.41
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:E0_1,weekend,early_morning,2026-11-14,06:30,06:59,114,83.9,79.3,0.0,4.6,3.0,0.53
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:E0_1,weekend,morning,2026-11-08,07:30,07:59,90,69.9,63.4,0.0,6.5,3.1,0.5
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:E0_1,weekend,morning,2026-11-14,08:30,08:59,132,84.6,61.7,0.0,22.9,3.5,0.48
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:E0_1,weekend,morning,2026-11-15,08:00,08:29,80,83.3,67.7,0.0,15.6,4.7,0.44
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:E0_1,weekend,noon,2026-11-08,11:30,11:59,119,84.2,65.7,0.0,18.5,4.8,0.42
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:E0_1,weekend,noon,2026-11-14,12:30,12:59,135,84.0,59.5,0.0,24.5,3.0,0.54
+5deb576d1dc17d7c5515ad18,Hai Bà Trưng - Lê Duẩn,zone:E0_1,weekend,noon,2026-11-15,12:00,12:29,118,84.5,67.0,0.0,17.5,4.5,0.43
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekday,afternoon,2026-11-09,15:30,15:59,123,167.2,,,,,0.18
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekday,afternoon,2026-11-10,15:00,15:29,139,124.7,,,,,0.24
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekday,afternoon,2026-11-11,14:30,14:59,132,41.9,,,,,0.28
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekday,afternoon,2026-11-12,14:00,14:29,108,84.5,,,,,0.22
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekday,afternoon,2026-11-13,15:30,15:59,143,209.1,,,,,0.21
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekday,afternoon,2026-11-16,14:00,14:29,99,168.3,,,,,0.32
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekday,afternoon,2026-11-17,15:30,15:59,138,209.4,,,,,0.2
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekday,dusk,2026-11-09,18:30,18:59,107,83.9,,,,,0.18
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekday,dusk,2026-11-11,17:33,17:59,97,135.4,,,,,0.21
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekday,dusk,2026-11-12,17:00,17:29,124,83.7,,,,,0.21
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekday,dusk,2026-11-17,18:30,18:59,139,62.5,,,,,0.21
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekday,early_morning,2026-11-09,06:30,06:59,115,42.3,,,,,0.32
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekday,early_morning,2026-11-10,06:00,06:29,86,85.9,,,,,0.37
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekday,early_morning,2026-11-17,06:30,06:59,110,70.2,,,,,0.26
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekday,midnight,2026-11-11,23:30,23:59,67,117.7,,,,,0.3
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekday,midnight,2026-11-16,23:00,23:29,69,42.0,,,,,0.42
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekday,morning,2026-11-09,07:00,08:59,134,126.8,,,,,0.15
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekday,morning,2026-11-10,08:00,08:29,138,224.2,,,,,0.2
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekday,morning,2026-11-11,07:30,07:59,137,83.9,,,,,0.29
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekday,morning,2026-11-12,07:00,07:29,125,83.1,,,,,0.3
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekday,morning,2026-11-16,07:00,07:29,139,83.3,,,,,0.29
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekday,morning,2026-11-17,08:30,08:59,134,70.3,,,,,0.21
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekday,night,2026-11-09,21:30,21:59,105,133.3,,,,,0.21
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekday,night,2026-11-10,21:00,21:29,93,58.3,,,,,0.21
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekday,night,2026-11-11,20:30,20:59,105,130.9,,,,,0.24
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekday,night,2026-11-13,21:30,21:59,112,145.0,,,,,0.29
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekday,night,2026-11-16,20:00,20:29,118,83.4,,,,,0.22
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekday,noon,2026-11-09,12:30,12:59,113,49.3,,,,,0.16
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekday,noon,2026-11-10,12:00,12:30,135,42.1,,,,,0.27
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekday,noon,2026-11-11,11:33,12:00,114,84.5,,,,,0.27
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekday,noon,2026-11-12,11:00,11:29,131,125.2,,,,,0.23
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekday,noon,2026-11-13,12:30,12:59,145,83.6,,,,,0.18
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekday,noon,2026-11-17,12:30,12:59,125,70.2,,,,,0.22
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekend,afternoon,2026-11-08,14:00,14:29,108,52.9,,,,,0.38
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekend,afternoon,2026-11-14,15:00,15:29,138,84.0,,,,,0.25
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekend,afternoon,2026-11-15,14:30,14:59,111,83.4,,,,,0.34
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekend,dusk,2026-11-07,17:38,17:59,68,44.6,,,,,0.24
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekend,dusk,2026-11-08,17:00,17:29,137,84.3,,,,,0.23
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekend,dusk,2026-11-15,17:30,17:59,120,81.0,,,,,0.17
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekend,early_morning,2026-11-14,06:00,06:29,67,100.9,,,,,0.54
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekend,midnight,2026-11-07,23:30,23:59,67,74.3,,,,,0.34
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekend,midnight,2026-11-08,23:00,23:29,78,217.6,,,,,0.25
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekend,midnight,2026-11-15,23:30,23:59,73,118.0,,,,,0.35
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekend,morning,2026-11-14,08:00,08:29,119,48.9,,,,,0.2
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekend,morning,2026-11-15,07:30,07:59,121,42.0,,,,,0.24
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekend,night,2026-11-07,20:30,20:59,96,200.2,,,,,0.34
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekend,night,2026-11-08,20:00,20:29,107,57.2,,,,,0.23
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekend,night,2026-11-15,20:30,20:59,101,104.8,,,,,0.28
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekend,noon,2026-11-08,11:00,11:29,134,172.4,,,,,0.21
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekend,noon,2026-11-14,12:00,12:29,139,175.4,,,,,0.2
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,view,weekend,noon,2026-11-15,11:30,11:59,135,83.9,,,,,0.3
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:E22,weekday,afternoon,2026-11-09,15:30,15:59,67,52.6,51.1,0.0,1.5,4.4,0.75
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:E22,weekday,afternoon,2026-11-10,15:00,15:28,77,58.4,54.3,0.0,4.1,3.8,0.37
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:E22,weekday,afternoon,2026-11-11,14:30,14:59,82,144.2,123.1,0.0,21.1,6.9,0.41
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:E22,weekday,afternoon,2026-11-13,15:30,15:59,106,41.7,38.0,0.0,3.8,1.5,0.36
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:E22,weekday,afternoon,2026-11-17,15:30,15:59,90,235.0,211.0,0.0,24.0,12.0,0.47
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:E22,weekday,dusk,2026-11-12,17:00,17:29,80,62.6,61.5,0.0,1.1,3.8,0.32
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:E22,weekday,morning,2026-11-09,07:00,08:59,73,49.1,47.7,0.0,1.4,2.8,0.5
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:E22,weekday,morning,2026-11-10,08:00,08:29,87,53.9,47.4,0.0,6.5,2.8,0.57
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:E22,weekday,morning,2026-11-11,07:30,07:59,79,57.9,54.9,0.0,2.9,2.7,0.35
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:E22,weekday,morning,2026-11-16,07:00,07:29,89,83.3,33.1,0.0,50.2,9.9,0.45
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:E22,weekday,noon,2026-11-10,12:00,12:29,70,83.7,76.3,0.0,7.4,8.0,0.44
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:E22,weekday,noon,2026-11-12,11:00,11:29,68,115.8,106.1,0.0,9.7,7.2,0.4
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:E22,weekday,noon,2026-11-13,12:30,12:59,127,46.3,44.0,0.0,2.2,1.5,0.31
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:E22,weekend,afternoon,2026-11-14,15:00,15:29,89,186.4,184.1,0.0,2.3,9.4,0.38
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:E22,weekend,dusk,2026-11-08,17:00,17:29,63,167.3,159.0,0.0,8.3,13.5,0.83
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:E22,weekend,noon,2026-11-08,11:00,11:29,94,114.3,112.9,0.0,1.4,3.6,0.43
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:E22,weekend,noon,2026-11-14,12:00,12:29,84,85.2,65.1,0.0,20.0,4.6,0.39
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:E22,weekend,noon,2026-11-15,11:30,11:59,60,210.0,195.5,0.0,14.5,15.0,0.56
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:J13,weekday,afternoon,2026-11-09,15:30,15:59,100,38.7,38.2,0.0,0.5,2.1,0.5
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:J13,weekday,afternoon,2026-11-10,15:00,15:29,107,38.0,37.5,0.0,0.5,2.0,1.0
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:J13,weekday,afternoon,2026-11-11,14:30,14:59,101,38.0,37.5,0.0,0.5,2.0,1.0
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:J13,weekday,afternoon,2026-11-12,14:00,14:29,79,43.1,42.2,0.0,0.9,2.1,0.5
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:J13,weekday,afternoon,2026-11-13,15:30,15:59,115,42.6,41.4,0.0,1.2,1.7,0.5
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:J13,weekday,afternoon,2026-11-16,14:00,14:29,70,38.0,37.5,0.0,0.5,2.0,1.0
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:J13,weekday,afternoon,2026-11-17,15:30,15:59,104,43.3,42.7,0.0,0.6,3.1,0.5
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:J13,weekday,dusk,2026-11-09,18:30,18:59,77,38.0,37.5,0.0,0.5,2.0,1.0
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:J13,weekday,dusk,2026-11-11,17:33,17:59,83,38.0,37.0,0.0,1.0,3.0,1.0
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:J13,weekday,dusk,2026-11-12,17:00,17:29,109,38.0,37.0,0.0,1.0,3.0,1.0
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:J13,weekday,dusk,2026-11-17,18:30,18:59,135,112.8,107.3,0.0,5.5,3.4,0.27
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:J13,weekday,early_morning,2026-11-09,06:30,06:59,81,38.0,37.0,0.0,1.0,2.0,1.0
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:J13,weekday,early_morning,2026-11-17,06:30,06:59,83,38.0,37.5,0.0,0.5,2.0,1.0
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:J13,weekday,morning,2026-11-09,08:30,08:59,108,38.0,37.5,0.0,0.5,2.0,1.0
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:J13,weekday,morning,2026-11-10,08:00,08:29,113,38.0,37.5,0.0,0.5,1.0,1.0
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:J13,weekday,morning,2026-11-11,07:30,07:59,109,38.0,37.5,0.0,0.5,2.0,1.0
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:J13,weekday,morning,2026-11-12,07:00,07:29,98,38.0,37.0,0.0,1.0,2.0,1.0
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:J13,weekday,morning,2026-11-16,07:00,07:29,101,38.0,37.5,0.0,0.5,1.0,1.0
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:J13,weekday,morning,2026-11-17,08:30,08:59,112,38.0,37.5,0.0,0.5,2.0,1.0
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:J13,weekday,night,2026-11-09,21:30,21:59,69,38.0,37.0,0.0,1.0,2.0,1.0
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:J13,weekday,night,2026-11-10,21:00,21:29,71,38.0,37.0,0.0,1.0,2.0,1.0
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:J13,weekday,night,2026-11-11,20:30,20:59,74,38.0,37.5,0.0,0.5,3.0,1.0
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:J13,weekday,night,2026-11-13,21:30,21:59,92,38.0,37.0,0.0,1.0,2.0,1.0
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:J13,weekday,night,2026-11-16,20:00,20:29,90,67.9,67.5,0.0,0.4,3.6,0.5
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:J13,weekday,noon,2026-11-09,12:30,12:59,69,38.0,37.0,0.0,1.0,2.0,1.0
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:J13,weekday,noon,2026-11-10,12:00,12:30,93,38.0,37.5,0.0,0.5,3.0,1.0
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:J13,weekday,noon,2026-11-11,11:33,12:00,91,38.0,37.5,0.0,0.5,2.0,1.0
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:J13,weekday,noon,2026-11-12,11:00,11:29,95,38.0,37.5,0.0,0.5,2.0,1.0
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:J13,weekday,noon,2026-11-13,12:30,12:59,122,83.6,82.0,0.0,1.5,2.8,0.5
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:J13,weekday,noon,2026-11-17,12:30,12:59,87,38.0,37.0,0.0,1.0,2.0,1.0
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:J13,weekend,afternoon,2026-11-08,14:00,14:29,81,38.8,38.6,0.0,0.2,2.2,0.5
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:J13,weekend,afternoon,2026-11-14,15:00,15:29,104,38.0,37.5,0.0,0.5,3.0,1.0
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:J13,weekend,afternoon,2026-11-15,14:30,14:59,79,41.3,41.0,0.0,0.3,2.1,0.5
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:J13,weekend,dusk,2026-11-08,17:00,17:29,103,38.0,37.5,0.0,0.5,2.0,1.0
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:J13,weekend,dusk,2026-11-15,17:30,17:59,83,38.0,37.5,0.0,0.5,2.0,1.0
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:J13,weekend,morning,2026-11-14,08:00,08:29,91,38.0,37.5,0.0,0.5,1.0,1.0
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:J13,weekend,morning,2026-11-15,07:30,07:59,75,38.0,37.0,0.0,1.0,2.0,1.0
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:J13,weekend,night,2026-11-08,20:00,20:29,92,38.0,37.5,0.0,0.5,2.0,1.0
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:J13,weekend,night,2026-11-15,20:30,20:59,73,38.0,37.5,0.0,0.5,3.0,1.0
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:J13,weekend,noon,2026-11-08,11:00,11:29,73,38.0,37.5,0.0,0.5,2.0,1.0
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:J13,weekend,noon,2026-11-14,12:00,12:29,91,38.0,37.5,0.0,0.5,2.0,1.0
+5deb576d1dc17d7c5515ad1a,Pasteur - Lê Duẩn,zone:J13,weekend,noon,2026-11-15,11:30,11:59,83,38.0,37.5,0.0,0.5,2.0,1.0
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekday,afternoon,2026-11-09,14:30,14:59,147,76.9,37.3,2.6,36.9,3.7,0.87
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekday,afternoon,2026-11-10,14:00,14:29,141,76.9,38.3,3.8,34.7,3.8,0.83
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekday,afternoon,2026-11-11,15:30,15:59,118,77.0,35.5,3.3,38.2,2.0,0.97
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekday,afternoon,2026-11-12,15:00,15:29,137,77.0,37.0,3.9,36.1,2.0,0.9
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekday,afternoon,2026-11-16,15:00,15:29,117,76.9,36.3,3.9,36.7,4.1,0.85
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekday,afternoon,2026-11-17,14:30,14:59,121,76.9,38.0,3.2,35.8,3.5,0.97
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekday,dusk,2026-11-09,17:30,17:59,91,76.8,28.6,3.4,44.8,3.5,0.9
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekday,dusk,2026-11-10,17:00,17:29,145,77.0,37.5,3.2,36.3,3.0,0.92
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekday,dusk,2026-11-11,18:30,18:48,65,76.8,33.2,5.9,37.7,6.0,0.93
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekday,dusk,2026-11-12,18:00,18:29,113,76.7,35.8,3.4,37.6,6.3,0.96
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekday,dusk,2026-11-13,17:30,17:59,93,76.9,35.1,4.1,37.6,4.2,0.95
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekday,dusk,2026-11-17,17:30,17:59,122,76.9,39.1,2.5,35.2,3.3,0.92
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekday,early_morning,2026-11-09,05:30,05:59,149,48.0,20.4,2.6,25.1,1.6,0.87
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekday,early_morning,2026-11-10,05:00,05:29,108,47.9,21.6,0.9,25.5,4.8,0.96
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekday,early_morning,2026-11-11,06:30,06:59,148,80.9,33.2,2.7,45.0,3.1,0.95
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekday,early_morning,2026-11-12,06:00,06:29,148,80.8,33.1,2.7,45.0,3.0,0.92
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekday,early_morning,2026-11-16,06:00,06:29,149,81.0,33.5,2.7,44.8,3.0,0.93
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekday,early_morning,2026-11-17,05:30,05:59,146,48.0,22.0,1.0,25.0,2.0,0.9
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekday,midnight,2026-11-09,23:30,23:59,144,47.9,20.4,1.0,26.5,1.6,0.9
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekday,midnight,2026-11-10,23:00,23:29,141,48.0,22.7,1.4,23.9,2.0,0.81
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekday,midnight,2026-11-11,00:30,00:59,145,47.9,20.6,2.3,25.0,1.2,0.9
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekday,midnight,2026-11-13,23:30,23:59,144,47.9,21.7,2.3,23.9,1.1,0.89
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekday,midnight,2026-11-16,00:00,00:29,121,48.0,23.9,0.0,24.1,3.2,0.95
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekday,morning,2026-11-09,07:30,07:59,148,80.8,33.6,2.7,44.5,3.0,0.87
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekday,morning,2026-11-10,07:00,07:29,149,80.9,32.5,3.3,45.1,3.1,0.9
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekday,morning,2026-11-11,08:30,08:59,148,81.0,34.5,3.3,43.2,2.0,0.95
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekday,morning,2026-11-12,08:00,08:29,148,81.2,31.7,3.3,46.2,2.2,0.9
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekday,morning,2026-11-16,08:00,08:29,149,80.9,32.5,2.2,46.1,2.6,0.95
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekday,morning,2026-11-17,07:30,07:59,144,81.0,31.8,2.8,46.3,2.2,0.92
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekday,night,2026-11-09,20:30,20:59,149,57.0,24.5,2.7,29.8,2.0,0.85
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekday,night,2026-11-10,20:00,20:29,133,57.0,24.5,2.6,29.9,2.0,0.83
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekday,night,2026-11-11,21:30,21:59,148,57.0,28.0,2.7,26.3,2.0,0.9
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekday,night,2026-11-13,20:30,20:59,147,57.0,26.4,2.7,27.9,2.5,0.85
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekday,night,2026-11-16,21:00,21:29,142,56.9,27.2,2.4,27.2,1.4,0.89
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekday,noon,2026-11-09,11:30,11:59,145,76.7,37.5,2.1,37.0,2.4,0.96
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekday,noon,2026-11-10,11:00,11:29,148,77.0,38.5,2.1,36.4,2.0,0.97
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekday,noon,2026-11-12,12:00,12:29,101,76.7,35.6,3.0,38.1,4.6,0.88
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekday,noon,2026-11-13,11:30,11:59,107,77.0,38.5,3.6,34.9,4.2,0.89
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekday,noon,2026-11-16,12:00,12:29,128,77.2,38.4,2.4,36.4,3.4,0.88
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekday,noon,2026-11-17,11:30,11:59,121,77.0,38.0,1.9,37.1,2.0,0.9
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekend,afternoon,2026-11-08,15:00,15:29,148,77.0,37.5,3.6,35.9,3.0,0.97
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekend,afternoon,2026-11-14,14:09,14:29,99,77.0,38.0,3.9,35.1,3.0,0.92
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekend,afternoon,2026-11-15,15:30,15:59,147,77.0,36.0,3.1,37.9,2.0,0.96
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekend,dusk,2026-11-07,18:30,18:59,80,76.7,39.5,1.9,35.3,5.5,0.72
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekend,dusk,2026-11-08,18:00,18:29,143,76.9,36.7,3.2,36.9,3.2,0.92
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekend,dusk,2026-11-15,18:30,18:59,125,77.0,36.5,3.1,37.4,4.0,0.97
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekend,early_morning,2026-11-08,06:00,06:29,149,81.0,34.0,2.2,44.8,3.0,0.92
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekend,early_morning,2026-11-14,05:00,05:29,129,48.0,20.0,0.4,27.6,5.0,0.91
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekend,early_morning,2026-11-15,06:30,06:59,149,80.8,34.2,2.7,43.8,2.5,0.92
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekend,midnight,2026-11-07,00:30,00:59,100,47.9,21.2,0.5,26.3,4.2,0.86
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekend,midnight,2026-11-08,00:00,00:29,133,48.1,22.9,0.4,24.8,2.1,0.92
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekend,midnight,2026-11-15,00:30,00:59,121,48.0,21.5,0.0,26.5,2.0,0.94
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekend,morning,2026-11-08,08:00,08:29,149,80.9,32.5,2.2,46.2,2.1,0.97
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekend,morning,2026-11-14,07:00,07:29,149,80.9,31.9,3.3,45.7,3.0,0.97
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekend,morning,2026-11-15,08:30,08:59,149,81.0,31.6,3.8,45.6,2.8,0.97
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekend,night,2026-11-07,21:30,21:59,148,57.0,27.4,2.3,27.3,2.0,0.87
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekend,night,2026-11-08,21:00,21:30,129,56.9,25.3,2.6,28.9,2.2,0.81
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekend,night,2026-11-15,21:30,21:59,139,56.9,28.4,2.9,25.6,2.0,0.89
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekend,noon,2026-11-08,12:00,12:29,148,77.0,38.0,2.6,36.4,4.0,0.95
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekend,noon,2026-11-14,11:00,11:29,139,157.5,127.0,5.7,24.8,10.0,0.54
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekend,noon,2026-11-15,12:30,12:59,149,77.0,38.3,3.1,35.6,1.7,0.97
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_far,weekend,other,2026-11-07,16:00,16:14,70,76.7,38.4,2.2,36.1,5.4,0.95
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekday,afternoon,2026-11-09,14:30,14:59,133,76.9,39.4,2.3,35.2,3.7,0.86
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekday,afternoon,2026-11-10,14:00,14:29,100,76.8,38.6,3.1,35.1,5.0,0.82
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekday,afternoon,2026-11-11,15:30,15:59,118,77.0,35.5,3.3,38.2,2.0,0.97
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekday,afternoon,2026-11-12,15:00,15:29,70,77.0,57.0,5.5,14.5,34.5,0.7
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekday,afternoon,2026-11-16,15:00,15:29,79,76.7,37.8,5.8,33.1,5.7,0.79
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekday,afternoon,2026-11-17,14:30,14:59,77,76.6,57.4,3.0,16.2,28.8,0.88
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekday,dusk,2026-11-09,17:30,17:59,129,77.0,34.5,2.4,40.1,3.0,0.88
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekday,dusk,2026-11-10,17:00,17:29,148,77.0,37.5,3.1,36.4,3.0,0.92
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekday,dusk,2026-11-11,18:30,18:49,87,76.8,35.7,4.4,36.7,2.8,0.91
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekday,dusk,2026-11-12,18:00,18:29,148,77.0,39.5,2.6,34.9,2.0,0.92
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekday,dusk,2026-11-13,17:30,17:59,131,77.1,37.6,2.9,36.5,2.5,0.94
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekday,dusk,2026-11-17,17:30,17:59,149,76.9,39.2,2.6,35.1,2.3,0.94
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekday,early_morning,2026-11-09,05:30,05:59,149,48.0,20.4,2.6,25.1,1.6,0.87
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekday,early_morning,2026-11-10,05:00,05:29,145,47.9,21.2,1.0,25.8,1.4,0.97
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekday,early_morning,2026-11-11,06:30,06:59,148,80.9,33.2,2.7,45.0,3.1,0.95
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekday,early_morning,2026-11-12,06:00,06:29,148,80.8,33.1,2.7,45.0,3.0,0.92
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekday,early_morning,2026-11-16,06:00,06:29,149,81.0,33.5,2.7,44.8,3.0,0.93
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekday,early_morning,2026-11-17,05:30,05:59,149,48.0,22.0,1.9,24.1,2.0,0.9
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekday,midnight,2026-11-09,23:30,23:59,147,48.0,20.0,2.0,26.0,2.0,0.87
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekday,midnight,2026-11-10,23:00,23:29,142,48.0,22.7,1.7,23.6,2.0,0.81
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekday,midnight,2026-11-11,00:30,00:59,145,96.0,18.4,4.6,72.9,3.1,0.87
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekday,midnight,2026-11-13,23:30,23:59,147,48.0,21.1,2.9,23.9,1.0,0.9
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekday,midnight,2026-11-16,00:00,00:29,146,48.0,22.3,1.0,24.7,1.2,0.96
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekday,morning,2026-11-09,07:30,07:59,147,80.8,33.6,2.7,44.5,3.0,0.86
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekday,morning,2026-11-10,07:00,07:29,149,80.9,32.5,3.3,45.1,3.1,0.9
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekday,morning,2026-11-11,08:30,08:59,74,80.8,48.0,6.5,26.2,26.0,0.86
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekday,morning,2026-11-12,08:00,08:29,77,81.2,35.1,6.3,39.8,7.4,0.81
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekday,morning,2026-11-16,08:00,08:29,149,80.9,32.5,2.2,46.1,2.6,0.95
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekday,morning,2026-11-17,07:30,07:59,148,81.0,31.8,2.7,46.4,2.2,0.92
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekday,night,2026-11-09,20:30,20:59,149,57.0,24.5,2.7,29.8,2.0,0.85
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekday,night,2026-11-10,20:00,20:29,136,57.0,26.0,2.5,28.5,2.0,0.83
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekday,night,2026-11-11,21:30,21:59,148,57.0,28.0,2.7,26.3,2.0,0.9
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekday,night,2026-11-13,20:30,20:59,147,57.0,26.4,2.7,27.9,2.5,0.85
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekday,night,2026-11-16,21:00,21:29,147,56.9,27.2,2.7,26.9,1.4,0.9
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekday,noon,2026-11-09,11:30,11:59,122,76.7,39.0,2.5,35.2,3.2,0.95
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekday,noon,2026-11-10,11:00,11:29,87,77.0,38.5,3.5,35.0,12.0,0.9
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekday,noon,2026-11-12,12:00,12:29,65,76.7,44.1,4.7,27.8,7.7,0.67
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekday,noon,2026-11-13,11:30,11:59,70,76.9,38.7,3.3,35.0,6.2,0.85
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekday,noon,2026-11-16,12:00,12:29,75,77.2,41.5,4.1,31.6,11.2,0.72
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekday,noon,2026-11-17,11:30,11:59,80,76.9,55.9,4.8,16.1,35.0,0.7
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekend,afternoon,2026-11-08,15:00,15:29,79,76.9,38.9,3.9,34.1,10.0,0.88
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekend,afternoon,2026-11-15,15:30,15:59,100,77.0,37.5,4.6,34.9,4.0,0.98
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekend,dusk,2026-11-07,18:30,18:59,82,76.7,39.5,1.9,35.3,5.5,0.73
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekend,dusk,2026-11-08,18:00,18:29,149,76.9,36.7,3.1,37.1,3.2,0.92
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekend,dusk,2026-11-15,18:30,18:59,146,77.0,40.5,2.1,34.4,2.0,0.95
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekend,early_morning,2026-11-08,06:00,06:29,149,81.0,34.0,2.2,44.8,3.0,0.92
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekend,early_morning,2026-11-14,05:00,05:29,141,48.0,19.7,1.4,26.9,2.0,0.92
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekend,early_morning,2026-11-15,06:30,06:59,149,80.8,34.2,2.7,43.8,2.5,0.92
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekend,midnight,2026-11-07,00:30,00:59,142,47.9,21.3,1.0,25.7,3.4,0.91
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekend,midnight,2026-11-08,00:00,00:29,141,48.0,22.8,0.7,24.4,2.2,0.87
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekend,midnight,2026-11-15,00:30,00:59,146,48.0,21.0,1.3,25.7,1.0,0.95
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekend,morning,2026-11-08,08:00,08:29,77,80.9,36.0,4.2,40.6,8.9,0.92
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekend,morning,2026-11-14,07:00,07:29,149,80.9,31.9,3.3,45.7,3.0,0.97
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekend,morning,2026-11-15,08:30,08:59,149,81.0,31.6,3.8,45.6,2.8,0.97
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekend,night,2026-11-07,21:30,21:59,148,57.0,27.4,2.3,27.3,2.0,0.87
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekend,night,2026-11-08,21:00,21:30,137,56.9,26.1,2.5,28.4,1.4,0.82
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekend,night,2026-11-15,21:30,21:59,148,56.9,27.5,2.3,27.0,1.7,0.9
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekend,noon,2026-11-08,12:00,12:29,78,77.0,55.5,4.9,16.6,35.0,0.9
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekend,noon,2026-11-14,11:00,11:29,78,76.0,68.0,1.9,6.1,4.0,0.43
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekend,noon,2026-11-15,12:30,12:59,82,76.9,39.8,3.8,33.3,11.1,0.89
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,light:lamp_near,weekend,other,2026-11-07,16:00,16:14,70,76.7,38.4,2.2,36.1,5.4,0.95
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekday,afternoon,2026-11-09,14:30,14:59,147,77.6,,,,,0.29
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekday,afternoon,2026-11-10,14:00,14:29,141,76.7,,,,,0.27
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekday,afternoon,2026-11-11,15:30,15:59,118,76.3,,,,,0.25
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekday,afternoon,2026-11-12,15:00,15:29,137,231.1,,,,,0.27
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekday,afternoon,2026-11-16,15:00,15:29,117,77.5,,,,,0.27
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekday,afternoon,2026-11-17,14:30,14:59,148,77.4,,,,,0.27
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekday,dusk,2026-11-09,17:30,17:59,127,230.3,,,,,0.14
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekday,dusk,2026-11-10,17:00,17:29,148,77.0,,,,,0.34
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekday,dusk,2026-11-11,18:30,18:49,84,73.2,,,,,0.23
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekday,dusk,2026-11-12,18:00,18:29,149,119.9,,,,,0.15
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekday,dusk,2026-11-13,17:30,17:59,132,152.9,,,,,0.18
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekday,dusk,2026-11-17,17:30,17:59,148,158.3,,,,,0.17
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekday,early_morning,2026-11-09,05:30,05:59,119,121.8,,,,,0.19
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekday,early_morning,2026-11-11,06:30,06:59,148,80.9,,,,,0.36
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekday,early_morning,2026-11-12,06:00,06:29,143,81.1,,,,,0.37
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekday,early_morning,2026-11-16,06:00,06:29,142,81.2,,,,,0.24
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekday,early_morning,2026-11-17,05:30,05:59,98,195.6,,,,,0.21
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekday,midnight,2026-11-09,23:30,23:59,63,104.2,,,,,0.35
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekday,midnight,2026-11-10,23:00,23:29,89,108.3,,,,,0.22
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekday,midnight,2026-11-13,23:30,23:59,91,150.7,,,,,0.24
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekday,morning,2026-11-09,07:30,07:59,148,80.7,,,,,0.38
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekday,morning,2026-11-10,07:00,07:29,149,81.0,,,,,0.41
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekday,morning,2026-11-11,08:30,08:59,148,81.1,,,,,0.5
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekday,morning,2026-11-12,08:00,08:29,148,80.7,,,,,0.47
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekday,morning,2026-11-16,08:00,08:29,149,81.0,,,,,0.45
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekday,morning,2026-11-17,07:30,07:59,148,80.9,,,,,0.5
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekday,night,2026-11-09,20:30,20:59,129,199.3,,,,,0.18
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekday,night,2026-11-10,20:00,20:29,127,85.1,,,,,0.23
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekday,night,2026-11-11,21:30,21:59,127,57.2,,,,,0.31
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekday,night,2026-11-13,20:30,20:59,143,228.5,,,,,0.2
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekday,night,2026-11-16,21:00,21:29,131,63.2,,,,,0.23
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekday,noon,2026-11-09,11:30,11:59,145,228.7,,,,,0.36
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekday,noon,2026-11-10,11:00,11:29,147,76.6,,,,,0.35
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekday,noon,2026-11-12,12:00,12:29,101,77.0,,,,,0.23
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekday,noon,2026-11-13,11:30,11:59,106,77.1,,,,,0.22
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekday,noon,2026-11-16,12:00,12:29,132,77.6,,,,,0.33
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekday,noon,2026-11-17,11:30,11:59,149,77.3,,,,,0.28
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekend,afternoon,2026-11-08,15:00,15:29,144,76.8,,,,,0.3
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekend,afternoon,2026-11-14,14:09,14:29,98,76.9,,,,,0.34
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekend,afternoon,2026-11-15,15:30,15:59,145,77.0,,,,,0.38
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekend,dusk,2026-11-07,18:30,18:59,77,133.6,,,,,0.22
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekend,dusk,2026-11-08,18:00,18:29,136,77.0,,,,,0.26
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekend,dusk,2026-11-15,18:30,18:59,138,70.8,,,,,0.24
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekend,early_morning,2026-11-08,06:00,06:29,145,81.4,,,,,0.41
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekend,early_morning,2026-11-15,06:30,06:59,127,81.1,,,,,0.32
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekend,morning,2026-11-08,08:00,08:29,140,80.6,,,,,0.46
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekend,morning,2026-11-14,07:00,07:29,147,81.1,,,,,0.44
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekend,morning,2026-11-15,08:30,08:59,140,80.9,,,,,0.36
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekend,night,2026-11-07,21:30,21:59,136,113.7,,,,,0.21
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekend,night,2026-11-08,21:00,21:30,110,57.0,,,,,0.3
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekend,night,2026-11-15,21:30,21:59,132,57.3,,,,,0.19
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekend,noon,2026-11-08,12:00,12:29,140,76.9,,,,,0.36
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekend,noon,2026-11-14,11:00,11:29,137,115.8,,,,,0.27
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekend,noon,2026-11-15,12:30,12:59,149,76.8,,,,,0.3
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,view,weekend,other,2026-11-07,16:00,16:14,69,77.0,,,,,0.18
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:-E0_1,weekday,afternoon,2026-11-09,14:30,14:59,78,100.0,97.0,0.0,3.0,4.0,0.36
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:-E0_1,weekday,afternoon,2026-11-10,14:00,14:29,75,76.8,70.4,0.0,6.4,11.2,0.32
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:-E0_1,weekday,afternoon,2026-11-11,15:31,15:59,68,182.7,168.8,0.0,13.9,9.6,0.47
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:-E0_1,weekday,afternoon,2026-11-16,15:00,15:29,65,76.6,68.8,0.0,7.7,18.1,0.65
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:-E0_1,weekday,afternoon,2026-11-17,14:30,14:59,65,70.5,60.9,0.0,9.6,4.1,0.5
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:-E0_1,weekday,dusk,2026-11-09,17:30,17:59,79,62.8,59.4,0.0,3.4,3.0,0.36
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:-E0_1,weekday,dusk,2026-11-10,17:00,17:29,90,230.5,223.0,0.0,7.5,23.5,0.5
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:-E0_1,weekday,dusk,2026-11-12,18:00,18:29,117,155.0,133.5,0.0,21.5,7.0,0.36
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:-E0_1,weekday,dusk,2026-11-13,17:30,17:59,82,76.8,63.2,0.0,13.6,4.8,0.45
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:-E0_1,weekday,dusk,2026-11-17,17:30,17:59,97,82.8,78.0,0.0,4.8,2.5,0.37
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:-E0_1,weekday,early_morning,2026-11-11,06:30,06:59,91,163.0,153.0,0.0,10.0,13.0,0.41
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:-E0_1,weekday,early_morning,2026-11-12,06:00,06:29,73,85.8,62.0,0.0,23.8,7.0,0.37
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:-E0_1,weekday,early_morning,2026-11-16,06:00,06:29,67,120.8,115.5,0.0,5.2,6.8,0.39
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:-E0_1,weekday,morning,2026-11-09,07:30,07:59,121,80.7,65.5,0.0,15.1,3.3,0.51
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:-E0_1,weekday,morning,2026-11-10,07:00,07:29,113,81.5,68.5,0.0,12.9,7.8,0.41
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:-E0_1,weekday,morning,2026-11-11,08:30,08:59,112,80.6,58.4,0.0,22.2,8.6,0.58
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:-E0_1,weekday,morning,2026-11-12,08:00,08:29,132,80.7,63.1,0.0,17.6,3.2,0.49
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:-E0_1,weekday,morning,2026-11-16,08:00,08:29,135,81.2,54.8,0.0,26.4,2.6,0.62
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:-E0_1,weekday,morning,2026-11-17,07:30,07:59,126,80.8,61.5,0.0,19.3,4.0,0.65
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:-E0_1,weekday,night,2026-11-09,20:30,20:59,62,164.9,155.2,0.0,9.7,11.9,0.75
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:-E0_1,weekday,night,2026-11-13,20:30,20:59,71,56.4,54.7,0.0,1.7,10.0,0.41
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:-E0_1,weekday,night,2026-11-16,21:00,21:29,65,126.2,120.9,0.0,5.3,5.6,0.58
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:-E0_1,weekday,noon,2026-11-09,11:30,11:59,80,56.9,48.0,0.0,8.9,3.1,0.42
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:-E0_1,weekday,noon,2026-11-10,11:00,11:29,73,51.0,47.0,0.0,4.0,3.0,0.39
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:-E0_1,weekday,noon,2026-11-17,11:30,11:59,69,128.2,113.6,0.0,14.6,5.4,0.44
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:-E0_1,weekend,afternoon,2026-11-15,15:30,15:59,63,232.0,219.0,0.0,13.0,41.0,0.52
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:-E0_1,weekend,dusk,2026-11-08,18:00,18:29,69,76.6,69.6,0.0,7.0,18.4,0.5
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:-E0_1,weekend,dusk,2026-11-15,18:30,18:59,66,46.2,41.2,0.0,5.0,2.4,0.48
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:-E0_1,weekend,early_morning,2026-11-08,06:00,06:29,85,128.4,97.3,0.0,31.1,8.2,0.42
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:-E0_1,weekend,early_morning,2026-11-15,06:30,06:59,65,163.5,132.0,0.0,31.5,35.0,0.57
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:-E0_1,weekend,morning,2026-11-08,08:00,08:29,80,138.0,129.5,0.0,8.5,6.0,0.43
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:-E0_1,weekend,morning,2026-11-14,07:00,07:29,90,71.4,66.9,0.0,4.5,5.4,0.41
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:-E0_1,weekend,morning,2026-11-15,08:30,08:59,68,52.1,44.5,0.0,7.6,3.1,0.38
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:-E0_1,weekend,noon,2026-11-15,12:30,12:59,64,77.2,70.5,0.0,6.6,16.4,0.45
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:E0_1,weekday,dusk,2026-11-09,17:30,17:59,71,44.8,44.0,0.0,0.8,3.4,0.5
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:E0_1,weekday,dusk,2026-11-10,17:00,17:29,93,38.0,37.0,0.0,1.0,2.0,1.0
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:E0_1,weekday,dusk,2026-11-12,18:00,18:29,125,77.4,76.0,0.0,1.4,2.8,0.28
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:E0_1,weekday,dusk,2026-11-13,17:30,17:59,114,191.3,185.3,0.0,6.0,5.4,0.35
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:E0_1,weekday,dusk,2026-11-17,17:30,17:59,119,77.4,74.8,0.0,2.6,2.2,0.27
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:E0_1,weekday,morning,2026-11-09,07:30,07:59,80,38.3,37.5,0.0,0.8,2.3,0.5
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:E0_1,weekday,morning,2026-11-10,07:01,07:29,68,38.0,37.0,0.0,1.0,2.0,1.0
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:E0_1,weekday,morning,2026-11-11,08:30,08:59,101,39.2,38.8,0.0,0.4,1.4,0.5
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:E0_1,weekday,morning,2026-11-12,08:00,08:29,88,235.7,233.7,0.0,2.0,9.3,0.75
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:E0_1,weekday,morning,2026-11-16,08:00,08:29,79,41.7,41.1,0.0,0.6,2.3,0.5
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:E0_1,weekday,morning,2026-11-17,07:30,07:59,71,38.0,36.0,0.0,2.0,3.0,1.0
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:E0_1,weekday,noon,2026-11-09,11:30,11:59,71,45.9,45.4,0.0,0.5,6.3,0.5
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:E0_1,weekday,noon,2026-11-13,11:30,11:59,92,126.3,122.2,0.0,4.1,4.7,0.53
+65e054fb6b18080018db6632,Lê Duẩn - Mạc Đĩnh Chi,zone:E0_1,weekday,noon,2026-11-17,11:30,11:59,68,38.9,38.8,0.0,0.1,1.9,0.5
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,view,weekday,afternoon,2026-11-09,14:00,14:29,134,100.5,,,,,0.16
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,view,weekday,afternoon,2026-11-10,15:30,15:59,142,42.9,,,,,0.19
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,view,weekday,afternoon,2026-11-11,15:00,15:29,138,96.4,,,,,0.24
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,view,weekday,afternoon,2026-11-12,14:30,15:00,143,193.5,,,,,0.22
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,view,weekday,afternoon,2026-11-13,14:00,14:29,148,194.5,,,,,0.23
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,view,weekday,dusk,2026-11-09,17:00,17:29,117,66.1,,,,,0.21
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,view,weekday,dusk,2026-11-11,18:00,18:29,64,43.9,,,,,0.34
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,view,weekday,dusk,2026-11-12,17:30,18:00,81,43.5,,,,,0.27
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,view,weekday,dusk,2026-11-17,17:00,17:29,128,94.5,,,,,0.2
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,view,weekday,early_morning,2026-11-10,06:30,06:59,109,99.3,,,,,0.34
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,view,weekday,early_morning,2026-11-11,06:00,06:29,81,82.9,,,,,0.31
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,view,weekday,morning,2026-11-09,07:00,07:29,135,95.1,,,,,0.25
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,view,weekday,morning,2026-11-10,08:30,08:44,65,123.1,,,,,0.3
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,view,weekday,morning,2026-11-11,08:00,08:29,138,194.5,,,,,0.18
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,view,weekday,morning,2026-11-12,07:30,07:59,134,195.6,,,,,0.18
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,view,weekday,morning,2026-11-16,07:30,07:59,147,64.9,,,,,0.24
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,view,weekday,morning,2026-11-17,07:00,07:29,141,47.8,,,,,0.23
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,view,weekday,night,2026-11-13,20:01,20:29,66,84.7,,,,,0.28
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,view,weekday,noon,2026-11-09,11:00,11:29,144,95.4,,,,,0.28
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,view,weekday,noon,2026-11-10,12:30,12:59,147,190.8,,,,,0.16
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,view,weekday,noon,2026-11-12,11:30,11:59,138,84.4,,,,,0.2
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,view,weekday,noon,2026-11-13,11:00,11:29,148,85.7,,,,,0.29
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,view,weekday,noon,2026-11-17,11:00,11:29,150,96.4,,,,,0.24
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,view,weekend,afternoon,2026-11-08,14:30,14:59,125,168.7,,,,,0.2
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,view,weekend,afternoon,2026-11-14,15:30,15:59,144,83.7,,,,,0.4
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,view,weekend,afternoon,2026-11-15,15:00,15:29,138,84.0,,,,,0.45
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,view,weekend,dusk,2026-11-07,18:00,18:29,96,47.9,,,,,0.23
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,view,weekend,dusk,2026-11-08,17:30,17:59,60,136.8,,,,,0.29
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,view,weekend,dusk,2026-11-15,18:00,18:29,108,91.8,,,,,0.17
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,view,weekend,early_morning,2026-11-14,06:31,06:59,108,192.2,,,,,0.3
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,view,weekend,morning,2026-11-08,07:30,07:59,114,96.4,,,,,0.2
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,view,weekend,morning,2026-11-14,08:30,08:59,108,192.2,,,,,0.27
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,view,weekend,morning,2026-11-15,08:00,08:29,66,167.2,,,,,0.41
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,view,weekend,night,2026-11-07,21:00,21:28,111,83.8,,,,,0.19
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,view,weekend,noon,2026-11-08,11:30,11:59,133,96.2,,,,,0.22
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,view,weekend,noon,2026-11-14,12:30,12:59,144,116.2,,,,,0.2
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,view,weekend,noon,2026-11-15,12:00,12:29,143,95.9,,,,,0.24
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,zone:E43,weekday,afternoon,2026-11-09,14:00,14:29,83,42.4,41.9,0.0,0.5,2.4,0.5
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,zone:E43,weekday,afternoon,2026-11-10,15:30,15:59,118,96.8,88.8,0.0,8.0,7.4,0.35
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,zone:E43,weekday,afternoon,2026-11-11,15:00,15:28,103,59.7,59.3,0.0,0.4,2.5,0.5
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,zone:E43,weekday,afternoon,2026-11-12,14:30,15:00,88,38.0,37.0,0.0,1.0,3.0,1.0
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,zone:E43,weekday,afternoon,2026-11-13,14:00,14:29,118,106.4,100.7,0.0,5.7,3.6,0.36
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,zone:E43,weekday,dusk,2026-11-09,17:00,17:29,87,40.1,38.9,0.0,1.2,2.5,0.5
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,zone:E43,weekday,dusk,2026-11-17,17:00,17:29,103,38.0,37.5,0.0,0.5,1.0,1.0
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,zone:E43,weekday,early_morning,2026-11-10,06:30,06:59,64,38.0,37.5,0.0,0.5,3.0,1.0
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,zone:E43,weekday,morning,2026-11-09,07:00,07:29,108,38.0,37.5,0.0,0.5,2.0,1.0
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,zone:E43,weekday,morning,2026-11-11,08:00,08:29,113,38.0,37.5,0.0,0.5,2.0,1.0
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,zone:E43,weekday,morning,2026-11-12,07:30,07:59,110,38.0,37.0,0.0,1.0,2.0,1.0
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,zone:E43,weekday,morning,2026-11-16,07:30,07:59,119,38.0,37.0,0.0,1.0,2.0,1.0
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,zone:E43,weekday,morning,2026-11-17,07:00,07:29,106,38.0,37.5,0.0,0.5,2.0,1.0
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,zone:E43,weekday,noon,2026-11-09,11:00,11:29,84,41.0,40.0,0.0,1.0,2.0,0.5
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,zone:E43,weekday,noon,2026-11-10,12:30,12:59,98,183.8,181.9,0.0,1.9,6.0,0.42
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,zone:E43,weekday,noon,2026-11-12,11:30,11:59,99,41.5,41.2,0.0,0.3,2.0,0.5
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,zone:E43,weekday,noon,2026-11-13,11:00,11:29,96,38.0,37.5,0.0,0.5,1.0,1.0
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,zone:E43,weekday,noon,2026-11-17,11:00,11:29,107,103.1,98.8,0.0,4.3,5.1,0.5
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,zone:E43,weekend,afternoon,2026-11-14,15:30,15:59,75,38.0,37.5,0.0,0.5,2.0,1.0
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,zone:E43,weekend,dusk,2026-11-07,18:00,18:29,89,76.0,56.4,0.0,19.5,3.4,0.32
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,zone:E43,weekend,early_morning,2026-11-14,06:31,06:59,74,38.0,37.0,0.0,1.0,2.0,1.0
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,zone:E43,weekend,morning,2026-11-08,07:30,07:59,75,38.0,37.0,0.0,1.0,2.0,1.0
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,zone:E43,weekend,morning,2026-11-14,08:30,08:59,64,40.5,39.5,0.0,1.0,3.0,0.5
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,zone:E43,weekend,night,2026-11-07,21:00,21:28,105,75.3,42.4,0.0,32.9,3.1,0.29
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,zone:E43,weekend,noon,2026-11-08,11:30,11:59,72,38.0,37.5,0.0,0.5,2.0,1.0
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,zone:E43,weekend,noon,2026-11-14,12:30,12:59,95,42.6,40.5,0.0,2.2,2.8,0.5
+662b7f251afb9c00172dc8bc,Nam Kỳ Khởi Nghĩa - Nguyễn Du,zone:E43,weekend,noon,2026-11-15,12:00,12:29,73,40.7,40.1,0.0,0.6,2.2,0.5
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,light:lamp_J8,weekday,afternoon,2026-11-10,14:30,14:59,131,60.0,23.9,0.0,36.1,2.2,0.94
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,light:lamp_J8,weekday,afternoon,2026-11-12,15:30,15:59,135,78.0,41.0,0.0,37.0,3.0,0.84
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,light:lamp_J8,weekday,afternoon,2026-11-13,15:00,15:29,129,78.0,39.0,0.0,39.0,3.0,0.76
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,light:lamp_J8,weekday,afternoon,2026-11-17,15:00,15:29,142,78.3,37.0,0.0,41.3,2.1,0.59
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,light:lamp_J8,weekday,dusk,2026-11-10,17:30,17:59,149,78.0,42.0,0.0,36.0,2.0,0.95
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,light:lamp_J8,weekday,dusk,2026-11-12,18:30,18:59,143,78.1,37.4,0.0,40.7,3.4,0.6
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,light:lamp_J8,weekday,dusk,2026-11-13,18:00,18:30,148,77.7,42.8,0.0,34.9,3.1,0.92
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,light:lamp_J8,weekday,dusk,2026-11-16,18:42,18:59,86,77.3,40.4,0.0,36.9,2.9,0.91
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,light:lamp_J8,weekday,dusk,2026-11-17,18:00,18:29,148,78.0,40.2,0.0,37.7,2.1,0.92
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,light:lamp_J8,weekday,early_morning,2026-11-11,05:06,05:29,89,47.9,20.8,0.0,27.1,2.1,0.91
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,light:lamp_J8,weekday,early_morning,2026-11-12,06:30,06:59,144,81.0,33.0,0.0,48.0,2.0,0.95
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,light:lamp_J8,weekday,early_morning,2026-11-16,06:30,06:59,146,81.0,30.5,0.0,50.5,2.0,0.95
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,light:lamp_J8,weekday,early_morning,2026-11-17,06:00,06:29,148,81.0,30.5,0.0,50.5,2.0,0.79
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,light:lamp_J8,weekday,midnight,2026-11-10,23:30,23:59,148,48.0,17.7,0.0,30.3,2.0,0.76
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,light:lamp_J8,weekday,midnight,2026-11-11,23:00,23:29,149,47.9,20.3,0.0,27.7,1.2,0.95
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,light:lamp_J8,weekday,midnight,2026-11-13,00:00,00:29,147,48.0,19.5,0.0,28.5,1.0,0.9
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,light:lamp_J8,weekday,midnight,2026-11-16,00:30,00:59,148,95.9,18.6,0.0,77.3,3.1,0.83
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,light:lamp_J8,weekday,morning,2026-11-11,07:00,07:29,142,81.0,33.4,0.0,47.5,2.8,0.95
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,light:lamp_J8,weekday,morning,2026-11-12,08:30,08:59,141,81.0,33.5,0.0,47.5,3.0,0.95
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,light:lamp_J8,weekday,morning,2026-11-16,08:30,08:59,143,81.0,33.0,0.0,48.0,4.0,0.95
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,light:lamp_J8,weekday,morning,2026-11-17,08:00,08:29,143,81.0,32.5,0.0,48.5,2.0,0.97
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,light:lamp_J8,weekday,night,2026-11-10,20:30,20:59,147,59.9,22.7,0.0,37.2,3.2,0.88
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,light:lamp_J8,weekday,night,2026-11-13,21:00,21:29,148,60.0,23.9,0.0,36.0,1.9,0.84
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,light:lamp_J8,weekday,night,2026-11-16,21:30,21:59,148,60.0,22.9,0.0,37.1,2.1,0.87
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,light:lamp_J8,weekday,noon,2026-11-10,11:45,11:59,65,60.0,26.5,0.0,33.5,7.0,0.93
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,light:lamp_J8,weekday,noon,2026-11-11,11:00,11:28,71,60.0,26.6,0.0,33.3,4.1,0.72
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,light:lamp_J8,weekday,noon,2026-11-12,12:30,12:59,118,59.7,21.5,0.0,38.2,2.2,0.84
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,light:lamp_J8,weekday,noon,2026-11-13,12:00,12:29,143,60.0,26.0,0.0,34.0,2.0,0.95
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,light:lamp_J8,weekday,noon,2026-11-16,12:30,12:59,104,59.8,25.8,0.0,34.0,2.2,0.92
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,light:lamp_J8,weekday,noon,2026-11-17,12:00,12:29,136,60.0,24.0,0.0,36.0,2.4,0.89
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,light:lamp_J8,weekend,afternoon,2026-11-15,14:00,14:29,136,59.9,25.1,0.0,34.8,3.1,0.94
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,light:lamp_J8,weekend,dusk,2026-11-15,17:00,17:29,149,78.1,42.4,0.0,35.7,1.9,0.9
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,light:lamp_J8,weekend,early_morning,2026-11-14,05:30,05:59,147,48.0,20.0,0.0,28.0,2.0,0.92
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,light:lamp_J8,weekend,early_morning,2026-11-15,05:00,05:29,149,48.0,20.0,0.0,28.0,2.0,0.88
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,light:lamp_J8,weekend,midnight,2026-11-15,23:00,23:29,149,47.9,20.0,0.0,27.9,1.3,0.9
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,light:lamp_J8,weekend,morning,2026-11-14,07:30,07:59,130,80.7,32.6,0.0,48.0,3.1,0.97
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,light:lamp_J8,weekend,morning,2026-11-15,07:00,07:30,149,81.0,31.0,0.0,50.0,2.0,0.95
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,light:lamp_J8,weekend,night,2026-11-15,20:00,20:29,148,60.0,23.1,0.0,36.9,1.8,0.92
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,light:lamp_J8,weekend,noon,2026-11-14,11:30,11:59,143,59.9,23.7,0.0,36.2,1.7,0.95
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,light:lamp_J8,weekend,noon,2026-11-15,11:00,11:29,142,60.0,25.0,0.0,34.9,2.3,0.95
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekday,afternoon,2026-11-09,15:00,15:29,143,233.2,,,,,0.2
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekday,afternoon,2026-11-10,14:30,14:59,142,85.4,,,,,0.22
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekday,afternoon,2026-11-12,15:30,15:59,139,173.2,,,,,0.19
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekday,afternoon,2026-11-13,15:00,15:29,148,83.4,,,,,0.16
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekday,afternoon,2026-11-17,15:00,15:29,149,84.3,,,,,0.19
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekday,dusk,2026-11-09,18:00,18:29,125,85.1,,,,,0.19
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekday,dusk,2026-11-10,17:30,17:59,149,97.5,,,,,0.21
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekday,dusk,2026-11-12,18:30,18:59,143,140.8,,,,,0.19
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekday,dusk,2026-11-13,18:00,18:30,148,58.8,,,,,0.14
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekday,dusk,2026-11-16,18:42,18:59,85,82.9,,,,,0.17
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekday,dusk,2026-11-17,18:00,18:29,148,170.8,,,,,0.17
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekday,early_morning,2026-11-09,06:00,06:29,69,199.5,,,,,0.28
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekday,early_morning,2026-11-12,06:30,06:59,117,155.7,,,,,0.26
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekday,early_morning,2026-11-16,06:30,06:59,148,84.1,,,,,0.25
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekday,early_morning,2026-11-17,06:00,06:29,75,170.1,,,,,0.3
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekday,midnight,2026-11-11,23:00,23:29,139,82.4,,,,,0.21
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekday,morning,2026-11-09,08:00,08:29,147,44.4,,,,,0.15
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekday,morning,2026-11-10,07:30,07:59,148,85.0,,,,,0.15
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekday,morning,2026-11-11,07:00,07:29,134,65.1,,,,,0.18
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekday,morning,2026-11-12,08:30,08:59,144,48.7,,,,,0.26
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekday,morning,2026-11-16,08:30,08:59,148,83.9,,,,,0.14
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekday,morning,2026-11-17,08:00,08:29,147,84.4,,,,,0.2
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekday,night,2026-11-09,21:00,21:29,134,83.6,,,,,0.15
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekday,night,2026-11-10,20:30,20:59,147,56.7,,,,,0.26
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekday,night,2026-11-13,21:00,21:29,148,85.0,,,,,0.19
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekday,night,2026-11-16,21:30,21:59,138,109.9,,,,,0.23
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekday,noon,2026-11-09,12:00,12:30,145,85.1,,,,,0.21
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekday,noon,2026-11-10,11:30,11:59,144,81.9,,,,,0.16
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekday,noon,2026-11-11,11:00,11:28,78,83.3,,,,,0.24
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekday,noon,2026-11-12,12:30,12:59,125,61.1,,,,,0.19
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekday,noon,2026-11-13,12:00,12:29,149,87.3,,,,,0.16
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekday,noon,2026-11-16,12:30,12:59,109,109.4,,,,,0.19
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekday,noon,2026-11-17,12:00,12:29,149,85.3,,,,,0.2
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekend,afternoon,2026-11-08,15:30,15:59,148,155.9,,,,,0.23
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekend,afternoon,2026-11-15,14:00,14:29,146,105.8,,,,,0.18
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekend,dusk,2026-11-08,18:30,18:59,122,84.4,,,,,0.21
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekend,dusk,2026-11-15,17:00,17:29,149,70.8,,,,,0.19
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekend,early_morning,2026-11-08,06:30,06:59,105,52.7,,,,,0.18
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekend,midnight,2026-11-07,23:00,23:29,125,84.3,,,,,0.22
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekend,midnight,2026-11-15,23:00,23:29,113,169.3,,,,,0.26
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekend,morning,2026-11-08,08:30,08:59,126,84.5,,,,,0.23
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekend,morning,2026-11-14,07:30,07:59,101,167.7,,,,,0.2
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekend,morning,2026-11-15,07:01,07:30,110,85.2,,,,,0.27
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekend,night,2026-11-07,20:00,20:27,119,121.9,,,,,0.19
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekend,night,2026-11-08,21:30,21:59,148,167.0,,,,,0.19
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekend,night,2026-11-15,20:00,20:29,148,93.3,,,,,0.15
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekend,noon,2026-11-08,12:30,12:59,142,91.9,,,,,0.18
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekend,noon,2026-11-14,11:30,11:59,148,61.0,,,,,0.33
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,view,weekend,noon,2026-11-15,11:00,11:29,148,60.2,,,,,0.22
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,zone:-Enew,weekday,afternoon,2026-11-09,15:00,15:29,77,39.5,39.3,0.0,0.2,1.5,0.5
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,zone:-Enew,weekday,dusk,2026-11-12,18:30,18:59,120,90.7,57.9,0.0,32.8,3.2,0.25
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,zone:-Enew,weekday,dusk,2026-11-13,18:00,18:30,77,94.5,89.7,0.0,4.8,4.5,0.37
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,zone:-Enew,weekday,dusk,2026-11-17,18:00,18:29,80,60.7,52.6,0.0,8.0,8.3,0.58
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,zone:-Enew,weekday,morning,2026-11-10,07:30,07:58,72,153.4,24.4,0.0,129.0,11.9,0.42
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,zone:-Enew,weekday,morning,2026-11-17,08:00,08:29,71,41.3,40.6,0.0,0.7,2.5,0.5
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,zone:-Enew,weekday,noon,2026-11-09,12:00,12:30,60,39.9,39.4,0.0,0.5,2.6,0.5
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,zone:-Enew,weekday,noon,2026-11-13,12:01,12:29,83,60.6,39.7,0.0,20.9,9.8,0.43
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,zone:Enew,weekday,afternoon,2026-11-09,15:00,15:29,105,84.7,74.5,0.0,10.2,4.4,0.54
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,zone:Enew,weekday,afternoon,2026-11-10,14:30,14:59,117,85.4,79.1,0.0,6.2,3.4,0.32
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,zone:Enew,weekday,afternoon,2026-11-12,15:30,15:59,104,90.7,87.2,0.0,3.5,3.5,0.44
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,zone:Enew,weekday,afternoon,2026-11-13,15:00,15:29,121,154.3,149.1,0.0,5.1,5.5,0.36
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,zone:Enew,weekday,afternoon,2026-11-17,15:00,15:29,106,113.0,110.0,0.0,3.0,4.0,0.35
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,zone:Enew,weekday,dusk,2026-11-09,18:00,18:29,102,187.1,181.6,0.0,5.5,6.9,0.42
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,zone:Enew,weekday,dusk,2026-11-10,17:30,17:59,119,219.0,217.5,0.0,1.5,8.0,0.5
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,zone:Enew,weekday,dusk,2026-11-12,18:30,18:59,98,55.9,53.6,0.0,2.3,2.5,0.33
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,zone:Enew,weekday,dusk,2026-11-13,18:00,18:30,135,89.0,85.5,0.0,3.5,3.0,0.38
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,zone:Enew,weekday,dusk,2026-11-16,18:42,18:59,77,48.4,48.2,0.0,0.2,8.2,0.5
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,zone:Enew,weekday,dusk,2026-11-17,18:00,18:29,116,43.2,42.4,0.0,0.8,1.8,0.38
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,zone:Enew,weekday,early_morning,2026-11-12,06:30,06:59,66,83.1,55.3,0.0,27.8,6.8,0.46
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,zone:Enew,weekday,early_morning,2026-11-16,06:31,06:59,85,80.2,76.8,0.0,3.4,3.4,0.38
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,zone:Enew,weekday,morning,2026-11-09,08:01,08:29,68,126.5,115.5,0.0,11.0,8.5,0.42
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,zone:Enew,weekday,morning,2026-11-10,07:30,07:59,72,43.6,39.8,0.0,3.8,2.2,0.36
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,zone:Enew,weekday,morning,2026-11-12,08:30,08:59,111,81.2,66.0,0.0,15.1,5.2,0.56
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,zone:Enew,weekday,morning,2026-11-16,08:30,08:59,118,81.2,76.8,0.0,4.3,3.3,0.5
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,zone:Enew,weekday,morning,2026-11-17,08:00,08:29,140,63.0,62.0,0.0,1.0,3.0,0.37
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,zone:Enew,weekday,night,2026-11-10,20:30,20:59,67,198.0,192.0,0.0,6.0,14.0,0.58
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,zone:Enew,weekday,night,2026-11-13,21:00,21:29,91,150.8,145.0,0.0,5.8,6.5,0.47
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,zone:Enew,weekday,night,2026-11-16,21:30,21:59,61,85.7,82.9,0.0,2.8,8.0,0.5
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,zone:Enew,weekday,noon,2026-11-09,12:00,12:30,115,169.0,158.0,0.0,11.0,9.0,0.41
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,zone:Enew,weekday,noon,2026-11-10,11:30,11:59,136,59.7,57.9,0.0,1.8,2.3,0.33
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,zone:Enew,weekday,noon,2026-11-11,11:00,11:28,69,164.0,154.5,0.0,9.5,7.0,0.54
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,zone:Enew,weekday,noon,2026-11-12,12:30,12:59,120,106.5,99.3,0.0,7.3,3.5,0.29
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,zone:Enew,weekday,noon,2026-11-13,12:00,12:29,131,55.4,50.5,0.0,4.9,1.8,0.36
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,zone:Enew,weekday,noon,2026-11-16,12:30,12:59,85,70.6,64.5,0.0,6.1,5.2,0.5
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,zone:Enew,weekday,noon,2026-11-17,12:00,12:29,136,178.5,160.2,0.0,18.3,4.0,0.33
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,zone:Enew,weekend,afternoon,2026-11-08,15:30,15:59,93,52.3,51.1,0.0,1.2,3.2,0.5
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,zone:Enew,weekend,afternoon,2026-11-15,14:00,14:29,101,85.0,79.3,0.0,5.7,7.7,0.47
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,zone:Enew,weekend,dusk,2026-11-08,18:30,18:59,98,47.9,46.3,0.0,1.6,1.3,0.42
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,zone:Enew,weekend,dusk,2026-11-15,17:00,17:29,116,83.9,77.8,0.0,6.0,4.3,0.5
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,zone:Enew,weekend,night,2026-11-07,20:00,20:27,97,60.2,53.0,0.0,7.2,4.4,0.27
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,zone:Enew,weekend,night,2026-11-15,20:00,20:29,84,164.8,159.8,0.0,5.0,6.8,0.45
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,zone:Enew,weekend,noon,2026-11-08,12:30,12:59,89,84.8,71.9,0.0,12.9,10.3,0.46
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,zone:Enew,weekend,noon,2026-11-14,11:30,11:59,145,60.3,41.4,0.0,18.9,1.8,0.45
+662b83ff1afb9c00172dcffb,Lê Duẩn - Phạm Ngọc Thạch,zone:Enew,weekend,noon,2026-11-15,11:00,11:29,141,59.8,42.6,0.0,17.2,1.8,0.38
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,view,weekday,afternoon,2026-11-09,15:04,15:29,126,166.9,,,,,0.18
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,view,weekday,afternoon,2026-11-10,14:30,14:59,142,185.5,,,,,0.16
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,view,weekday,afternoon,2026-11-12,15:30,15:59,139,69.0,,,,,0.15
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,view,weekday,afternoon,2026-11-13,15:07,15:29,109,132.8,,,,,0.17
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,view,weekday,afternoon,2026-11-17,15:00,15:29,147,102.0,,,,,0.15
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,view,weekday,dusk,2026-11-09,18:00,18:29,129,91.4,,,,,0.1
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,view,weekday,dusk,2026-11-10,17:30,17:59,131,83.6,,,,,0.17
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,view,weekday,dusk,2026-11-12,18:30,18:59,103,140.8,,,,,0.19
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,view,weekday,dusk,2026-11-13,18:00,18:30,140,187.7,,,,,0.17
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,view,weekday,dusk,2026-11-16,18:43,18:59,65,60.6,,,,,0.25
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,view,weekday,dusk,2026-11-17,18:00,18:29,133,233.7,,,,,0.15
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,view,weekday,early_morning,2026-11-12,06:30,06:59,119,151.0,,,,,0.17
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,view,weekday,early_morning,2026-11-16,06:30,06:59,118,83.5,,,,,0.15
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,view,weekday,morning,2026-11-09,08:00,08:29,135,63.9,,,,,0.18
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,view,weekday,morning,2026-11-10,07:30,07:59,148,100.2,,,,,0.16
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,view,weekday,morning,2026-11-11,07:00,07:29,148,159.4,,,,,0.14
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,view,weekday,morning,2026-11-12,08:30,08:59,148,132.6,,,,,0.18
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,view,weekday,morning,2026-11-16,08:30,08:59,148,74.0,,,,,0.15
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,view,weekday,morning,2026-11-17,08:00,08:29,148,61.2,,,,,0.15
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,view,weekday,night,2026-11-09,21:00,21:29,95,48.9,,,,,0.2
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,view,weekday,night,2026-11-13,21:00,21:29,107,134.9,,,,,0.16
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,view,weekday,noon,2026-11-09,12:00,12:30,145,60.8,,,,,0.14
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,view,weekday,noon,2026-11-10,11:33,11:59,123,168.9,,,,,0.25
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,view,weekday,noon,2026-11-11,11:00,11:29,79,42.3,,,,,0.24
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,view,weekday,noon,2026-11-12,12:30,12:59,122,179.5,,,,,0.16
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,view,weekday,noon,2026-11-13,12:00,12:29,149,86.8,,,,,0.16
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,view,weekday,noon,2026-11-16,12:30,12:59,85,123.9,,,,,0.18
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,view,weekday,noon,2026-11-17,12:00,12:29,89,144.2,,,,,0.18
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,view,weekend,afternoon,2026-11-08,15:30,15:59,148,42.1,,,,,0.18
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,view,weekend,afternoon,2026-11-15,14:00,14:29,142,41.1,,,,,0.15
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,view,weekend,dusk,2026-11-08,18:30,18:59,136,230.5,,,,,0.17
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,view,weekend,dusk,2026-11-15,17:00,17:29,148,100.8,,,,,0.13
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,view,weekend,early_morning,2026-11-08,06:30,06:59,138,73.2,,,,,0.26
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,view,weekend,midnight,2026-11-15,23:00,23:29,70,51.0,,,,,0.22
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,view,weekend,morning,2026-11-08,08:30,08:59,146,45.6,,,,,0.16
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,view,weekend,morning,2026-11-14,07:30,07:59,149,218.8,,,,,0.14
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,view,weekend,morning,2026-11-15,07:00,07:30,147,216.9,,,,,0.18
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,view,weekend,night,2026-11-08,21:30,21:58,105,97.5,,,,,0.18
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,view,weekend,night,2026-11-15,20:00,20:29,141,158.4,,,,,0.18
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,view,weekend,noon,2026-11-08,12:30,12:59,149,89.3,,,,,0.15
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,view,weekend,noon,2026-11-14,11:30,11:59,149,194.2,,,,,0.14
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,view,weekend,noon,2026-11-15,11:00,11:29,147,41.3,,,,,0.13
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,zone:E27,weekday,dusk,2026-11-09,18:00,18:29,99,106.9,97.9,0.0,9.0,4.4,0.26
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,zone:E27,weekday,dusk,2026-11-10,17:30,17:59,89,70.1,59.8,0.0,10.3,2.8,0.32
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,zone:E27,weekday,dusk,2026-11-13,18:00,18:30,95,49.2,44.7,0.0,4.5,3.4,0.46
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,zone:E27,weekday,dusk,2026-11-17,18:00,18:28,76,55.4,52.3,0.0,3.1,2.8,0.38
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,zone:E27,weekday,early_morning,2026-11-16,06:30,06:59,69,69.5,18.5,0.0,51.0,5.0,0.36
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,zone:E27,weekday,morning,2026-11-10,07:30,07:59,78,59.3,33.6,0.0,25.6,2.7,0.33
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,zone:E27,weekday,morning,2026-11-11,07:00,07:29,142,120.3,19.6,0.0,100.6,4.0,0.35
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,zone:E27,weekday,night,2026-11-13,21:00,21:29,68,56.8,49.5,0.0,7.2,4.2,0.37
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,zone:E27,weekend,afternoon,2026-11-08,15:31,15:59,61,67.7,65.9,0.0,1.8,2.8,0.62
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,zone:E27,weekend,dusk,2026-11-08,18:30,18:59,95,83.2,73.4,0.0,9.8,3.6,0.3
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,zone:E27,weekend,dusk,2026-11-15,17:00,17:29,108,44.3,43.4,0.0,0.9,1.7,0.3
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,zone:E27,weekend,early_morning,2026-11-08,06:30,06:59,112,120.4,115.4,0.0,5.0,4.4,0.3
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,zone:E27,weekend,night,2026-11-15,20:00,20:29,99,82.9,77.9,0.0,4.9,3.1,0.33
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,zone:E27,weekend,noon,2026-11-14,11:30,11:59,65,50.7,47.9,0.0,2.8,4.7,0.5
+662b84771afb9c00172dd076,Nguyễn Du - Công xã Paris,zone:E27,weekend,noon,2026-11-15,11:00,11:29,83,149.5,136.0,0.0,13.4,12.3,0.42
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,view,weekday,afternoon,2026-11-09,15:00,15:29,138,85.0,,,,,0.2
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,view,weekday,afternoon,2026-11-10,14:30,14:59,139,217.9,,,,,0.16
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,view,weekday,afternoon,2026-11-12,15:30,15:59,133,84.8,,,,,0.21
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,view,weekday,afternoon,2026-11-13,15:05,15:29,121,165.5,,,,,0.21
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,view,weekday,afternoon,2026-11-17,15:00,15:29,119,84.1,,,,,0.18
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,view,weekday,dusk,2026-11-09,18:00,18:29,123,83.4,,,,,0.23
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,view,weekday,dusk,2026-11-10,17:30,17:59,143,40.9,,,,,0.2
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,view,weekday,dusk,2026-11-12,18:30,18:59,131,46.0,,,,,0.18
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,view,weekday,dusk,2026-11-13,18:00,18:29,106,213.7,,,,,0.18
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,view,weekday,dusk,2026-11-17,18:00,18:29,144,213.1,,,,,0.21
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,view,weekday,early_morning,2026-11-12,06:30,06:59,85,167.0,,,,,0.25
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,view,weekday,early_morning,2026-11-16,06:30,06:59,117,84.5,,,,,0.29
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,view,weekday,morning,2026-11-09,08:00,08:29,132,83.4,,,,,0.24
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,view,weekday,morning,2026-11-10,07:30,07:59,144,85.0,,,,,0.31
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,view,weekday,morning,2026-11-11,07:00,07:29,140,84.3,,,,,0.24
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,view,weekday,morning,2026-11-12,08:30,08:59,138,183.2,,,,,0.18
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,view,weekday,morning,2026-11-16,08:30,08:59,148,42.3,,,,,0.19
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,view,weekday,morning,2026-11-17,08:00,08:29,148,84.9,,,,,0.31
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,view,weekday,night,2026-11-13,21:00,21:29,66,67.3,,,,,0.25
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,view,weekday,noon,2026-11-09,12:00,12:30,143,78.5,,,,,0.19
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,view,weekday,noon,2026-11-10,11:30,11:59,145,84.3,,,,,0.37
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,view,weekday,noon,2026-11-11,11:00,11:28,80,85.3,,,,,0.18
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,view,weekday,noon,2026-11-12,12:30,12:59,127,85.1,,,,,0.19
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,view,weekday,noon,2026-11-13,12:00,12:29,149,85.2,,,,,0.25
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,view,weekday,noon,2026-11-16,12:30,12:59,85,167.8,,,,,0.3
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,view,weekday,noon,2026-11-17,12:00,12:29,138,135.0,,,,,0.21
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,view,weekend,afternoon,2026-11-08,15:30,15:59,94,169.0,,,,,0.24
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,view,weekend,afternoon,2026-11-15,14:00,14:29,82,84.5,,,,,0.34
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,view,weekend,dusk,2026-11-15,17:00,17:29,98,81.8,,,,,0.25
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,view,weekend,midnight,2026-11-07,23:00,23:29,66,80.2,,,,,0.22
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,view,weekend,morning,2026-11-08,08:30,08:59,97,84.2,,,,,0.3
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,view,weekend,morning,2026-11-14,07:30,07:59,99,84.3,,,,,0.37
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,view,weekend,night,2026-11-15,20:00,20:29,69,84.3,,,,,0.3
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,view,weekend,noon,2026-11-08,12:30,12:59,94,68.5,,,,,0.31
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,view,weekend,noon,2026-11-14,11:30,11:59,113,169.2,,,,,0.26
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,view,weekend,noon,2026-11-15,11:00,11:29,116,85.3,,,,,0.23
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,zone:-E2,weekday,afternoon,2026-11-09,15:00,15:29,121,38.0,37.5,0.0,0.5,1.0,1.0
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,zone:-E2,weekday,afternoon,2026-11-10,14:30,14:59,120,38.0,37.0,0.0,1.0,2.0,1.0
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,zone:-E2,weekday,afternoon,2026-11-12,15:30,15:59,133,83.9,78.3,0.0,5.6,3.2,0.39
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,zone:-E2,weekday,afternoon,2026-11-13,15:05,15:29,115,81.7,76.5,0.0,5.2,2.7,0.32
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,zone:-E2,weekday,afternoon,2026-11-17,15:00,15:29,102,41.0,40.5,0.0,0.5,1.0,0.5
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,zone:-E2,weekday,dusk,2026-11-09,18:00,18:29,109,70.5,63.7,0.0,6.8,4.5,0.35
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,zone:-E2,weekday,dusk,2026-11-10,17:30,17:59,126,39.5,38.2,0.0,1.2,2.0,0.31
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,zone:-E2,weekday,dusk,2026-11-12,18:30,18:59,105,62.0,55.5,0.0,6.5,3.0,0.26
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,zone:-E2,weekday,dusk,2026-11-17,18:00,18:29,122,124.2,121.0,0.0,3.2,4.5,0.34
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,zone:-E2,weekday,early_morning,2026-11-12,06:30,06:59,73,38.0,37.5,0.0,0.5,2.0,1.0
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,zone:-E2,weekday,early_morning,2026-11-16,06:30,06:59,81,38.0,37.5,0.0,0.5,2.0,1.0
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,zone:-E2,weekday,morning,2026-11-09,08:00,08:29,110,119.7,118.0,0.0,1.7,3.7,0.5
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,zone:-E2,weekday,morning,2026-11-10,07:30,07:59,123,38.0,37.5,0.0,0.5,1.0,1.0
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,zone:-E2,weekday,morning,2026-11-11,07:00,07:29,103,118.6,114.7,0.0,3.8,4.2,0.5
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,zone:-E2,weekday,morning,2026-11-12,08:30,08:59,118,46.3,44.4,0.0,1.9,2.1,0.43
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,zone:-E2,weekday,morning,2026-11-16,08:30,08:59,137,41.3,41.1,0.0,0.2,1.4,0.5
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,zone:-E2,weekday,morning,2026-11-17,08:00,08:29,137,38.0,37.0,0.0,1.0,2.0,1.0
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,zone:-E2,weekday,noon,2026-11-09,12:00,12:30,124,67.2,66.0,0.0,1.1,2.8,0.5
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,zone:-E2,weekday,noon,2026-11-10,11:30,11:59,146,84.0,68.5,0.0,15.5,3.0,0.52
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,zone:-E2,weekday,noon,2026-11-11,11:00,11:28,73,38.0,37.5,0.0,0.5,2.0,1.0
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,zone:-E2,weekday,noon,2026-11-12,12:30,12:59,110,171.5,162.0,0.0,9.5,7.0,0.36
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,zone:-E2,weekday,noon,2026-11-13,12:00,12:29,145,83.7,63.9,0.0,19.8,2.8,0.42
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,zone:-E2,weekday,noon,2026-11-16,12:30,12:59,65,48.0,46.6,0.0,1.5,3.7,0.4
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,zone:-E2,weekday,noon,2026-11-17,12:00,12:29,117,39.3,39.2,0.0,0.1,1.3,0.5
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,zone:-E2,weekend,afternoon,2026-11-08,15:30,15:59,78,44.8,44.6,0.0,0.2,2.8,0.5
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,zone:-E2,weekend,afternoon,2026-11-15,14:00,14:29,68,38.1,37.0,0.0,1.1,2.1,0.5
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,zone:-E2,weekend,dusk,2026-11-15,17:00,17:29,84,38.0,37.0,0.0,1.0,2.0,1.0
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,zone:-E2,weekend,morning,2026-11-14,07:30,07:59,80,38.0,37.5,0.0,0.5,3.0,1.0
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,zone:-E2,weekend,noon,2026-11-08,12:30,12:59,69,58.5,55.5,0.0,2.9,3.6,0.5
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,zone:-E2,weekend,noon,2026-11-14,11:30,11:59,99,38.0,37.0,0.0,1.0,2.0,1.0
+662b84c11afb9c00172dd0b5,Nguyễn Thị Minh Khai - Phạm Ngọc Thạch,zone:-E2,weekend,noon,2026-11-15,11:00,11:29,95,52.5,51.5,0.0,1.0,2.5,0.5

@@ -1,0 +1,193 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<tlLogics xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.20" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/tllogic_file.xsd">
+    <tlLogic id="C1" type="static" programID="0" offset="0">
+        <phase duration="42" state="GGGrrr" />
+        <phase duration="3" state="yyyrrr" />
+        <phase duration="42" state="rrrGGG" />
+        <phase duration="3" state="rrryyy" />
+    </tlLogic>
+    <tlLogic id="J13" type="static" programID="0" offset="0">
+        <phase duration="42" state="GGGgrrrrGGgg" />
+        <phase duration="3" state="yyyyrrrryyyy" />
+        <phase duration="42" state="rrrrGGGGrrrr" />
+        <phase duration="3" state="rrrryyyyrrrr" />
+    </tlLogic>
+    <tlLogic id="J20" type="static" programID="0" offset="0">
+        <phase duration="42" state="GGGrrrr" />
+        <phase duration="3" state="yyyrrrr" />
+        <phase duration="42" state="rrrGGGG" />
+        <phase duration="3" state="rrryyyy" />
+    </tlLogic>
+    <tlLogic id="J21" type="static" programID="0" offset="0">
+        <phase duration="42" state="GGGrrrr" />
+        <phase duration="3" state="yyyrrrr" />
+        <phase duration="42" state="rrrGGGG" />
+        <phase duration="3" state="rrryyyy" />
+    </tlLogic>
+    <tlLogic id="J22" type="static" programID="0" offset="0">
+        <phase duration="42" state="GGGrrr" />
+        <phase duration="3" state="yyyrrr" />
+        <phase duration="42" state="rrrGGG" />
+        <phase duration="3" state="rrryyy" />
+    </tlLogic>
+    <tlLogic id="J24" type="static" programID="0" offset="0">
+        <phase duration="42" state="GGrr" />
+        <phase duration="3" state="yyrr" />
+        <phase duration="42" state="rrGG" />
+        <phase duration="3" state="rryy" />
+    </tlLogic>
+    <tlLogic id="J25" type="static" programID="0" offset="0">
+        <phase duration="42" state="GGgGGrr" />
+        <phase duration="3" state="yyyGGrr" />
+        <phase duration="42" state="rrrGGGG" />
+        <phase duration="3" state="rrrGGyy" />
+    </tlLogic>
+    <tlLogic id="J26" type="static" programID="0" offset="0">
+        <phase duration="42" state="rrrrrGGGggrrrrrGGGgg" />
+        <phase duration="3" state="rrrrryyyyyrrrrryyyyy" />
+        <phase duration="42" state="GGGggrrrrrGGGggrrrrr" />
+        <phase duration="3" state="yyyyyrrrrryyyyyrrrrr" />
+    </tlLogic>
+    <tlLogic id="J27" type="static" programID="0" offset="0">
+        <phase duration="82" state="GGGG" />
+        <phase duration="3" state="yyyy" />
+        <phase duration="5" state="rrrr" />
+    </tlLogic>
+    <tlLogic id="J29" type="static" programID="0" offset="0">
+        <phase duration="42" state="GGgrrrGGg" />
+        <phase duration="3" state="yyyrrryyy" />
+        <phase duration="42" state="rrrGGGrrr" />
+        <phase duration="3" state="rrryyyrrr" />
+    </tlLogic>
+    <tlLogic id="J30" type="static" programID="0" offset="0">
+        <phase duration="42" state="GGrr" />
+        <phase duration="3" state="yyrr" />
+        <phase duration="42" state="rrGG" />
+        <phase duration="3" state="rryy" />
+    </tlLogic>
+    <tlLogic id="J8" type="static" programID="0" offset="0">
+        <phase duration="42" state="GGGggGGGggrrrrr" />
+        <phase duration="3" state="Gyyyyyyyyyrrrrr" />
+        <phase duration="42" state="GrrrrrrrrrGGGGg" />
+        <phase duration="3" state="Grrrrrrrrryyyyy" />
+    </tlLogic>
+    <tlLogic id="J9" type="static" programID="0" offset="0">
+        <phase duration="42" state="GGGgrrrrGGgg" />
+        <phase duration="3" state="yyyyrrrryyyy" />
+        <phase duration="42" state="rrrrGGGGrrrr" />
+        <phase duration="3" state="rrrryyyyrrrr" />
+    </tlLogic>
+    <connection from="-E12b" to="-Enew" fromLane="0" toLane="0" tl="J8" linkIndex="0" />
+    <connection from="-E12b" to="-E19" fromLane="0" toLane="0" tl="J8" linkIndex="1" />
+    <connection from="-E12b" to="-E19" fromLane="1" toLane="1" tl="J8" linkIndex="2" />
+    <connection from="-E12b" to="E20" fromLane="1" toLane="1" tl="J8" linkIndex="3" />
+    <connection from="-E12b" to="E12b" fromLane="1" toLane="1" tl="J8" linkIndex="4" />
+    <connection from="-E13" to="E7" fromLane="0" toLane="0" tl="J29" linkIndex="3" />
+    <connection from="-E13" to="E7" fromLane="1" toLane="1" tl="J29" linkIndex="4" />
+    <connection from="-E13" to="-E12b" fromLane="1" toLane="1" tl="J29" linkIndex="5" />
+    <connection from="-E14a" to="-E36" fromLane="0" toLane="0" tl="J20" linkIndex="3" />
+    <connection from="-E14a" to="-E36" fromLane="1" toLane="1" tl="J20" linkIndex="4" />
+    <connection from="-E14a" to="-E32" fromLane="1" toLane="0" tl="J20" linkIndex="5" />
+    <connection from="-E14a" to="-E32" fromLane="1" toLane="1" tl="J20" linkIndex="6" />
+    <connection from="-E14s1" to="-E14a" fromLane="0" toLane="0" tl="C1" linkIndex="3" />
+    <connection from="-E14s1" to="-E14a" fromLane="1" toLane="1" tl="C1" linkIndex="4" />
+    <connection from="-E14s1" to="E14b" fromLane="1" toLane="1" tl="C1" linkIndex="5" />
+    <connection from="-E14s2" to="-E14a" fromLane="0" toLane="0" tl="C1" linkIndex="0" />
+    <connection from="-E14s2" to="E14b" fromLane="0" toLane="0" tl="C1" linkIndex="1" />
+    <connection from="-E14s2" to="E14b" fromLane="1" toLane="1" tl="C1" linkIndex="2" />
+    <connection from="-E19" to="E22" fromLane="0" toLane="0" tl="J13" linkIndex="0" />
+    <connection from="-E19" to="-E28" fromLane="0" toLane="0" tl="J13" linkIndex="1" />
+    <connection from="-E19" to="-E28" fromLane="1" toLane="1" tl="J13" linkIndex="2" />
+    <connection from="-E19" to="E19" fromLane="1" toLane="1" tl="J13" linkIndex="3" />
+    <connection from="-E21" to="-E11" fromLane="0" toLane="0" tl="J9" linkIndex="8" />
+    <connection from="-E21" to="-E11" fromLane="1" toLane="1" tl="J9" linkIndex="9" />
+    <connection from="-E21" to="E15" fromLane="1" toLane="1" tl="J9" linkIndex="10" />
+    <connection from="-E21" to="E21" fromLane="1" toLane="1" tl="J9" linkIndex="11" />
+    <connection from="-E28" to="-E39" fromLane="0" toLane="0" tl="J21" linkIndex="0" />
+    <connection from="-E28" to="-E39" fromLane="1" toLane="1" tl="J21" linkIndex="1" />
+    <connection from="-E28" to="E28" fromLane="1" toLane="1" tl="J21" linkIndex="2" />
+    <connection from="-E3" to="-E7" fromLane="0" toLane="0" tl="J26" linkIndex="15" />
+    <connection from="-E3" to="-E8" fromLane="0" toLane="0" tl="J26" linkIndex="16" />
+    <connection from="-E3" to="-E8" fromLane="1" toLane="1" tl="J26" linkIndex="17" />
+    <connection from="-E3" to="-E0_1" fromLane="1" toLane="1" tl="J26" linkIndex="18" />
+    <connection from="-E3" to="E3" fromLane="1" toLane="1" tl="J26" linkIndex="19" />
+    <connection from="-E36" to="-E39" fromLane="0" toLane="0" tl="J21" linkIndex="3" />
+    <connection from="-E36" to="-E39" fromLane="1" toLane="1" tl="J21" linkIndex="4" />
+    <connection from="-E36" to="E28" fromLane="1" toLane="0" tl="J21" linkIndex="5" />
+    <connection from="-E36" to="E28" fromLane="1" toLane="1" tl="J21" linkIndex="6" />
+    <connection from="-E40" to="E43" fromLane="0" toLane="0" tl="J24" linkIndex="0" />
+    <connection from="-E40" to="E43" fromLane="1" toLane="1" tl="J24" linkIndex="1" />
+    <connection from="-E7" to="-E12b" fromLane="0" toLane="0" tl="J29" linkIndex="0" />
+    <connection from="-E7" to="-E12b" fromLane="1" toLane="1" tl="J29" linkIndex="1" />
+    <connection from="-E7" to="E7" fromLane="1" toLane="1" tl="J29" linkIndex="2" />
+    <connection from="-E8" to="E9" fromLane="0" toLane="0" tl="J27" linkIndex="2" />
+    <connection from="-E8" to="E9" fromLane="1" toLane="1" tl="J27" linkIndex="3" />
+    <connection from="-E9" to="E8" fromLane="0" toLane="0" tl="J27" linkIndex="0" />
+    <connection from="-E9" to="E8" fromLane="1" toLane="1" tl="J27" linkIndex="1" />
+    <connection from="E0_1" to="E3" fromLane="0" toLane="0" tl="J26" linkIndex="0" />
+    <connection from="E0_1" to="-E7" fromLane="0" toLane="0" tl="J26" linkIndex="1" />
+    <connection from="E0_1" to="-E7" fromLane="1" toLane="1" tl="J26" linkIndex="2" />
+    <connection from="E0_1" to="-E8" fromLane="1" toLane="1" tl="J26" linkIndex="3" />
+    <connection from="E0_1" to="-E0_1" fromLane="1" toLane="1" tl="J26" linkIndex="4" />
+    <connection from="E11" to="E15" fromLane="0" toLane="0" tl="J9" linkIndex="0" />
+    <connection from="E11" to="E21" fromLane="0" toLane="0" tl="J9" linkIndex="1" />
+    <connection from="E11" to="E21" fromLane="1" toLane="1" tl="J9" linkIndex="2" />
+    <connection from="E11" to="-E11" fromLane="1" toLane="1" tl="J9" linkIndex="3" />
+    <connection from="E12b" to="E7" fromLane="0" toLane="0" tl="J29" linkIndex="6" />
+    <connection from="E12b" to="E7" fromLane="1" toLane="1" tl="J29" linkIndex="7" />
+    <connection from="E12b" to="-E12b" fromLane="1" toLane="1" tl="J29" linkIndex="8" />
+    <connection from="E14b" to="E5" fromLane="0" toLane="0" tl="J30" linkIndex="2" />
+    <connection from="E14b" to="E5" fromLane="1" toLane="1" tl="J30" linkIndex="3" />
+    <connection from="E15" to="E5" fromLane="0" toLane="0" tl="J30" linkIndex="0" />
+    <connection from="E15" to="E5" fromLane="1" toLane="1" tl="J30" linkIndex="1" />
+    <connection from="E19" to="E20" fromLane="0" toLane="0" tl="J8" linkIndex="5" />
+    <connection from="E19" to="E12b" fromLane="0" toLane="0" tl="J8" linkIndex="6" />
+    <connection from="E19" to="E12b" fromLane="1" toLane="1" tl="J8" linkIndex="7" />
+    <connection from="E19" to="-Enew" fromLane="1" toLane="1" tl="J8" linkIndex="8" />
+    <connection from="E19" to="-E19" fromLane="1" toLane="1" tl="J8" linkIndex="9" />
+    <connection from="E22" to="-E11" fromLane="0" toLane="0" tl="J9" linkIndex="4" />
+    <connection from="E22" to="E15" fromLane="0" toLane="0" tl="J9" linkIndex="5" />
+    <connection from="E22" to="E15" fromLane="1" toLane="1" tl="J9" linkIndex="6" />
+    <connection from="E22" to="E21" fromLane="1" toLane="1" tl="J9" linkIndex="7" />
+    <connection from="E28" to="E19" fromLane="0" toLane="0" tl="J13" linkIndex="8" />
+    <connection from="E28" to="E19" fromLane="1" toLane="1" tl="J13" linkIndex="9" />
+    <connection from="E28" to="E22" fromLane="1" toLane="1" tl="J13" linkIndex="10" />
+    <connection from="E28" to="-E28" fromLane="1" toLane="1" tl="J13" linkIndex="11" />
+    <connection from="E29" to="E19" fromLane="0" toLane="0" tl="J13" linkIndex="4" />
+    <connection from="E29" to="E22" fromLane="0" toLane="0" tl="J13" linkIndex="5" />
+    <connection from="E29" to="E22" fromLane="1" toLane="1" tl="J13" linkIndex="6" />
+    <connection from="E29" to="-E28" fromLane="1" toLane="1" tl="J13" linkIndex="7" />
+    <connection from="E32" to="-E36" fromLane="0" toLane="0" tl="J20" linkIndex="0" />
+    <connection from="E32" to="-E36" fromLane="1" toLane="1" tl="J20" linkIndex="1" />
+    <connection from="E32" to="-E32" fromLane="1" toLane="1" tl="J20" linkIndex="2" />
+    <connection from="E35" to="-E37" fromLane="0" toLane="0" tl="J22" linkIndex="0" />
+    <connection from="E35" to="-E40" fromLane="0" toLane="0" tl="J22" linkIndex="1" />
+    <connection from="E35" to="-E40" fromLane="1" toLane="1" tl="J22" linkIndex="2" />
+    <connection from="E41" to="-E37" fromLane="0" toLane="0" tl="J22" linkIndex="3" />
+    <connection from="E41" to="-E37" fromLane="1" toLane="1" tl="J22" linkIndex="4" />
+    <connection from="E41" to="-E40" fromLane="1" toLane="1" tl="J22" linkIndex="5" />
+    <connection from="E42" to="E43" fromLane="0" toLane="0" tl="J24" linkIndex="2" />
+    <connection from="E42" to="E43" fromLane="1" toLane="1" tl="J24" linkIndex="3" />
+    <connection from="E5" to="-E6" fromLane="0" toLane="0" tl="J25" linkIndex="3" />
+    <connection from="E5" to="-E6" fromLane="0" toLane="1" tl="J25" linkIndex="4" />
+    <connection from="E5" to="-E2" fromLane="0" toLane="0" tl="J25" linkIndex="5" />
+    <connection from="E5" to="-E2" fromLane="1" toLane="1" tl="J25" linkIndex="6" />
+    <connection from="E6" to="-E2" fromLane="0" toLane="0" tl="J25" linkIndex="0" />
+    <connection from="E6" to="-E2" fromLane="1" toLane="1" tl="J25" linkIndex="1" />
+    <connection from="E6" to="-E6" fromLane="1" toLane="1" tl="J25" linkIndex="2" />
+    <connection from="E7" to="-E8" fromLane="0" toLane="0" tl="J26" linkIndex="10" />
+    <connection from="E7" to="-E0_1" fromLane="0" toLane="0" tl="J26" linkIndex="11" />
+    <connection from="E7" to="-E0_1" fromLane="1" toLane="1" tl="J26" linkIndex="12" />
+    <connection from="E7" to="E3" fromLane="1" toLane="1" tl="J26" linkIndex="13" />
+    <connection from="E7" to="-E7" fromLane="1" toLane="1" tl="J26" linkIndex="14" />
+    <connection from="E8" to="-E0_1" fromLane="0" toLane="0" tl="J26" linkIndex="5" />
+    <connection from="E8" to="E3" fromLane="0" toLane="0" tl="J26" linkIndex="6" />
+    <connection from="E8" to="E3" fromLane="1" toLane="1" tl="J26" linkIndex="7" />
+    <connection from="E8" to="-E7" fromLane="1" toLane="1" tl="J26" linkIndex="8" />
+    <connection from="E8" to="-E8" fromLane="1" toLane="1" tl="J26" linkIndex="9" />
+    <connection from="Enew" to="-E19" fromLane="0" toLane="0" tl="J8" linkIndex="10" />
+    <connection from="Enew" to="E20" fromLane="0" toLane="0" tl="J8" linkIndex="11" />
+    <connection from="Enew" to="E20" fromLane="1" toLane="1" tl="J8" linkIndex="12" />
+    <connection from="Enew" to="E12b" fromLane="1" toLane="1" tl="J8" linkIndex="13" />
+    <connection from="Enew" to="-Enew" fromLane="1" toLane="1" tl="J8" linkIndex="14" />
+</tlLogics>

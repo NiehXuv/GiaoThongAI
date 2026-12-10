@@ -1,0 +1,99 @@
+{
+ "_ghi_chu": [
+  "Bang ghep CAMERA (cot 'camera' trong signal_timing.csv) -> NUT DEN trong mang hcm_v10.net.xml. Sua file nay neu ghep sai.",
+  "Ghep theo camera/camera_sumo_map.csv (NTK xac nhan 10-15/11).",
+  "tl = null: giao lo co camera nhung trong mang khong co den -> so lieu den khong dung (so lieu mat do van dung qua camera/).",
+  "lamp_street: 'main'  = den doc duoc la den cua pha DAU TIEN trong chuong trinh cua nut (J1, K0: huong Hai Ba Trung / Le Duan);",
+  "             'cross' = den doc duoc la den cua pha THU HAI (J8: GIA DINH la den cua Pham Ngoc Thach vi camera dung tren Pham Ngoc Thach nhin ve J8 - can NTK xac nhan).",
+  "default_group: nut mau cho cac nut khong co so lieu."
+ ],
+ "default_group": "J1",
+ "cameras": {
+  "58af8eb2bd82540010390c30": {
+   "tl": "C1",
+   "name": "Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 1"
+  },
+  "58b5752e17139d0010f35d5f": {
+   "tl": "C1",
+   "name": "Nam Kỳ Khởi Nghĩa - Nguyễn Thị Minh Khai 2"
+  },
+  "5deb576d1dc17d7c5515ad16": {
+   "tl": "J30",
+   "name": "Nguyễn Thị Minh Khai - Pasteur"
+  },
+  "662b84c11afb9c00172dd0b5": {
+   "tl": "J25",
+   "name": "Nguyễn Thị Minh Khai - Phạm Ngọc Thạch"
+  },
+  "5deb576d1dc17d7c5515ad17": {
+   "tl": "J6",
+   "name": "Nguyễn Thị Minh Khai - Hai Bà Trưng"
+  },
+  "5deb576d1dc17d7c5515ad1a": {
+   "tl": "J13",
+   "name": "Pasteur - Lê Duẩn"
+  },
+  "662b83ff1afb9c00172dcffb": {
+   "tl": "J8",
+   "name": "Lê Duẩn - Phạm Ngọc Thạch",
+   "lamp_street": "cross"
+  },
+  "5deb576d1dc17d7c5515ad18": {
+   "tl": "J26",
+   "name": "Hai Bà Trưng - Lê Duẩn"
+  },
+  "65e054fb6b18080018db6632": {
+   "tl": "K0",
+   "name": "Lê Duẩn - Mạc Đĩnh Chi",
+   "lamp_street": "main"
+  },
+  "662b7f251afb9c00172dc8bc": {
+   "tl": "J24",
+   "name": "Nam Kỳ Khởi Nghĩa - Nguyễn Du"
+  },
+  "5a823d555058170011f6eaa2": {
+   "tl": "J1",
+   "name": "Lý Tự Trọng - Hai Bà Trưng 1"
+  },
+  "5ad0621c98d8fc001102e268": {
+   "tl": "J1",
+   "name": "Lý Tự Trọng - Hai Bà Trưng 2",
+   "lamp_street": "main"
+  },
+  "5deb576d1dc17d7c5515ad0b": {
+   "tl": null,
+   "name": "Nam Kỳ Khởi Nghĩa - Lý Tự Trọng",
+   "node": "J5 (nút biên, không có đèn trong mạng)"
+  },
+  "5deb576d1dc17d7c5515ad14": {
+   "tl": null,
+   "name": "Lý Tự Trọng - Đồng Khởi",
+   "node": "J3 (nút biên, không có đèn trong mạng)"
+  },
+  "662b84771afb9c00172dd076": {
+   "tl": null,
+   "name": "Nguyễn Du - Công xã Paris",
+   "node": "J12 (nút ưu tiên, không có đèn)"
+  }
+ },
+ "tl_names": {
+  "C1": "Nam Kỳ Khởi Nghĩa × Nguyễn Thị Minh Khai",
+  "J6": "Hai Bà Trưng × Nguyễn Thị Minh Khai",
+  "J25": "Nguyễn Thị Minh Khai × Phạm Ngọc Thạch",
+  "J30": "Nguyễn Thị Minh Khai × Pasteur",
+  "J9": "Alexandre de Rhodes × Pasteur",
+  "J28": "Alexandre de Rhodes × Phạm Ngọc Thạch",
+  "J20": "Alexandre de Rhodes × Nam Kỳ Khởi Nghĩa",
+  "J21": "Lê Duẩn × Nam Kỳ Khởi Nghĩa",
+  "J13": "Lê Duẩn × Pasteur",
+  "J8": "Lê Duẩn × Phạm Ngọc Thạch",
+  "J26": "Hai Bà Trưng × Lê Duẩn",
+  "J22": "Nguyễn Du × Pasteur",
+  "J24": "Nam Kỳ Khởi Nghĩa × Nguyễn Du",
+  "J31": "Hai Bà Trưng × Nguyễn Du",
+  "J27": "Hai Bà Trưng (đường cắt ngang chưa rõ)",
+  "J1": "Hai Bà Trưng × Lý Tự Trọng",
+  "J29": "Lê Duẩn (đường cắt ngang chưa rõ)",
+  "K0": "Lê Duẩn × Mạc Đĩnh Chi"
+ }
+}

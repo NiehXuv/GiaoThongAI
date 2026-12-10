@@ -1,0 +1,122 @@
+{
+ "s01_hai_den|fixed": {
+  "n": 1,
+  "other_loss": 44.89,
+  "halting": 10.2,
+  "arrived": 147.0,
+  "departed": 168.0,
+  "teleports": 0,
+  "violations": 0,
+  "ev_time": 101.5,
+  "ev_stopped": 48.5,
+  "ev_unfinished": 0,
+  "ev_n": 1,
+  "kinds": {
+   "ambulance": {
+    "time": 101.5,
+    "stopped": 48.5,
+    "unfinished": 0
+   }
+  }
+ },
+ "s05_hai_xe_doi_dau|fixed": {
+  "n": 1,
+  "other_loss": 43.54,
+  "halting": 10.21,
+  "arrived": 136.0,
+  "departed": 155.0,
+  "teleports": 0,
+  "violations": 0,
+  "ev_time": 145.0,
+  "ev_stopped": 22.75,
+  "ev_unfinished": 0,
+  "ev_n": 2,
+  "kinds": {
+   "ambulance": {
+    "time": 145.0,
+    "stopped": 22.75,
+    "unfinished": 0
+   }
+  }
+ },
+ "s01_hai_den|rl": {
+  "n": 1,
+  "other_loss": 15.25,
+  "halting": 1.87,
+  "arrived": 161.0,
+  "departed": 168.0,
+  "teleports": 0,
+  "violations": 0,
+  "ev_time": 48.5,
+  "ev_stopped": 0.0,
+  "ev_unfinished": 0,
+  "ev_n": 1,
+  "kinds": {
+   "ambulance": {
+    "time": 48.5,
+    "stopped": 0.0,
+    "unfinished": 0
+   }
+  }
+ },
+ "s05_hai_xe_doi_dau|rl": {
+  "n": 1,
+  "other_loss": 15.83,
+  "halting": 2.12,
+  "arrived": 145.0,
+  "departed": 155.0,
+  "teleports": 0,
+  "violations": 0,
+  "ev_time": 118.5,
+  "ev_stopped": 4.75,
+  "ev_unfinished": 0,
+  "ev_n": 2,
+  "kinds": {
+   "ambulance": {
+    "time": 118.5,
+    "stopped": 4.75,
+    "unfinished": 0
+   }
+  }
+ },
+ "s01_hai_den|rl+EVv7": {
+  "n": 1,
+  "other_loss": 15.25,
+  "halting": 1.87,
+  "arrived": 161.0,
+  "departed": 168.0,
+  "teleports": 0,
+  "violations": 0,
+  "ev_time": 48.5,
+  "ev_stopped": 0.0,
+  "ev_unfinished": 0,
+  "ev_n": 1,
+  "kinds": {
+   "ambulance": {
+    "time": 48.5,
+    "stopped": 0.0,
+    "unfinished": 0
+   }
+  }
+ },
+ "s05_hai_xe_doi_dau|rl+EVv7": {
+  "n": 1,
+  "other_loss": 15.24,
+  "halting": 2.06,
+  "arrived": 146.0,
+  "departed": 155.0,
+  "teleports": 0,
+  "violations": 0,
+  "ev_time": 109.5,
+  "ev_stopped": 0.0,
+  "ev_unfinished": 0,
+  "ev_n": 2,
+  "kinds": {
+   "ambulance": {
+    "time": 109.5,
+    "stopped": 0.0,
+    "unfinished": 0
+   }
+  }
+ }
+}

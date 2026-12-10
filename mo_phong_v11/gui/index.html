@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bảng điều khiển mô phỏng ưu tiên xe</title>
+<style>
+/* Bố cục: thanh trạng thái, khối điều khiển, bảng xe ưu tiên (bấm để zoom), so sánh + biểu đồ, nhật ký */
+:root{--bg:#f3f5f7;--panel:#fff;--fg:#14181c;--fg2:#4a5560;--mute:#7b8791;--line:#dde2e6;--accent:#1d5fa8;--accent-fg:#fff;
+--good:#13794a;--bad:#c0392b;--warn:#b86a00;--track:#e8ecef;--sel:#e6f0fb;--base:#7b8791;--live:#1d5fa8;
+--k-fire:#d9362b;--k-amb:#0a8fbd;--k-mil:#2f8f3a;--k-pol:#d9820b;
+--sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101315;--panel:#181c1f;--fg:#eceff1;--fg2:#b4bec6;--mute:#8a959e;--line:#2b3236;--accent:#6aa9ec;--accent-fg:#0b0f12;
+--good:#4cc38a;--bad:#ef7b6e;--warn:#e0a24a;--track:#242a2e;--sel:#1d2a38;--base:#8a959e;--live:#6aa9ec;--k-fire:#ff6a5e;--k-amb:#39c0ee;--k-mil:#5fcb6b;--k-pol:#f2a53a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#101315;--panel:#181c1f;--fg:#eceff1;--fg2:#b4bec6;--mute:#8a959e;--line:#2b3236;--accent:#6aa9ec;--accent-fg:#0b0f12;
+--good:#4cc38a;--bad:#ef7b6e;--warn:#e0a24a;--track:#242a2e;--sel:#1d2a38;--base:#8a959e;--live:#6aa9ec;--k-fire:#ff6a5e;--k-amb:#39c0ee;--k-mil:#5fcb6b;--k-pol:#f2a53a;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.5 var(--sans);padding:0 max(16px,env(safe-area-inset-left,0px)) 40px}
+.wrap{max-width:1280px;margin:0 auto;display:flex;flex-direction:column;gap:16px;padding-top:16px}
+header{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between}
+h1{font-size:19px;margin:0;font-weight:650}
+.status{display:flex;align-items:center;gap:12px;min-width:0}
+.pill{font-size:12px;font-weight:600;padding:3px 10px;border-radius:99px;background:var(--track);color:var(--fg2);white-space:nowrap}
+.pill.running{background:var(--accent);color:var(--accent-fg)}.pill.paused{background:var(--warn);color:#fff}.pill.done{background:var(--good);color:#fff}.pill.error{background:var(--bad);color:#fff}
+.prog{width:200px;height:8px;background:var(--track);border-radius:4px;overflow:hidden}.prog i{display:block;height:100%;background:var(--accent);width:0}
+.tnum{font-family:var(--mono);font-size:13px;color:var(--fg2)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:14px 16px;min-width:0}
+.card h2{font-size:14px;margin:0 0 10px;font-weight:650;display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.card h2 small{font-weight:400;color:var(--mute);font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px 16px}
+label.f{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--fg2);min-width:0}
+select,input[type=number],input[type=time]{font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:6px 8px;min-width:0;width:100%}
+.desc{margin:10px 0 0;color:var(--fg2);font-size:13px}
+.opts{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px;font-size:13px}
+.opts label{display:inline-flex;align-items:center;gap:6px;cursor:pointer}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}
+button{font:inherit;font-weight:600;border:1px solid var(--line);background:var(--panel);color:var(--fg);padding:7px 14px;border-radius:5px;cursor:pointer}
+button.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-fg)}
+button:disabled{opacity:.45;cursor:default}
+button:focus-visible,select:focus-visible,input:focus-visible,tr.row:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.spd{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--fg2)}
+.spd input{width:150px}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{padding:7px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle;white-space:nowrap}
+th .sub{font-weight:400;letter-spacing:0}th{font-size:11.5px;color:var(--mute);font-weight:600;letter-spacing:.02em;background:transparent}
+td.n,th.n{text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums}
+tr.row{cursor:pointer}tr.row:hover{background:var(--sel)}tr.row.sel{background:var(--sel);box-shadow:inset 3px 0 0 var(--accent)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:7px;vertical-align:-1px}
+.k-fire_truck{background:var(--k-fire)}.k-ambulance{background:var(--k-amb)}.k-military{background:var(--k-mil)}.k-police{background:var(--k-pol)}
+.chip{font-size:11.5px;font-weight:600;padding:2px 8px;border-radius:99px;background:var(--track);color:var(--fg2)}
+.chip.moving{background:color-mix(in srgb,var(--good) 18%,transparent);color:var(--good)}
+.chip.stopped{background:color-mix(in srgb,var(--bad) 18%,transparent);color:var(--bad)}
+.chip.done{background:color-mix(in srgb,var(--accent) 16%,transparent);color:var(--accent)}
+.sub{color:var(--mute);font-size:11.5px;font-family:var(--mono)}
+.good{color:var(--good)}.bad{color:var(--bad)}.warn{color:var(--warn)}
+.tl-G{color:var(--good)}.tl-r{color:var(--bad)}.tl-y{color:var(--warn)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:16px}
+@media (max-width:980px){.cols{grid-template-columns:minmax(0,1fr)}}
+#log{height:260px;overflow-y:auto;font-size:12.5px;border:1px solid var(--line);border-radius:4px;background:var(--bg)}
+.ll{display:grid;grid-template-columns:64px 100px 1fr;gap:8px;padding:4px 8px;border-bottom:1px solid var(--line);cursor:default}
+.ll.v{cursor:pointer}.ll.v:hover{background:var(--sel)}
+.ll .t{font-family:var(--mono);color:var(--mute);text-align:right}.ll .g{font-size:11px;font-weight:700;letter-spacing:.03em}
+.g-APPEAR{color:var(--accent)}.g-STOP{color:var(--warn)}.g-PRIORITY{color:var(--k-amb)}.g-DONE{color:var(--good)}.g-INFO{color:var(--mute)}.g-SIGNAL{color:var(--warn)}.g-ERROR{color:var(--bad)}
+.filters{display:flex;gap:10px;font-size:12px;flex-wrap:wrap}.filters label{display:inline-flex;gap:4px;align-items:center;cursor:pointer}
+#log.hide-APPEAR .ll.APPEAR,#log.hide-STOP .ll.STOP,#log.hide-PRIORITY .ll.PRIORITY,#log.hide-DONE .ll.DONE,#log.hide-INFO .ll.INFO,#log.hide-SIGNAL .ll.SIGNAL{display:none}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--fg2);margin-bottom:6px}
+.legend i{display:inline-block;width:18px;height:3px;border-radius:2px;margin-right:6px;vertical-align:3px}
+svg text{fill:var(--fg2);font:11px var(--sans)}svg .ax{stroke:var(--line)}svg .gr{stroke:var(--line);stroke-dasharray:2 4}
+.cpanel{margin:12px 0 0;border:1px solid var(--line);border-radius:6px;padding:12px 14px;display:flex;flex-direction:column;gap:12px}
+.cpanel legend{font-size:12px;font-weight:650;padding:0 6px;color:var(--fg2)}
+.cpanel[hidden]{display:none}
+.chk{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px}.chk label{display:inline-flex;gap:5px;align-items:center;cursor:pointer}
+.dens{display:flex;flex-direction:column;gap:6px;min-width:0}.dens .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.dens input[type=range]{flex:1 1 140px;min-width:0}
+button.sm{padding:3px 9px;font-size:12px;font-weight:500}
+.dens b{font-family:var(--mono);font-size:13px}
+.note{font-size:12px;color:var(--mute);margin:0}
+.err{white-space:pre-wrap;font-family:var(--mono);font-size:12px;color:var(--bad)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>Bảng điều khiển mô phỏng ưu tiên xe</h1>
+  <div class="status"><span class="tnum" id="tnum">t = 0 / 0 s</span><div class="prog"><i id="prog"></i></div><span class="pill" id="pill">Rảnh</span></div>
+</header>
+
+<section class="card" aria-label="Dữ liệu thật">
+  <h2>Dữ liệu thật từ Google Maps <small id="lv_now"></small></h2>
+  <div class="grid">
+    <label class="f" style="grid-column:span 2">File CSV của bộ phân tích (traffic_by_capture.csv)<input id="lv_csv" type="text" spellcheck="false"></label>
+    <label class="f">Gộp dữ liệu cũ 17–19/11<select id="lv_merge"><option value="1">Có (thêm các khung giờ chưa chụp lại)</option><option value="0">Không (chỉ ảnh mới)</option></select></label>
+  </div>
+  <p class="note" id="lv_info" style="white-space:pre-line"></p>
+  <div class="bar">
+    <button id="lv_upd" type="button" title="Nạp CSV mới nhất và hiệu chuẩn lại lượng xe cho khung giờ hiện tại (5–15 phút)">Cập nhật dữ liệu thật</button>
+    <button id="lv_now_btn" type="button" title="Điền giờ, loại ngày và luồng xe Camera + Google Maps theo lúc này">Giờ hiện tại</button>
+    <button id="lv_rt" type="button" title="Mỗi giây mô phỏng = 1 giây thật (500 ms/bước), tắt tua nhanh">Tốc độ thật (1×)</button>
+  </div>
+  <pre id="lv_log" style="display:none;max-height:180px;overflow:auto;font-size:11.5px;background:var(--bg2,#f4f5f7);padding:8px;border-radius:6px;margin:8px 0 0"></pre>
+</section>
+
+<section class="card" aria-label="Cấu hình">
+  <h2>Chọn kịch bản và cấu hình <small>baseline chạy trước ở chế độ không giao diện, cùng kịch bản và seed</small></h2>
+  <div class="grid">
+    <label class="f">Kịch bản<select id="scn"></select></label>
+    <label class="f">Seed (độ ngẫu nhiên)<span style="display:flex;gap:6px"><input type="number" id="seed" value="1" min="1" max="9999"><button type="button" class="sm" id="dice" title="Seed ngẫu nhiên mới" aria-label="Seed ngẫu nhiên mới">🎲</button></span></label>
+    <label class="f">So sánh với (baseline)<select id="base"></select></label>
+    <label class="f">Chạy với thuật toán<select id="algo"></select></label>
+    <label class="f">Lớp ưu tiên xe<select id="evm"></select></label>
+    <label class="f">Đèn theo giờ thực tế (số liệu camera)<select id="todm"><option value="scenario">Theo kịch bản</option><option value="on">Bật: tự chọn giờ bắt đầu</option><option value="off">Tắt: đèn netconvert 42/3 như bản v8</option></select></label>
+    <label class="f" id="clock_l">Giờ đồng hồ lúc t = 0<input type="time" id="clock" value="07:30"></label>
+    <label class="f" id="day_l">Loại ngày<select id="day"><option value="weekday">Ngày thường</option><option value="weekend">Cuối tuần</option></select></label>
+  </div>
+  <p class="desc" id="desc"></p>
+  <p class="note" id="todinfo" style="margin-top:6px;white-space:pre-line"></p>
+  <fieldset class="cpanel" id="cpanel" hidden>
+    <legend>Tuỳ chọn kịch bản tự do</legend>
+    <div class="grid">
+      <label class="f">Thời lượng (giây, 300–1800)<input type="number" id="c_end" value="600" min="300" max="1800" step="60"></label>
+      <div class="dens"><span style="font-size:12px;color:var(--fg2)">Mật độ giao thông (hệ số nhân)</span>
+        <div class="row"><input type="range" id="c_den" min="0.1" max="3" step="0.1" value="1" aria-label="Mật độ giao thông"><b id="c_denv">x1.0</b></div>
+        <div class="row"><button type="button" class="sm" data-d="0.5">Thưa</button><button type="button" class="sm" data-d="1">Như thật</button><button type="button" class="sm" data-d="1.5">Đông</button><button type="button" class="sm" data-d="2.2">Rất đông</button><button type="button" class="sm" data-d="3">Kẹt cứng</button></div>
+        <span class="sub" id="c_vph"></span></div>
+      <label class="f">Dạng nhu cầu theo thời gian<select id="c_pat"><option value="const">Đều suốt kịch bản</option><option value="surge">Tăng đột biến giữa kịch bản (0,5 → 1,5 → 0,5)</option></select></label>
+      <label class="f">Cách sinh xe thường<select id="c_od"><option value="camera" selected>Theo camera thật (vào/ra ở biên mạng, lưu lượng hiệu chỉnh theo giờ)</option><option value="gmaps">Camera + mức tắc Google Maps (v11, có dữ liệu: trưa, chiều, tan tầm, tối, khuya ngày thường)</option><option value="design">14 luồng thiết kế (như v6–v9)</option><option value="random">Ngẫu nhiên điểm đi – điểm đến</option></select></label>
+      <label class="f">Loại xe<select id="c_mix"><option value="hcmc" selected>Xe máy + ô tô + buýt + xe tải nhỏ (tỉ lệ camera)</option><option value="car">Chỉ ô tô (như v6–v9)</option></select></label>
+      <label class="f" id="c_asym_l">Lệch hướng (chỉ với 14 luồng thiết kế)<select id="c_asym"><option value="none">Cân bằng</option><option value="A">Trục E4a đông hơn</option><option value="B">Các hướng còn lại đông hơn</option></select></label>
+    </div>
+    <div class="grid">
+      <label class="f">Số xe ưu tiên ngẫu nhiên (0–20)<input type="number" id="c_nev" value="2" min="0" max="20"></label>
+      <label class="f">Tuyến xe ưu tiên<select id="c_evr"><option value="preset">6 tuyến thiết kế</option><option value="random">Ngẫu nhiên (bất kỳ tuyến có ≥ 2 nút đèn)</option></select></label>
+      <label class="f">Xuất hiện từ giây<input type="number" id="c_evf" value="90" min="30"></label>
+      <label class="f">… đến giây (để trống = hết kịch bản trừ 150 s)<input type="number" id="c_evt" placeholder="tự động"></label>
+    </div>
+    <div class="chk" id="c_kinds"></div>
+    <p class="note">Xe thường và xe ưu tiên đều được sinh từ seed: cùng seed thì cùng kịch bản, nên baseline và lần chạy có thuật toán đối chiếu công bằng. Bấm 🎲 cạnh ô Seed để lấy kịch bản ngẫu nhiên mới.</p>
+  </fieldset>
+  <div class="opts">
+    <label><input type="checkbox" id="gui" checked> Mở SUMO-GUI</label>
+    <label><input type="checkbox" id="ff" checked> Tua nhanh tới khi có xe ưu tiên</label>
+    <label><input type="checkbox" id="pev" checked> Tạm dừng khi xe ưu tiên xuất hiện</label>
+    <label><input type="checkbox" id="az" checked> Tự zoom vào xe ưu tiên khi xuất hiện</label>
+  </div>
+  <div class="bar">
+    <button class="primary" id="run">Chạy</button>
+    <button id="pause" disabled>Tạm dừng</button>
+    <button id="stop" disabled>Dừng</button>
+    <span class="spd">Tốc độ <input type="range" id="delay" min="0" max="500" step="10" value="40" aria-label="Độ trễ mỗi bước"><span id="delayv">40 ms/bước</span></span>
+    <span class="spd">Zoom <select id="zoom"><option value="near">Gần</option><option value="mid" selected>Vừa</option><option value="far">Xa</option></select></span>
+    <button id="over" disabled>Toàn cảnh</button>
+    <a href="/report.html" target="_blank" rel="noopener"><button id="rep" type="button" disabled>Xuất báo cáo</button></a>
+  </div>
+</section>
+
+<section class="card" aria-label="Xe ưu tiên">
+  <h2>Xe ưu tiên <small id="evhint">Bấm vào một hàng để SUMO-GUI zoom tới xe</small></h2>
+  <div class="tw"><table>
+    <thead><tr><th>Xe</th><th>Trạng thái</th><th class="n">Xuất hiện (s)</th><th>Vị trí (cạnh · lon, lat)</th><th class="n">v m/s</th><th>Đèn kế tiếp</th><th class="n">Dừng (s)<div class="sub">chạy · baseline</div></th><th class="n">Hành trình (s)<div class="sub">chạy · baseline</div></th></tr></thead>
+    <tbody id="evb"><tr><td colspan="8" class="sub">Chưa có dữ liệu. Chọn kịch bản và bấm Chạy.</td></tr></tbody>
+  </table></div>
+</section>
+
+<div class="cols">
+  <section class="card" aria-label="So sánh">
+    <h2>So sánh với baseline <small id="cmphint"></small></h2>
+    <div class="tw"><table>
+      <thead><tr><th>Chỉ số</th><th class="n">Baseline</th><th class="n">Đang chạy</th><th class="n">Chênh</th></tr></thead>
+      <tbody id="mb"><tr><td colspan="4" class="sub">Chưa có dữ liệu.</td></tr></tbody>
+    </table></div>
+  </section>
+  <section class="card" aria-label="Biểu đồ">
+    <h2>Xe thường đang dừng theo thời gian <small>thấp hơn là tốt hơn</small></h2>
+    <div class="legend"><span><i style="background:var(--base)"></i>Baseline</span><span><i style="background:var(--live)"></i>Đang chạy</span><span id="lgev"></span></div>
+    <svg id="chart" viewBox="0 0 640 250" width="100%" role="img" aria-label="Biểu đồ số xe thường đang dừng"></svg>
+  </section>
+</div>
+
+<section class="card" aria-label="So với camera thật">
+  <h2>So với camera thật <small id="camhint">PCU trung bình trong 17 vùng camera (xe máy 0,3 · ô tô 1 · buýt/xe tải 2,5), đo từ phút thứ 5</small></h2>
+  <div class="tw"><table>
+    <thead><tr><th>Camera</th><th>Vùng (cạnh SUMO)</th><th>Vị trí</th><th class="n">Thật</th><th class="n">Mô phỏng</th><th>Lệch</th></tr></thead>
+    <tbody id="camb"><tr><td colspan="6" class="sub">Chưa có dữ liệu.</td></tr></tbody>
+  </table></div>
+</section>
+
+<section class="card" aria-label="So với Google Maps">
+  <h2>So với Google Maps <small id="gmhint">Mức tắc 1 xanh · 2 vàng · 4 đỏ (Google: trung bình ảnh thật cùng khung giờ; mô phỏng: tốc độ / tốc độ cho phép), mật độ mô phỏng theo vùng, đo từ phút thứ 5</small></h2>
+  <div class="tw"><table>
+    <thead><tr><th>Vùng Google</th><th>Đường (cạnh SUMO)</th><th class="n">Google</th><th class="n">Mô phỏng</th><th>Lệch</th><th class="n">Xe/km</th><th class="n">PCU/km</th></tr></thead>
+    <tbody id="gmb"><tr><td colspan="7" class="sub">Chưa có dữ liệu.</td></tr></tbody>
+  </table></div>
+</section>
+
+<section class="card" aria-label="Nhật ký">
+  <h2>Nhật ký sự kiện
+    <span class="filters" id="filters">
+      <label><input type="checkbox" data-t="APPEAR" checked> Xuất hiện</label><label><input type="checkbox" data-t="STOP" checked> Dừng</label>
+      <label><input type="checkbox" data-t="PRIORITY" checked> Đèn ưu tiên</label><label><input type="checkbox" data-t="DONE" checked> Hoàn thành</label>
+      <label><input type="checkbox" data-t="SIGNAL" checked> Đèn theo giờ</label>
+      <label><input type="checkbox" data-t="INFO" checked> Hệ thống</label></span></h2>
+  <div id="log" role="log"></div>
+  <p class="note" style="margin-top:8px">Bấm vào dòng có tên xe để zoom tới xe. Toạ độ lon/lat của mạng v6 chỉ gần đúng. Giây dừng tính khi tốc độ dưới 0,1 m/s.</p>
+</section>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+const KV={fire_truck:'Cứu hỏa',ambulance:'Cứu thương',military:'Quân sự',police:'Công an'};
+let META=null, logCount=0, selected=null, lastPhase='idle', rows=new Map(), lastSig='';
+const fetchJ=(u,o)=>fetch(u,o).then(r=>r.json());
+const post=(u,d)=>fetch(u,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)}).then(r=>r.json());
+function esc(s){return String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+
+async function init(){
+  META=await fetchJ('/api/scenarios');
+  $('scn').innerHTML=META.scenarios.map(s=>`<option value="${s.name}">${s.custom?'★ Tự do (tuỳ chỉnh)':s.name}</option>`).join('');
+  $('c_kinds').innerHTML='Loại xe ưu tiên: '+META.kinds.map(k=>`<label><input type="checkbox" value="${k[0]}" checked> ${esc(k[1])}</label>`).join('');
+  document.querySelectorAll('#cpanel input,#cpanel select').forEach(e=>e.addEventListener('input',onCustom));
+  document.querySelectorAll('#cpanel button[data-d]').forEach(b=>b.onclick=()=>{$('c_den').value=b.dataset.d;onCustom()});
+  $('dice').onclick=()=>{$('seed').value=1+Math.floor(Math.random()*9998)};
+  $('base').innerHTML=META.baselines.map(b=>`<option value="${b[0]}">${esc(b[1])}</option>`).join('');
+  $('algo').innerHTML=META.algos.map(a=>`<option value="${a[0]}">${esc(a[1])}</option>`).join('');
+  $('evm').innerHTML=META.evmodes.map(a=>`<option value="${a[0]}">${esc(a[1])}</option>`).join('');
+  $('scn').value='s01_hai_den';$('algo').value='rl';$('evm').value='2';
+  ['todm','clock','day'].forEach(id=>$(id).addEventListener('change',onTod));
+  onScn();setInterval(poll,400);poll();
+}
+// ---- du lieu that (v11)
+async function liveLoad(){
+  let s;try{s=await fetchJ('/api/live')}catch(e){return}
+  if(s.error){$('lv_info').textContent='Lỗi: '+s.error;return}
+  if(document.activeElement!==$('lv_csv'))$('lv_csv').value=s.csv;
+  $('lv_merge').value=s.merge_old?'1':'0';
+  $('lv_now').textContent=`bây giờ ${s.now} · ${s.day==='weekday'?'ngày thường':'cuối tuần'} · khung ${s.period_vi}`;
+  const L=[];
+  if(!s.exists)L.push('⚠ Chưa thấy file CSV ở đường dẫn trên. Mở bộ phân tích (traffic_analyzer.py) và bấm "Phân tích tất cả ảnh và xuất CSV", hoặc sửa đường dẫn.');
+  else if(s.csv_error)L.push('⚠ Không đọc được CSV (có thể đang được ghi): '+s.csv_error);
+  else L.push(`CSV: ${s.n_images} ảnh, ${s.n_frames} ảnh dùng được, mới nhất ${s.latest||'–'}${s.age_min!=null?` (${s.age_min} phút trước)`:''}. Khung giờ hiện tại: ${s.frames_now} ảnh.`);
+  L.push(`Mục tiêu Google cho khung hiện tại: ${s.targets_now?s.targets_now+' đoạn đường':'chưa có (cần ≥ 2 ảnh trong khung giờ)'} · Lượng xe hiệu chuẩn theo Google: ${s.calibrated_now?'có':'chưa (đang dùng mức camera)'}${s.calib_time?` · file hiệu chuẩn sửa lúc ${s.calib_time}`:''}.`);
+  if(s.last)L.push(`Lần cập nhật gần nhất: ${s.last.at} — ${s.last.ok?'thành công':'lỗi (xem nhật ký)'}.`);
+  $('lv_info').textContent=L.join('\n');
+  $('lv_upd').disabled=s.running;$('lv_upd').textContent=s.running?'Đang cập nhật…':'Cập nhật dữ liệu thật';
+  if(s.log&&s.log.length){const pre=$('lv_log');pre.style.display='block';const t=s.log.join('\n');if(pre.textContent!==t){pre.textContent=t;pre.scrollTop=pre.scrollHeight}}
+}
+$('lv_csv').addEventListener('change',()=>post('/api/live/config',{csv:$('lv_csv').value}).then(liveLoad));
+$('lv_merge').addEventListener('change',()=>post('/api/live/config',{merge_old:$('lv_merge').value==='1'}).then(liveLoad));
+$('lv_upd').onclick=async()=>{await post('/api/live/config',{csv:$('lv_csv').value});const r=await post('/api/live/update',{});if(r&&r.ok===false)$('lv_info').textContent=r.error;liveLoad()};
+$('lv_now_btn').onclick=()=>{
+  const n=new Date(),hh=String(n.getHours()).padStart(2,'0'),mm=String(n.getMinutes()).padStart(2,'0');
+  $('scn').value='custom';$('scn').dispatchEvent(new Event('change'));
+  $('todm').value='on';$('clock').value=`${hh}:${mm}`;$('day').value=(n.getDay()===0||n.getDay()===6)?'weekend':'weekday';
+  $('c_od').value='gmaps';$('c_od').dispatchEvent(new Event('change'));
+  $('c_mix').value='hcmc';$('c_den').value=1;$('c_den').dispatchEvent(new Event('input'));
+  onTod();
+};
+$('lv_rt').onclick=()=>{$('delay').value=500;$('delay').dispatchEvent(new Event('input'));$('ff').checked=false;$('ff').dispatchEvent(new Event('change'))};
+setInterval(liveLoad,3000);liveLoad();
+
+function todObj(){return {tod_mode:$('todm').value,clock:$('clock').value||'07:30',day:$('day').value}}
+let todSeq=0;
+async function onTod(){
+  const on=$('todm').value==='on';$('clock').disabled=!on;$('day').disabled=!on;
+  $('clock_l').style.opacity=on?1:.45;$('day_l').style.opacity=on?1:.45;
+  const t=todObj(),n=++todSeq;
+  const q=new URLSearchParams({mode:t.tod_mode,clock:t.clock,day:t.day,scenario:$('scn').value,custom:JSON.stringify($('scn').value==='custom'?customObj():null)});
+  try{const r=await fetchJ('/api/tod?'+q);if(n===todSeq)$('todinfo').textContent=r.text}catch(e){}
+}
+function customObj(){
+  const kinds=[...document.querySelectorAll('#c_kinds input:checked')].map(i=>i.value);
+  const t=$('c_evt').value;
+  return {end:+$('c_end').value,density:+$('c_den').value,pattern:$('c_pat').value,od_mode:$('c_od').value,mix:$('c_mix').value,asym:$('c_asym').value,
+    n_ev:+$('c_nev').value,kinds:kinds.length?kinds:META.kinds.map(k=>k[0]),ev_route:$('c_evr').value,ev_from:+$('c_evf').value,ev_to:t===''?null:+t}
+}
+function onCustom(){
+  const d=+$('c_den').value;$('c_denv').textContent='x'+d.toFixed(1);
+  $('c_vph').textContent=$('c_od').value==='gmaps'?'x1,0 = mức hiệu chuẩn theo camera + Google Maps ở khung giờ đang chọn (khung giờ chưa có Google thì dùng mức camera)':$('c_od').value==='camera'?'x1,0 = đúng mật độ camera đo được ở khung giờ đang chọn (giờ đồng hồ bên trên; tắt đèn theo giờ thì lấy 07:30)':('≈ '+Math.round(1428*d)+' xe/giờ vào mạng (x1,0 = 1 428 xe/giờ)');
+  $('c_asym_l').style.opacity=$('c_od').value==='design'?1:.45;
+  const c=customObj();
+  $('desc').textContent=`Tự do: ${c.end} s, mật độ x${d.toFixed(1)}, ${({camera:'luồng theo camera thật',gmaps:'luồng theo camera + Google Maps',random:'xe thường ngẫu nhiên điểm đi–đến',design:'14 luồng thiết kế'})[c.od_mode]}, ${c.mix==='hcmc'?'có xe máy':'chỉ ô tô'}, ${c.n_ev} xe ưu tiên ngẫu nhiên (${c.kinds.map(k=>KV[k]).join(', ')}).`;
+  onTod();
+}
+function onScn(){
+  const isC=$('scn').value==='custom';$('cpanel').hidden=!isC;
+  if(isC){onCustom();return}
+  const s=META.scenarios.find(x=>x.name===$('scn').value);
+  if(s.clock&&$('todm').value!=='on'){$('clock').value=s.clock;$('day').value=s.day||'weekday'}
+  onTod();
+  const evs=s.evs.length?` Xe ưu tiên: ${s.evs.map(e=>e.kind_vi).join(', ')}.`:(s.random_evs?` ${s.random_evs} xe ưu tiên ngẫu nhiên.`:' Không có xe ưu tiên (chỉ so sánh tối ưu đèn).');
+  $('desc').textContent=`${s.desc}. Thời lượng ${s.end} s.${evs}`;
+}
+$('scn').onchange=onScn;
+$('run').onclick=async()=>{
+  rows=new Map();$('evb').innerHTML='';$('log').innerHTML='';logCount=0;selected=null;lastSig='';
+  const res=await post('/api/start',{...todObj(),scenario:$('scn').value,seed:+$('seed').value,baseline:$('base').value,algo:$('algo').value,ev:+$('evm').value,
+    custom:$('scn').value==='custom'?customObj():null,gui:$('gui').checked,delay_ms:+$('delay').value,ff:$('ff').checked,pause_on_ev:$('pev').checked,autozoom:$('az').checked,zoom:$('zoom').value});
+  if(res&&res.ok===false&&res.error)$('todinfo').textContent=res.error;
+};
+$('pause').onclick=()=>post('/api/cmd',{cmd:lastPhase==='paused'?'resume':'pause'});
+$('stop').onclick=()=>post('/api/cmd',{cmd:'stop'});
+$('over').onclick=()=>post('/api/cmd',{cmd:'overview'});
+$('delay').oninput=e=>{$('delayv').textContent=e.target.value+' ms/bước';post('/api/cmd',{cmd:'delay',ms:+e.target.value})};
+$('zoom').onchange=e=>post('/api/cmd',{cmd:'zoom',level:e.target.value});
+['ff','pev','az'].forEach(id=>$(id).onchange=()=>post('/api/cmd',{cmd:'opts',ff:$('ff').checked,pause_on_ev:$('pev').checked,autozoom:$('az').checked}));
+$('filters').onchange=e=>{$('log').classList.toggle('hide-'+e.target.dataset.t,!e.target.checked)};
+function focusEv(id){selected=id;document.querySelectorAll('tr.row').forEach(r=>r.classList.toggle('sel',r.dataset.id===id));post('/api/cmd',{cmd:'focus',vid:id})}
+
+const PH={idle:'Rảnh',starting:'Khởi động',baseline:'Đang chạy baseline',running:'Đang chạy',paused:'Tạm dừng',done:'Xong',stopped:'Đã dừng',error:'Lỗi'};
+async function poll(){
+  let s;try{s=await fetchJ('/api/state?since='+logCount)}catch(e){return}
+  lastPhase=s.phase;const p=$('pill');p.textContent=PH[s.phase]||s.phase;p.className='pill '+s.phase;
+  const active=['starting','baseline','running','paused'].includes(s.phase);
+  $('run').disabled=active;$('pause').disabled=!(s.phase==='running'||s.phase==='paused');$('pause').textContent=s.phase==='paused'?'Tiếp tục':'Tạm dừng';
+  $('stop').disabled=!active;$('over').disabled=!(s.gui&&(s.phase==='running'||s.phase==='paused'));$('rep').disabled=s.phase==='idle';
+  if(s.phase==='idle')return;
+  $('tnum').textContent=`t = ${s.t.toFixed(1)} / ${s.end} s`+(s.clock?` · đồng hồ ${s.clock}`:'');$('prog').style.width=Math.min(100,s.t/s.end*100)+'%';
+  renderEv(s);renderMetrics(s);renderChart(s);renderLog(s);renderCam(s);renderGm(s);
+  if(s.error){let e=$('err');if(!e){e=document.createElement('pre');e.id='err';e.className='err';$('desc').after(e)}e.textContent=s.error}
+}
+function cls(live,base,lower=true){if(live==null||base==null)return'';return live===base?'':((live<base)===lower?'good':'bad')}
+function fmt(v,d=1){return v==null?'–':Number(v).toFixed(d)}
+const ST={wait:'Chờ',moving:'Đang chạy',stopped:'Đang dừng',done:'Đã tới đích'};
+function renderEv(s){
+  if(!s.ev.length){return}
+  if(!rows.size)$('evb').innerHTML='';
+  s.ev.forEach(r=>{
+    let tr=rows.get(r.id);
+    if(!tr){tr=document.createElement('tr');tr.className='row';tr.tabIndex=0;tr.dataset.id=r.id;
+      tr.onclick=()=>focusEv(r.id);tr.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();focusEv(r.id)}};
+      $('evb').appendChild(tr);rows.set(r.id,tr)}
+    const nt=r.next_tl?`${esc(r.next_tl)} · ${r.next_dist} m · <span class="tl-${(r.next_state||'r')[0]}">${({G:'xanh',g:'xanh',r:'đỏ',y:'vàng'})[r.next_state]||esc(r.next_state)}</span>`:'–';
+    const pos=r.edge?`${esc(r.edge)} <span class="sub">${r.lon==null?"":r.lon+", "+r.lat}</span>`:(r.plan_first!=null?`<span class="sub">dự kiến xuất hiện ≈ t=${r.plan_first}</span>`:'–');
+    const sc=cls(r.stop_live,r.stop_base_now);const dc=r.status==='done'?cls(r.dur_live,r.dur_base):'';
+    const html=`<td><span class="dot k-${r.kind}"></span><b>${esc(r.id)}</b><div class="sub">${esc(r.kind_vi)} · bậc ${r.prio}</div></td>
+      <td><span class="chip ${r.status}">${ST[r.status]}</span></td><td class="n">${r.first==null?'–':fmt(r.first,0)}</td><td>${pos}</td>
+      <td class="n">${r.status==='done'||r.status==='wait'?'–':fmt(r.speed)}</td><td>${r.status==='done'||r.status==='wait'?'–':nt}</td>
+      <td class="n"><span class="${sc}"><b>${fmt(r.stop_live)}</b></span> <span class="sub">· ${r.stop_base_now==null?'–':fmt(r.stop_base_now)}</span></td>
+      <td class="n"><span class="${dc}"><b>${fmt(r.dur_live,0)}</b></span> <span class="sub">· ${fmt(r.dur_base,0)}</span></td>`;
+    if(tr.dataset.h!==html){tr.innerHTML=html;tr.dataset.h=html}
+    tr.classList.toggle('sel',r.id===(s.focused||selected));
+  });
+  $('evhint').textContent=s.gui?'Bấm vào một hàng để SUMO-GUI zoom tới xe':'Bấm hàng để chọn; tick "Mở SUMO-GUI" khi chạy để zoom';
+}
+function renderCam(s){
+  const c=s.camera;if(!c)return;
+  const bar=(r)=>{const q=r.sim/Math.max(r.real,0.05);const ok=q>=1/1.5&&q<=1.5;const w=Math.min(100,Math.abs(Math.log(q))/Math.log(4)*100);
+    return `<span class="${ok?'good':'bad'}">${q>=1?'×'+q.toFixed(1):'×'+q.toFixed(2)}</span> <span style="display:inline-block;height:6px;width:${w.toFixed(0)}px;max-width:100px;background:var(--${ok?'good':'bad'});opacity:.5;vertical-align:1px"></span>`};
+  const html=c.rows.map(r=>`<tr><td>${esc(r.camera)}</td><td>${esc(r.zone)}</td><td class="sub">${esc(r.role)}</td><td class="n">${r.real.toFixed(1)}</td><td class="n"><b>${r.sim.toFixed(1)}</b></td><td>${bar(r)}</td></tr>`).join('')+
+    `<tr><td colspan="3"><b>Tổng</b> · ${c.within_50pct}/${c.n} vùng lệch trong ±50 %</td><td class="n">${c.total_real}</td><td class="n"><b>${c.total_sim}</b></td><td></td></tr>`;
+  const b=$('camb');if(b.dataset.h!==html){b.innerHTML=html;b.dataset.h=html}
+}
+function renderGm(s){
+  const c=s.gmaps;if(!c)return;
+  const lv=v=>v<1.5?'good':(v<2.5?'warn':'bad');
+  const bar=r=>{if(r.target==null)return '<span class="sub">–</span>';const d=r.sim-r.target;const ok=Math.abs(d)<=0.5;
+    return `<span class="${ok?'good':'bad'}">${d>0?'+':''}${d.toFixed(1)}</span> <span style="display:inline-block;height:6px;width:${Math.min(100,Math.abs(d)/3*100).toFixed(0)}px;background:var(--${ok?'good':'bad'});opacity:.5;vertical-align:1px"></span>`};
+  const html=c.rows.map(r=>`<tr><td>${esc(r.segment)}</td><td class="sub">${esc(r.street)}${r.direction&&r.direction.length===2?' ('+r.direction+')':''}</td><td class="n">${r.target==null?'–':`<span class="${lv(r.target)}">${r.target.toFixed(1)}</span>`}</td><td class="n"><b class="${lv(r.sim)}">${r.sim.toFixed(1)}</b></td><td>${bar(r)}</td><td class="n">${r.veh_per_km.toFixed(0)}</td><td class="n">${r.pcu_per_km.toFixed(0)}</td></tr>`).join('')+
+    (c.err!=null?`<tr><td colspan="2"><b>Trung bình</b> · ${c.within_05}/${c.n} vùng lệch ≤ 0,5 mức · sai lệch ${c.err.toFixed(2)} mức</td><td class="n">${c.mean_target}</td><td class="n"><b>${c.mean_sim}</b></td><td colspan="3"></td></tr>`:`<tr><td colspan="7" class="sub">Khung giờ này chưa có dữ liệu Google — chỉ hiện mức tắc và mật độ mô phỏng.</td></tr>`);
+  const b=$('gmb');if(b.dataset.h!==html){b.innerHTML=html;b.dataset.h=html}
+}
+function renderMetrics(s){
+  const b=$('mb');if(!s.metrics.length)return;
+  const html=s.metrics.map(m=>{
+    const d=m.delta;let c='';if(d!=null&&m.better&&d!==0)c=((d<0)===(m.better==='lower'))?'good':'bad';
+    const f=v=>v==null?'–':v+m.unit;
+    return `<tr><td>${esc(m.label)}</td><td class="n">${f(m.base)}</td><td class="n"><b>${f(m.live)}</b></td><td class="n ${c}">${d==null?'–':(d>0?'+':'')+d}</td></tr>`}).join('');
+  if(b.dataset.h!==html){b.innerHTML=html;b.dataset.h=html}
+  $('cmphint').textContent=s.params.baseline==='none'?'chưa chọn baseline':'baseline tính tại cùng thời điểm mô phỏng';
+}
+function nice(m){const p=Math.pow(10,Math.floor(Math.log10(Math.max(m,1))));const f=m/p;return (f<=1?1:f<=2?2:f<=5?5:10)*p}
+function renderChart(s){
+  const W=640,H=250,L=40,R=72,T=14,B=44,pw=W-L-R,ph=H-T-B;
+  const ymax=nice(Math.max(4,...s.live_series.map(x=>x[1]),...s.base_series.map(x=>x[1])));
+  const X=t=>L+t/s.end*pw,Y=v=>T+ph-v/ymax*ph;
+  const path=a=>a.map((p,i)=>(i?'L':'M')+X(p[0]).toFixed(1)+' '+Y(p[1]).toFixed(1)).join(' ');
+  let g='';
+  for(let i=0;i<=4;i++){const v=ymax*i/4;g+=`<line class="gr" x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}"/><text x="${L-6}" y="${Y(v)+4}" text-anchor="end">${+v.toFixed(1)}</text>`}
+  const step=s.end>600?200:100;
+  for(let t=0;t<=s.end;t+=step)g+=`<text x="${X(t)}" y="${T+ph+15}" text-anchor="middle">${t}</text>`;
+  g+=`<line class="ax" x1="${L}" x2="${W-R}" y1="${T+ph}" y2="${T+ph}"/><text x="${L+pw/2}" y="${H-6}" text-anchor="middle">giây mô phỏng</text>`;
+  const cv={fire_truck:'var(--k-fire)',ambulance:'var(--k-amb)',military:'var(--k-mil)',police:'var(--k-pol)'};
+  s.ev_marks.forEach(m=>{g+=`<line x1="${X(m.t)}" x2="${X(m.t)}" y1="${T}" y2="${T+ph}" stroke="${cv[m.kind]}" stroke-dasharray="3 3" opacity=".8"/><path d="M${X(m.t)-4} ${T-2}h8l-4 7z" fill="${cv[m.kind]}"/>`});
+  if(s.base_series.length){g+=`<path d="${path(s.base_series)}" fill="none" stroke="var(--base)" stroke-width="2"/>`;
+    const e=s.base_series[s.base_series.length-1];g+=`<text x="${X(e[0])+5}" y="${Y(e[1])-9}">Baseline</text>`}
+  if(s.live_series.length){g+=`<path d="${path(s.live_series)}" fill="none" stroke="var(--live)" stroke-width="2.4"/>`;
+    const e=s.live_series[s.live_series.length-1];g+=`<circle cx="${X(e[0])}" cy="${Y(e[1])}" r="4" fill="var(--live)"/><text x="${X(e[0])+7}" y="${Y(e[1])+17}" style="fill:var(--live);font-weight:600">Đang chạy</text>`}
+  $('chart').innerHTML=g;
+  const seen=[...new Set(s.ev_marks.map(m=>m.kind))];
+  $('lgev').innerHTML=seen.map(k=>`<span><i style="background:${cv[k]};height:10px;width:2px"></i>${KV[k]} xuất hiện</span>`).join(' ');
+}
+function renderLog(s){
+  if(!s.logs.length)return;
+  const el=$('log');const near=el.scrollHeight-el.scrollTop-el.clientHeight<40;
+  const lab={APPEAR:'XUẤT HIỆN',STOP:'DỪNG',PRIORITY:'ĐÈN ƯU TIÊN',DONE:'HOÀN THÀNH',SIGNAL:'ĐÈN THEO GIỜ',INFO:'HỆ THỐNG',ERROR:'LỖI'};
+  s.logs.forEach(l=>{const d=document.createElement('div');d.className='ll '+l.tag+(l.vid?' v':'');
+    d.innerHTML=`<span class="t">${l.t.toFixed(1)}</span><span class="g g-${l.tag}">${lab[l.tag]||l.tag}</span><span>${esc(l.text)}</span>`;
+    if(l.vid)d.onclick=()=>focusEv(l.vid);el.appendChild(d)});
+  logCount=s.log_total;if(near)el.scrollTop=el.scrollHeight;
+}
+init();
+</script>
+</body>
+</html>

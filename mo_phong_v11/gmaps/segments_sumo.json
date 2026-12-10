@@ -1,0 +1,424 @@
+{
+ "meta": {
+  "source": "TrafficDensityAnalysis/TrafficAnalysis/traffic_segments.json",
+  "reference_image": "anh_chuan.png",
+  "pixel_fit_residual_px": [
+   3.54,
+   3.2,
+   3.5,
+   2.45,
+   1.76,
+   4.43
+  ],
+  "rule": "nua vung -> chieu xe theo luat di ben phai; duong 1 chieu trong SUMO: ca hai nua ghep vao chieu do"
+ },
+ "segments": {
+  "Nam Kỳ Khởi Nghĩa": {
+   "street": "Nam Kỳ Khởi Nghĩa",
+   "direction": "one-way",
+   "edges": {
+    "-E14a": [
+     0.0,
+     125.7
+    ],
+    "-E36": [
+     0.0,
+     77.2
+    ],
+    "-E39": [
+     0.0,
+     58.5
+    ],
+    "E42": [
+     0.0,
+     108.0
+    ]
+   },
+   "length_m": 369.4,
+   "note": ""
+  },
+  "Nguyễn Thị Minh Khai - làn phía trên-trái ảnh": {
+   "street": "Nguyễn Thị Minh Khai",
+   "direction": "one-way",
+   "edges": {
+    "E14b": [
+     0.0,
+     132.3
+    ],
+    "E5": [
+     0.0,
+     153.6
+    ],
+    "-E2": [
+     0.0,
+     134.5
+    ]
+   },
+   "length_m": 420.4,
+   "note": ""
+  },
+  "Nguyễn Thị Minh Khai - làn phía dưới-phải ảnh": {
+   "street": "Nguyễn Thị Minh Khai",
+   "direction": "one-way",
+   "edges": {
+    "E14b": [
+     0.0,
+     132.3
+    ],
+    "E5": [
+     0.0,
+     153.6
+    ],
+    "-E2": [
+     0.0,
+     134.5
+    ]
+   },
+   "length_m": 420.4,
+   "note": ""
+  },
+  "Alexandre - làn phía trên-trái ảnh": {
+   "street": "Alexandre de Rhodes",
+   "direction": "SW",
+   "edges": {
+    "E11": [
+     0.0,
+     150.7
+    ],
+    "E21": [
+     0.0,
+     69.8
+    ],
+    "E32": [
+     0.0,
+     39.7
+    ]
+   },
+   "length_m": 260.2,
+   "note": ""
+  },
+  "Alexandre - làn phía dưới-phải ảnh": {
+   "street": "Alexandre de Rhodes",
+   "direction": "NE",
+   "edges": {
+    "-E11": [
+     0.0,
+     150.7
+    ],
+    "-E21": [
+     0.0,
+     69.8
+    ],
+    "-E32": [
+     33.3,
+     70.9
+    ]
+   },
+   "length_m": 258.1,
+   "note": ""
+  },
+  "Lê Duẩn 1 - làn phía trên-trái ảnh": {
+   "street": "Lê Duẩn (J21-J8)",
+   "direction": "SW",
+   "edges": {
+    "-E19": [
+     12.1,
+     121.1
+    ],
+    "-E28": [
+     0.0,
+     106.3
+    ]
+   },
+   "length_m": 215.3,
+   "note": ""
+  },
+  "Lê Duẩn 1 - làn phía dưới-phải ảnh": {
+   "street": "Lê Duẩn (J21-J8)",
+   "direction": "NE",
+   "edges": {
+    "E19": [
+     0.0,
+     107.8
+    ],
+    "E28": [
+     38.3,
+     141.7
+    ]
+   },
+   "length_m": 211.2,
+   "note": ""
+  },
+  "Lê Duẩn 2 - làn phía trên-trái ảnh": {
+   "street": "Lê Duẩn (J29-K0)",
+   "direction": "SW",
+   "edges": {
+    "-E7": [
+     0.0,
+     105.7
+    ],
+    "E0_1": [
+     38.4,
+     240.2
+    ]
+   },
+   "length_m": 307.5,
+   "note": ""
+  },
+  "Lê Duẩn 2 - làn phía dưới-phải ảnh": {
+   "street": "Lê Duẩn (J29-K0)",
+   "direction": "NE",
+   "edges": {
+    "E7": [
+     10.5,
+     116.2
+    ],
+    "-E0_1": [
+     0.0,
+     204.2
+    ]
+   },
+   "length_m": 309.9,
+   "note": ""
+  },
+  "Hàn Thuyên": {
+   "street": "Hàn Thuyên",
+   "direction": "both",
+   "edges": {
+    "E26": [
+     0.0,
+     121.0
+    ],
+    "-E26": [
+     0.0,
+     121.0
+    ],
+    "E38": [
+     0.0,
+     99.4
+    ],
+    "-E38": [
+     42.6,
+     142.0
+    ]
+   },
+   "length_m": 440.8,
+   "note": ""
+  },
+  "Nguyễn Du": {
+   "street": "Nguyễn Du",
+   "direction": "one-way",
+   "edges": {
+    "E17": [
+     5.2,
+     130.7
+    ],
+    "E27": [
+     0.0,
+     18.6
+    ],
+    "-E31": [
+     0.0,
+     22.6
+    ],
+    "E35": [
+     0.0,
+     121.7
+    ],
+    "-E40": [
+     0.0,
+     92.2
+    ]
+   },
+   "length_m": 380.6,
+   "note": ""
+  },
+  "Lý Tự Trọng": {
+   "street": "Lý Tự Trọng",
+   "direction": "none",
+   "edges": {},
+   "length_m": 0,
+   "note": "khong co duong nay trong mang SUMO"
+  },
+  "Hai Bà Trưng - làn phía trên-phải ảnh": {
+   "street": "Hai Bà Trưng",
+   "direction": "NW",
+   "edges": {
+    "-E1": [
+     0.0,
+     94.2
+    ],
+    "E3": [
+     0.0,
+     73.7
+    ],
+    "E8": [
+     0.0,
+     67.1
+    ],
+    "-E9": [
+     0.0,
+     112.4
+    ],
+    "-E16": [
+     61.2,
+     210.9
+    ]
+   },
+   "length_m": 497.1,
+   "note": ""
+  },
+  "Hai Bà Trưng - làn phía dưới-trái ảnh": {
+   "street": "Hai Bà Trưng",
+   "direction": "SE",
+   "edges": {
+    "E1": [
+     16.8,
+     112.1
+    ],
+    "-E3": [
+     0.0,
+     73.7
+    ],
+    "-E8": [
+     0.0,
+     67.1
+    ],
+    "E9": [
+     0.0,
+     112.4
+    ],
+    "E16": [
+     0.0,
+     147.6
+    ]
+   },
+   "length_m": 496.1,
+   "note": ""
+  },
+  "Phạm Ngọc Thạch": {
+   "street": "Phạm Ngọc Thạch",
+   "direction": "both",
+   "edges": {
+    "E6": [
+     0.0,
+     96.2
+    ],
+    "-E6": [
+     14.5,
+     111.9
+    ]
+   },
+   "length_m": 193.6,
+   "note": ""
+  },
+  "Platauer": {
+   "street": "Pasteur",
+   "direction": "one-way",
+   "edges": {
+    "E15": [
+     0.0,
+     112.2
+    ],
+    "E22": [
+     0.0,
+     72.6
+    ],
+    "E29": [
+     0.0,
+     53.3
+    ],
+    "-E37": [
+     0.0,
+     105.3
+    ],
+    "E41": [
+     42.6,
+     163.7
+    ]
+   },
+   "length_m": 464.5,
+   "note": ""
+  },
+  "Phạm Ngọc Thạch 2": {
+   "street": "đoạn J15–J3 (tên theo vùng gốc)",
+   "direction": "both",
+   "edges": {
+    "E33": [
+     4.0,
+     137.4
+    ],
+    "-E33": [
+     64.6,
+     196.0
+    ]
+   },
+   "length_m": 264.8,
+   "note": ""
+  },
+  "Paris 1": {
+   "street": "Công xã Paris (J8-J18)",
+   "direction": "one-way",
+   "edges": {
+    "E20": [
+     0.0,
+     53.1
+    ],
+    "-E23": [
+     0.0,
+     69.7
+    ],
+    "-E30": [
+     0.0,
+     29.0
+    ]
+   },
+   "length_m": 151.8,
+   "note": ""
+  },
+  "Paris 2": {
+   "street": "Công xã Paris (J29-J12)",
+   "direction": "one-way",
+   "edges": {
+    "E24": [
+     5.4,
+     35.7
+    ],
+    "-E18": [
+     0.0,
+     76.9
+    ],
+    "-E13": [
+     0.0,
+     48.0
+    ]
+   },
+   "length_m": 155.2,
+   "note": ""
+  },
+  "Nguyễn Văn Chiêm - làn phía trên ảnh": {
+   "street": "Nguyễn Văn Chiêm",
+   "direction": "SW",
+   "edges": {
+    "-E4b": [
+     19.6,
+     163.7
+    ]
+   },
+   "length_m": 144.1,
+   "note": ""
+  },
+  "Nguyễn Văn Chiêm - làn phía dưới ảnh": {
+   "street": "Nguyễn Văn Chiêm",
+   "direction": "NE",
+   "edges": {
+    "E4b": [
+     0.0,
+     145.7
+    ]
+   },
+   "length_m": 145.7,
+   "note": ""
+  }
+ }
+}

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <title>Traffic Lens — Phân tích giao thông</title>
+    <link rel="stylesheet" href="/dashboard.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="/" aria-label="Traffic Lens trang chủ">
+          <span class="brand-mark">TL</span>
+          <span><strong>Traffic Lens</strong><small>GOOGLE MAPS ANALYTICS</small></span>
+        </a>
+        <div class="topbar-meta">
+          <span class="live-dot"></span>
+          <span id="update-status">Đang kết nối dữ liệu</span>
+          <button id="refresh-button" class="icon-button" type="button" title="Làm mới dữ liệu" aria-label="Làm mới dữ liệu">↻</button>
+        </div>
+      </header>
+
+      <main>
+        <section class="page-heading">
+          <div>
+            <p class="eyebrow">TỔNG QUAN GIAO THÔNG</p>
+            <h1>Traffic <span>overview</span></h1>
+            <p class="subtitle">Theo dõi màu giao thông trên các đoạn đường đã đánh dấu.</p>
+          </div>
+          <div class="filters">
+            <label>Ngày<select id="date-filter"><option value="">Tất cả ngày</option></select></label>
+            <label>Khung giờ<select id="period-filter"><option value="">Tất cả khung giờ</option></select></label>
+            <label>Đoạn đường<select id="segment-filter"><option value="">Tất cả đoạn</option></select></label>
+          </div>
+        </section>
+
+        <section class="kpi-grid" aria-label="Chỉ số tổng quan">
+          <article class="kpi-card">
+            <div class="kpi-label">ẢNH ĐÃ PHÂN TÍCH <span class="kpi-icon cyan">▧</span></div>
+            <div class="kpi-value" id="kpi-captures">—</div>
+            <div class="kpi-foot" id="kpi-capture-note">Trong bộ lọc hiện tại</div>
+          </article>
+          <article class="kpi-card">
+            <div class="kpi-label">ĐOẠN ĐƯỜNG <span class="kpi-icon blue">⌖</span></div>
+            <div class="kpi-value" id="kpi-segments">—</div>
+            <div class="kpi-foot">Đoạn được đánh dấu trong cấu hình</div>
+          </article>
+          <article class="kpi-card">
+            <div class="kpi-label">MỨC ÙN TẮC TRUNG BÌNH <span class="kpi-icon orange">◷</span></div>
+            <div class="kpi-value" id="kpi-score">—</div>
+            <div class="kpi-foot" id="kpi-score-label">Thang điểm 1–4</div>
+          </article>
+          <article class="kpi-card">
+            <div class="kpi-label">ĐỘ PHỦ MÀU <span class="kpi-icon green">◉</span></div>
+            <div class="kpi-value" id="kpi-coverage">—</div>
+            <div class="kpi-foot">Tỷ lệ pixel nhận diện được màu</div>
+          </article>
+        </section>
+
+        <section class="main-grid">
+          <article class="panel trend-panel">
+            <div class="panel-heading">
+              <div><p class="eyebrow">DIỄN BIẾN</p><h2>Mức giao thông theo thời gian</h2></div>
+              <span class="panel-note">Điểm màu · 1 thông thoáng — 4 ùn tắc nặng</span>
+            </div>
+            <div class="chart-wrap" id="trend-chart">
+              <div class="empty-state">Chưa có dữ liệu theo bộ lọc.</div>
+            </div>
+            <div class="chart-legend">
+              <span><i class="swatch green"></i>Thông thoáng</span>
+              <span><i class="swatch yellow"></i>Chậm</span>
+              <span><i class="swatch orange"></i>Ùn tắc</span>
+              <span><i class="swatch red"></i>Ùn tắc nặng</span>
+            </div>
+          </article>
+
+          <article class="panel map-panel">
+            <div class="panel-heading">
+              <div><p class="eyebrow">VÙNG PHÂN TÍCH</p><h2>Các đoạn đã đánh dấu</h2></div>
+              <span id="map-caption" class="panel-note">Ảnh mới nhất</span>
+            </div>
+            <div class="map-preview" id="map-preview">
+              <div class="empty-state">Chưa có ảnh tham chiếu.</div>
+            </div>
+            <div class="map-footer"><span class="live-dot"></span><span id="latest-capture">Đang tải ảnh…</span></div>
+          </article>
+        </section>
+
+        <section class="panel heatmap-panel">
+          <div class="panel-heading">
+            <div><p class="eyebrow">SO SÁNH THEO KHUNG GIỜ</p><h2>Mức trung bình từng đoạn</h2></div>
+            <span class="panel-note">Điểm trung bình từ ảnh đang lọc</span>
+          </div>
+          <div class="table-scroll">
+            <table id="period-table">
+              <thead><tr><th>Đoạn đường</th><th>Cao điểm sáng</th><th>Cao điểm trưa</th><th>Cao điểm chiều</th><th>Giờ thường</th><th>Ảnh</th></tr></thead>
+              <tbody><tr><td colspan="6" class="empty-cell">Đang tải dữ liệu…</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="panel detail-panel">
+          <div class="panel-heading">
+            <div><p class="eyebrow">DỮ LIỆU CHI TIẾT</p><h2>Kết quả theo từng ảnh</h2></div>
+            <span class="panel-note" id="detail-count">0 bản ghi</span>
+          </div>
+          <div class="table-scroll detail-scroll">
+            <table id="detail-table">
+              <thead><tr><th>Thời gian</th><th>Đoạn đường</th><th>Khung giờ</th><th>Mức</th><th>Điểm</th><th>Độ phủ màu</th><th>Xanh</th><th>Vàng</th><th>Cam</th><th>Đỏ</th></tr></thead>
+              <tbody><tr><td colspan="10" class="empty-cell">Đang tải dữ liệu…</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+        <p class="disclaimer">Ước lượng dựa trên màu Google Maps, không phải số lượng xe hay tốc độ đo được. Màu ùn tắc là chỉ số tương đối.</p>
+      </main>
+    </div>
+    <script src="/dashboard.js"></script>
+  </body>
+</html>

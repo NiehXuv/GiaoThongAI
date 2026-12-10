@@ -1,0 +1,241 @@
+BO THU NGHIEM THUAT TOAN DEN TIN HIEU + UU TIEN XE - ban v11 (mang hcm_v10, du lieu camera that cua CAP-08 + mau tac Google Maps)
+=============================================================
+Can: Python 3.10+, SUMO 1.20+ (co SUMO_HOME), pip install eclipse-sumo traci sumolib numpy torch pyproj
+
+MOI O V11 (ap dung bo TrafficDensityAnalysis: anh chup Google Maps -> diem mau 1-4 cho 21 vung duong)
+  Thu muc gmaps/: traffic_by_capture_17-19_11_zoom17.25.csv (ban sao du lieu cu), traffic_segments.json + anh_chuan.png/json (21 vung va anh chuan),
+  segments_sumo.json (ghep vung -> edge), targets.json (muc tieu theo khung gio), demand_calib_gmaps.json (luu luong hieu chuan),
+  kiem_tra_ghep_doan.png, mat_do_theo_khung_gio.csv, do_khop_truoc_sau.csv, hinh_do_khop.png, hinh_mat_do.png.
+  1. GHEP VUNG GOOGLE -> EDGE SUMO (gmaps/build_mapping.py): doi toa do bang 6 dinh hieu chuan cua anh chuan (Web Mercator
+     -> pixel, sai so 2-4 px). Mang SUMO lech duong that 10-35 m o vai doan nen danh sach edge cua tung duong chon theo ten nut,
+     script chi lay phan edge nam trong chieu dai vung va chia chieu theo luat di ben phai (Google ve vach mau moi chieu ben
+     phai huong di). 20/21 vung ghep duoc; Ly Tu Trong khong co trong mang. Xem kiem_tra_ghep_doan.png.
+  2. NHAP DU LIEU (gmaps_data.py import <csv> [--json-dir thu_muc_anh]): LOC KHUNG LAP. Tab Maps chay nen thuong KHONG cap nhat lop giao thong:
+     du lieu 17-19/11 co 264 anh nhung chi 30 khung khac nhau (89 % la anh lap; vd anh 09:56 ngay 19/11 bi chup lai 35 lan
+     toi 12:46). Chi giu anh dau tien cua moi chuoi giong het. Gom theo 7 khung gio cua camera (can >= 2 khung):
+     ngay thuong trua (4 khung), chieu (6), tan tam (4), toi (10), khuya (5). Cao diem sang chi 1 khung (09:56) -> chua dung;
+     cuoi tuan: khong co anh.
+  3. DO TRONG SUMO (GMapsMeter, moi lan chay): moi 2 s, ti so toc do / toc do cho phep cua tung xe tren phan edge cua vung,
+     gom o 25 m x cua so 60 s -> muc 1 (>= 0.75), 2 (0.40-0.75), 4 (< 0.40), o khong co xe = 1; diem vung = TB.
+     In ra cung mat do mo phong (xe/km, PCU/km) moi vung. Co trong run.py, GUI (bang "So voi Google Maps") va bao cao HTML.
+  4. HIEU CHUAN (calibrate_demand.py --gmaps): bat dau tu luu luong camera cua cung khung gio, moi vong cong them tin hieu
+     Google (0.7 x (diem Google - diem mo phong)) vao he so tung tuyen qua vung do; chon vong co
+     sai lech camera + sai lech Google + 0.03 x teleport nho nhat.
+     KET QUA (do_khop_truoc_sau.csv, hinh_do_khop.png):
+        khung gio    Google TB  mo phong  sai lech  vung lech <= 0.5 muc
+        khuya        1.21       1.18      0.10      20/20
+        toi          1.28       1.27      0.19      19/20   (luu luong duoc chinh nhe so voi camera)
+        trua         1.83       1.68      0.50      11/20
+        chieu        1.93       1.79      0.65       9/20
+        tan tam 18h  2.45       1.65      0.87       6/20
+     Trua/chieu/tan tam: tang luu luong lam mo phong tac hon (vd trua 0.50 -> 0.34 muc) nhung gay ket cung o nut (9-20
+     teleport) nen vong lap tot nhat van la luu luong camera. Mo phong xep DUNG thu tu duong nao tac hon (Spearman 0.67
+     tren 100 cap khung gio x vung) nhung thap hon Google mot bac o gio cao diem. Ly do co kha nang: mang 2 lan/chieu, hang
+     xe don nguoc tu ngoai mang khong co trong mo phong, va camera dem it xe luc 17-19h (troi toi) trong khi Google thay
+     tac nhat dung luc do.
+     Hai thu nghiem KHONG ap dung (giu code va ket qua):
+       --exits  : ha toc do canh ra bien de tao hang xe don nguoc -> 16-41 teleport, Google chi len 1.85 (gmaps/thu_nghiem_nut_that_cua_ra.log)
+       fit_thresholds.py: uoc luong nguong mau tu du lieu -> nguong tot nhat nam o bien luoi (0.95 / 0.10), kiem tra cheo
+                  bo-mot-khung-gio lam toi/khuya/tan tam te hon -> gmaps/thu_nghiem_nguong_mau.json
+  5. LUONG XE "gmaps" (scenarios.py, GUI: "Camera + muc tac Google Maps"): dung gmaps/demand_calib_gmaps.json, khung gio
+     chua co Google thi tu dung luu luong camera. Kich ban moi s21 (18:00, giong s19), s22 (12:30), s23 (21:00).
+  6. MAT DO: gmaps/mat_do_theo_khung_gio.csv + hinh_mat_do.png = xe/km va PCU/km mo phong cua 20 vung moi khung gio
+     (Google khong cho so xe; mat do la ket qua mo phong sau hieu chuan).
+  KHUNG CHUP MOI TU 03/12/2026 (zoom 17 + thu phong trinh duyet 75%): Google Maps tren may ban tu lam tron zoom 17.25 -> 17
+     va zoom 17 khong vua man hinh, nen chup o zoom 17 voi Coc Coc thu phong 75% cho google.com (GIU NGUYEN muc nay).
+     21 vung do duoc chuyen sang khung moi bang so khop anh (387 diem, sai so 0.5 px): gmaps/khung_17z/traffic_segments.json
+     (= cong_cu_google_maps/TrafficAnalysis/traffic_segments.json; ban cu: traffic_segments_zoom17.25_cu.json).
+     Kiem: ghep vung -> canh SUMO bang khung moi cho KET QUA GIONG HET khung cu (python gmaps/build_mapping.py --frame khung_17z --out x.json).
+     Luu y: 6 dinh tien ich tu tinh (polygonCropPixels) lech toi ~78 px vi luong chup tab co vien den; khong anh huong vung do.
+  CAP NHAT DU LIEU MOI: chay TrafficAnalysis tren anh moi (dung traffic_segments.json moi) -> traffic_by_capture.csv, roi
+     python gmaps_data.py import gmaps/traffic_by_capture_17-19_11_zoom17.25.csv <duong dan traffic_by_capture.csv moi>
+     python calibrate_demand.py --gmaps          (~20 phut, 2 tien trinh)
+     python gmaps_report.py
+  Neu doi vung trong TrafficAnalysis (traffic_segments.json) hoac anh chuan: chep 2 file vao gmaps/ roi chay
+     python gmaps/build_mapping.py  va xem lai kiem_tra_ghep_doan.png
+  KIEM THU: python test_gmaps.py (6 kiem thu: loc khung lap, bo dong do phu thap, nguong mau, edge ton tai, hai nua vung
+     khac chieu, luong gmaps tu lui ve camera).
+  TIEN ICH CHUP DA SUA (cong_cu_google_maps/GoogleMapsCapture, ban 2.5.0; doc README.md trong do truoc):
+     - truoc moi lan chup dinh ky: tai lai tab Maps, doi trang tai xong + khoi phuc dung khung, doi them 15 s (5-25 s) roi chup
+     - tab Maps khong bi trinh duyet "dong bang" (autoDiscardable: false)
+     - JSON moi anh co them refreshedBeforeCapture, captureTrigger, frameHash, sameAsPreviousFrame, extensionVersion
+     - gmaps_data.py import doc cac truong nay (JSON nam canh anh, tuc thu muc cha cua analysis_output, hoac --json-dir):
+       anh da tai lai -> giu ca khi giong anh truoc; anh cu (giong anh truoc, khong tai lai) -> bo
+     Cai lai: coccoc://extensions -> Tai lai (hoac Load unpacked thu muc GoogleMapsCapture moi). Hieu chuan cu van dung.
+     Sau 2-3 chu ky, kiem: JSON moi co "refreshedBeforeCapture": true va popup khong bao loi. Neu popup bao luong chup
+     ket thuc dung luc tai lai trang: bo chon o "Tai lai trang..." va de cua so Maps luon hien tren man hinh.
+     11 kiem thu: cd cong_cu_google_maps/GoogleMapsCapture && node --test tests/service_worker.test.js tests/offscreen.test.js tests/refresh.test.js
+     cong_cu_google_maps/TrafficAnalysis: giu nguyen ban goc cua ban (chi bo __pycache__).
+
+MOI O V10 (ap dung goi camera/ = sumo_cameras_20261117.zip cua NTK)
+  1. MANG hcm_v10.net.xml (nguon + script: network_src/build_v10.py, tao tu hcm_v6):
+     - gop NX1 vao J28 (bo canh 0 m E4a/-E4a): nut nay lam ket mo hinh lan phu khi co xe may
+     - bo E25/-E25 (NTK 15/11: doan J10-J14 khong co ngoai thuc te)
+     - them canh bien de xe vao/ra dung huong that thay vi quay dau o nut cut:
+         J6  Hai Ba Trung di tiep ve TB (vao+ra), Nguyen Thi Minh Khai di tiep ve DB (ra)    -> J6 thanh nut 2 pha that
+         J1  Hai Ba Trung di tiep qua Ly Tu Trong (vao+ra) | K0 Le Duan di tiep qua Mac Dinh Chi (vao+ra) -> K0 2 pha
+         J31 Nguyen Du tu phia DB vao (1 chieu)                                                -> J31 2 pha
+     - 13 nut den con lai giu nguyen ket noi + chuong trinh den cua v6. Ten nut: signal_map.json (bang ten cua ban).
+  2. LUONG XE "camera" (demand.py, calibrate_demand.py, camera/demand_routes.json, camera/demand_calib.json):
+     - 69 tuyen: 58 tuyen ngan nhat giua 9 canh vao bien va 7 canh ra bien + 11 tuyen buoc di qua cac canh ma
+       duong ngan nhat bo sot (Alexandre de Rhodes, Han Thuyen, Cong xa Paris, Pasteur doan giua, Le Duan doan giua)
+     - luu luong moi tuyen HIEU CHUAN cho 7 khung gio x 2 loai ngay, de PCU trung binh trong 17 vung camera
+       (36 detector dat dung vi tri vung) khop camera/density_by_period.csv. Ket qua khop: xem muc DO KHOP CAMERA.
+     - he so x1.0 = muc camera do duoc; khung gio lay theo gio dong ho cua lan chay (den theo gio cung gio do).
+  3. XE MAY (camera/sumo_vtypes_hcmc.add.xml): xe may / o to / buyt / xe tai nho; ti le ngay 43/50/3/5 %,
+     dem 37/55/2/6 %. Chay voi --lateral-resolution 0.8 (mo hinh lan phu: xe may di song song, len giua o to).
+  4. DEN THEO GIO doc file den moi (07-17/11, them J8): moi gio trong ngay chon ke hoach co nhieu lan do nhat
+     (du lieu nhieu ngay), bo lan do gap doi chu ky (camera bo lo mot lan doi mau), chi dung vung HANG CHO de uoc
+     luong chu ky (vung sau nut / trong nut thay xe xa tu ca hai pha nen do ra nua chu ky).
+       J1  84 s (dem 60 s) - den doc duoc la cua Hai Ba Trung (lamp_street "main", NTK xac nhan)
+       K0  48 (dem) / 81 (06-10h) / 77 (10-20h) / 57 (20-23h) s
+       J8  48 (dem) / 81 (06-10h) / 60 (10-15h) / 78 (15-20h) / 60 (20-23h) s  - GIA DINH den doc duoc la cua
+           Pham Ngoc Thach (lamp_street "cross"); neu NTK bao la cua Le Duan thi doi thanh "main" trong signal_map.json
+       Cac nut khac: chu ky ~84 s nhu J1 (bac B: camera do duoc ~84 s; bac C: khong co so lieu).
+  5. THUAT TOAN DEM THEO PCU: lop uu tien xe (thoi gian thoat hang doi = 2 s + 2 s x PCU) va Max-Pressure / DQN /
+     den cam ung (ap luc, hang doi) tinh bang PCU (xe may 0.3). Voi toan o to ket qua y nhu v9.
+  6. LOP UU TIEN MOI ev=3 (EVv10): chi do duoc hang doi tren doan duong camera THAT nhin thay truoc vach dung
+     (-E1, E16, E0_1, -E0_1, -E14s1, -E14s2, Enew); nut khac dung hang doi gia dinh 4 PCU. Thuc te hon ev=2 (biet het).
+  7. MOI LAN CHAY tu dat 36 detector camera va bao "So voi camera that" (PCU tung vung: that / mo phong), trong
+     run.py (in cuoi ket qua), GUI (bang moi) va bao cao HTML.
+  8. KICH BAN: s15-s20 dung luong camera + xe may + den theo gio (xem 20 KICH BAN). GUI tu do: chon "theo camera that",
+     loai xe, mat do toi x3.0.
+
+CAC THUAT TOAN (tat ca dung cung khong gian hanh dong: "giu xanh" hoac "chuyen pha ke tiep", quyet dinh moi 4s,
+xanh toi thieu 8s, toi da 60s; thu tu pha va thoi gian vang giu nguyen cua netconvert -> so sanh cong bang)
+  fixed  : chuong trinh co dinh cua netconvert (42s xanh / 3s vang)         [moc thap nhat]
+  cyc12  : chu ky co dinh ngan, 12s moi pha                                  [co dinh da duoc chinh tay]
+  act    : den cam ung gap-out/max-out (giu xanh khi con xe cach vach <30m)  [giong den thuc te]
+  mp     : Max-Pressure (chon pha co "ap luc" hang doi - ha luu lon hon)     [thuat toan kinh dien, khong hoc]
+  rl     : DQN dung chung tham so cho moi nut (rl_ctl.py, rl_model.pt)       [hoc tang cuong]
+LOP UU TIEN XE (ev_layer.py) chay CHONG LEN bat ky thuat toan nao o tren:
+  EVv6 (--ev 1) = hang doi gia dinh tai nut khong co camera;  EVv7 (--ev 2) = do hang doi tren moi canh (biet het)
+  EVv10 (--ev 3) = chi do hang doi o doan duong co camera that, con lai gia dinh 4 PCU
+  Khi xe uu tien sap toi, lop nay "chiem" nut (vang -> xanh cho huong xe), xong tra lai cho thuat toan nen.
+  Thu tu: cuu hoa 4 > cuu thuong 3 > quan su 2 > cong an 1; xe thap hon duoc di truoc neu qua xong truoc khi xe cao can nut.
+
+CHAY NHANH
+  python run.py --scenario s17_cao_diem_sang_7h30 --algo mp --ev 3 --log     (luong camera + xe may; in "So voi camera that")
+  python run.py --scenario s04_bon_loai_J26 --algo rl --ev 2 --seed 1 --log     (--log in nhat ky quyet dinh uu tien)
+  python run.py --scenario s11_gio_cao_diem --algo mp --ev 0 --seed 1 --gui
+  python benchmark.py --out kq.jsonl --configs fixed,mp,rl,rl+EVv7 --seeds 101,102,103
+  python summarize.py kq.jsonl
+  python train_rl.py --episodes 100 --out rl_moi.pt          (huan luyen lai; ~25s/tap)
+  python test_feed.py                                          (kiem thu du lieu mau tac duong kieu Google Maps)
+  python calibrate_demand.py [--only weekday:morning]          (hieu chuan lai luong xe theo camera; ~1 gio cho 14 khung)
+  python test_tod.py                                           (kiem thu den theo gio)
+
+DEN THEO GIO THUC TE (tu v9, doc lai file den moi o v10)  -- file: tod_signals.py, signal_timing.csv, signal_map.json, test_tod.py
+  Y tuong: mo phong bat dau tai mot GIO DONG HO (vd 07:30 ngay thuong). Moi nut den chay ke hoach (chu ky, xanh/vang/do) cua
+  khung gio do, suy tu so lieu camera trong signal_timing.csv; khi dong ho mo phong qua moc doi ke hoach thi nut doi chuong trinh
+  o dau chu ky ke tiep. Thu tu pha va pha vang 3 s cua mang giu nguyen, nen thuat toan nen va lop uu tien xe chay nhu cu.
+  XEM LICH:   python tod_signals.py [--day weekend]          (bang lich cua 18 nut + ghi chu do tin cay)
+              python tod_signals.py --at 21:15 --day weekend   (chuong trinh cua moi nut tai gio do)
+              python tod_signals.py --json signal_plans.json   (xuat ra json)
+  CHAY:       python run.py --scenario s04_bon_loai_J26 --algo fixed --ev 2 --clock 07:30 --day weekday --log
+              python run.py --scenario s16_sang_som_doi_ke_hoach --algo mp --ev 2 --log      (doi ke hoach luc 06:00)
+              python benchmark.py --out kq_7h30.jsonl --clock 07:30 --configs fixed,fixed+EVv7,mp+EVv7
+              --no-tod : tat (ke ca kich ban co gio).  Khong co --clock va kich ban khong co gio -> den netconvert nhu v8.
+  GUI:        o "Den theo gio thuc te": Theo kich ban | Bat (tu chon gio + loai ngay) | Tat. Baseline chay cung gio.
+              Nhat ky co dong "DEN THEO GIO" moi khi mot nut doi ke hoach; goc tren hien dong ho mo phong.
+  KIEM THU:   python test_tod.py     (do chu ky that trong SUMO, doi chieu voi lich; ~1 phut)
+  BAN DO:     ban_do_nut_den.png  (nut den nao duoc ghep voi giao lo nao + chu ky; dung de doi chieu ban do that)
+  DO TIN CAY (cot [A]/[B]/[C] khi in lich):
+    A = do truc tiep tren den (source = light:...): J1, K0, J8. Chu ky + xanh/do, thay doi theo gio (xem MOI O V10 muc 4).
+    B = chu ky uoc luong tu dong xe / vung hang cho cua camera (~84 s): C1, J25, J26, J6. Ti le xanh 50/50 cua mang.
+    C = khong co so lieu dung duoc: dung lich cua nut mau J1 (84 s, dem 60 s).
+  GIA DINH can kiem tra (sua trong signal_map.json, khong can sua code):
+    1. J8: den doc duoc la cua Pham Ngoc Thach ("cross"). Neu la cua Le Duan -> "main".
+    2. Nut bac B/C doi ke hoach cung gio voi J1 (84 s ban ngay, 60 s khoang 00-06 h): chi J1 do duoc dieu nay.
+    3. Moc doi ke hoach lam tron theo gio (gio la tham khao); gio khong co lan do lay loai ngay kia hoac gio gan nhat.
+    4. Khong co do lech pha (offset) giua cac nut -> moi nut bat dau pha 0 luc t=0, chua co "lan song xanh" thuc te.
+  Doi CSV moi: chep de len signal_timing.csv (cung cot) roi chay lai python tod_signals.py; camera moi thi them vao signal_map.json.
+
+20 KICH BAN (scenarios.py -> library()):
+  s01-s14: luong xe THIET KE cu (14 luong, chi o to, khong gio dong ho) - giu de so voi v6-v9, tuyen da sua cho mang v10
+  s01 xe cuu thuong qua 2 den | s02 cuu hoa qua 4 den luc dong | s03 cuu thuong xuyen 7 den
+  s04 4 loai xe uu tien cung toi nut 4 huong J26 trong 6s | s05 2 xe toi J26 khong xung dot (di cung luc)
+  s06 doan 3 xe cuu thuong | s07 cuu hoa vao huong un | s08 cong an toi truoc, cuu hoa toi sau 5s
+  s09 cong an toi truoc 25s (du thoi gian de qua) | s10 xe hong chan lan | s11 gio cao diem bat doi xung
+  s12 thap diem | s13 nhu cau tang dot bien roi ha | s14 gio cao diem + 6 xe uu tien ngau nhien
+  s15-s20: LUONG CAMERA THAT + XE MAY + DEN THEO GIO (x1.0 = muc camera do duoc o khung gio do)
+  s15 khuya 00:30 | s16 05:52->06:07, den doi ke hoach luc 06:00 giua kich ban | s17 cao diem sang 07:30
+  s18 toi cuoi tuan 21:00 | s19 cao diem chieu 18:00 (cong an + cuu hoa xung dot o J26) | s20 08:00 x1.5 + 6 xe uu tien
+THEM KICH BAN: them 1 dong add(Scenario(...)) trong library(); them clock="HH:MM", day="weekday"|"weekend" de co den theo gio. EVSpec(loai, lo_trinh, nut_moc, gio_toi_nut_moc)
+  tu suy ra gio xuat phat; lo trinh lay bang path(canh_dau, canh_cuoi, via=[...]).
+
+LUU Y KHI DOC KET QUA
+  * 'time loss' = so giay mat do chay cham hon toc do toi da, trung binh tren MOI xe da xuat phat (ke ca xe con trong mang).
+  * RL: xem muc DQN o cuoi. Chua kiem chung tren duong that.
+  * run.py dung --ignore-junction-blocker 10 (xe ket trong nut qua 10 s duoc bo qua khi xet nhuong duong).
+  * Luong camera chi khop o 17 vung (15 canh) co camera; 55 canh con lai chi gian tiep. So do that la muc TOI THIEU
+    (detector bo sot xe may, nhat la toi) -> nhom du lieu se gui he so hieu chinh; khi co thi chay lai calibrate_demand.py.
+  * congestion_feed.py: GoogleRoutesProvider CHUA goi that (can API key); chi kiem thu parser bang phan hoi gia lap.
+    Toa do lon/lat cua mang v6 chi gan dung -> phai dat lai moc dia ly truoc khi dung du lieu that.
+
+GUI PHU TRO (chay tren trinh duyet, khong can cai them gi)  -- file: gui_helper.py, monitor.py, gui/index.html
+  python gui_helper.py                (mo http://localhost:8765; them --port 9000 --no-browser neu can)
+  1) Chon kich ban, seed, thuat toan, lop uu tien xe va "baseline" de so sanh (mac dinh: den co dinh, khong uu tien xe).
+     Tick "Mo SUMO-GUI" neu muon xem ban do (cua so SUMO-GUI hien ra rieng; bang dieu khien nam trong trinh duyet).
+  2) Bam Chay. Baseline duoc chay truoc o che do khong giao dien (lan dau ~10 s/kich ban, sau do luu cache trong thu muc tam).
+  3) Khi xe uu tien xuat hien: dong chu bao cao vi tri (canh, lon/lat, toc do, nut den ke tiep), SUMO-GUI tu zoom vao xe
+     va ve vong tron mau theo loai xe (do=cuu hoa, xanh duong=cuu thuong, xanh la=quan su, cam=cong an); co the tu dung de ban quan sat.
+  4) Bang "Xe uu tien": BAM VAO MOT HANG de SUMO-GUI zoom + bam theo xe do. Nut "Toan canh" tra ve ban do day du.
+     Zoom Gan/Vua/Xa chinh muc phong. Bam vao dong nhat ky co ten xe cung zoom toi xe.
+  5) Bang so sanh + do thi so sanh so xe thuong dang dung va giay dung/hanh trinh cua tung xe uu tien: "dang chay" voi "baseline"
+     tai CUNG thoi diem mo phong. Nut "Xuat bao cao" mo trang bao cao (luu bang Ctrl+S hoac in ra PDF tu trinh duyet).
+  6) (v10) Bang "So voi camera that": PCU trung binh tung vung camera, that / mo phong, cap nhat trong luc chay (tu phut 5).
+  Gioi han: chi dieu khien duoc SUMO-GUI khi mo phong dang chay (het gio cua so khong con dieu khien); autozoom chuyen sang xe
+  moi nhat khi co xe moi xuat hien (bo tick "Tu zoom" neu muon tu chon); giay dung do theo buoc 0,5 s (dung = toc do < 0,1 m/s);
+  lon/lat cua mang v6 chi gan dung. Da kiem thu: giao dien web (Chromium) va SUMO-GUI 1.2x tren Linux man hinh ao (zoom, theo xe,
+  toan canh, vong tron danh dau); CHUA thu tren Windows/macOS.
+
+KICH BAN TU DO (GUI -> chon "★ Tu do (tuy chinh)" o o Kich ban)
+  Cach sinh xe thuong: THEO CAMERA THAT (mac dinh v10: vao/ra o bien mang, luu luong hieu chuan theo khung gio cua o
+                      "Gio dong ho"; tat den theo gio thi lay 07:30) | 14 luong thiet ke (nhu v6-v9) | ngau nhien diem di-den
+  Loai xe           : xe may + o to + buyt + xe tai nho (ti le camera) | chi o to
+  Mat do giao thong : he so x0.1..3.0. Voi luong camera: x1.0 = dung muc camera do duoc. Nut nhanh: Thua 0.5 / Nhu that 1 /
+                      Dong 1.5 / Rat dong 2.2 / Ket cung 3. Tu ~x1.5 mang bat dau tac (xem DO KHOP CAMERA).
+  Dang nhu cau      : deu, hoac tang dot bien giua kich ban (0.5 -> 1.5 -> 0.5)
+  Xe uu tien        : so luong 0..20, chon loai, tuyen thiet ke hoac NGAU NHIEN (>=2 nut den), khoang gio xuat hien
+  Seed              : cung seed = cung kich ban, nen baseline va lan chay co thuat toan doi chieu cong bang
+  Dong lenh: python monitor.py --record --scenario custom --custom file.json --algo mp --ev 3 --seed 7 --out kq.json --tod-mode on --clock 12:00
+  (file.json vi du: {"density":1.4,"od_mode":"camera","mix":"hcmc","n_ev":4,"ev_route":"random","end":600})
+
+DO KHOP CAMERA (camera/demand_calib.json -> "fit"; PCU trung binh trong 17 vung camera, den co dinh, khong xe uu tien)
+  khung gio            tong PCU that / mo phong   vung lech trong +-50 %   lech TB (nhan)
+  ngay thuong khuya         8.5 /  7.9                 13/17                 x1.26
+  ngay thuong sang som     17.2 / 19.1                 11/17                 x1.36
+  ngay thuong cao diem s   45.3 / 50.2                  9/17                 x1.55
+  ngay thuong trua         55.7 / 49.1                  8/17                 x1.98
+  ngay thuong chieu        51.6 / 47.9                  6/17                 x1.61
+  ngay thuong cao diem c   37.6 / 39.2                  4/17                 x2.57
+  ngay thuong toi          18.4 / 20.1                  9/17                 x1.69
+  cuoi tuan                tong khop +-10 %, 4-12/17 vung, lech TB x1.38..x2.07
+  -> TONG luong xe khop o moi khung gio; TUNG VUNG lech trung binh 1.3-2.6 lan. Ly do da biet:
+   1. Mang chi co 2 lan moi chieu, duong that rong hon (vd Le Duan 3 lan/chieu theo NTK). Camera dem xe tren ca be rong that,
+      mo phong phai don so xe do vao 2 lan -> o nut den, hang cho mo phong dai hon that con xe xa ra it hon
+      (vd vung truoc J26 tren E0_1, vung truoc C1). Hieu chuan luu luong khong sua duoc dieu nay.
+   2. Ban ngay (trua, chieu, cao diem chieu), day cho khop het thi cum nut khong den co canh rat ngan quanh J15
+      (Nguyen Du x Dong Khoi, J12, J18) tac cung -> bo hieu chuan phat moi xe bi teleport va chon muc it tac hon,
+      nen mat do mo phong ban ngay hoi thap hon that o mot so vung.
+   3. Vung ngan (14 m truoc K0, 23 m E27) dao dong nhieu; so do that la muc toi thieu (bo sot xe may).
+  Muon khop tot hon: nhap so lan / be rong that cua tung duong vao network_src/v10.edg.xml (numLanes, width), chay lai
+  network_src/build_v10.py, roi python calibrate_demand.py.
+
+DQN (rl_model.pt) TREN V10
+  Mo hinh van la ban huan luyen tren mang v6 (chi o to). Dac trung dau vao (hang doi, tai) gio tinh bang PCU nen voi
+  luong camera + xe may van dung duoc. Kiem tra tren 3 kich ban kiem dinh v10 (luong camera, xe may, gio ngau nhien):
+     time loss TB: den co dinh 63.8 s | den cam ung 45.1 s | Max-Pressure 43.8 s | DQN 41.1 s  -> DQN van tot nhat.
+  Huan luyen lai tren v10 (luong camera, ~30-40 s/tap): python train_rl.py --bc 20 --episodes 80 --out rl_v10.pt
+  roi chay: python run.py ... --algo rl --model rl_v10.pt
+
+KET QUA V10 (results_v10_camera.jsonl, seed 101; xem tung lan chay bang python summarize.py results_v10_camera.jsonl)
+  * 0 lan hai huong xung dot cung xanh trong 47 lan chay (17 kich ban x mp+EVv10, 6 kich ban camera x 5 cau hinh).
+  * Lop uu tien giam giay dung cua xe uu tien: vd s17 (07:30) 154 s -> 0 s; s16 105 s -> 0 s; s19 (18:00, mang da tac)
+    347 s -> 26 s (EVv7) / 77 s (EVv10).
+  * EVv10 (chi biet hang doi o doan co camera) so voi EVv7 (biet het): bang nhau o 4/6 kich ban camera, kem hon o s19
+    (77 s vs 26 s dung), tot hon o s20 (15 s vs 83 s) -> camera that du cho lop uu tien o muc mo phong nay.
+  * s19 va s20 (x1.5) co 8-19 xe bi teleport: mang tac, dung voi gioi han o DO KHOP CAMERA muc 1-2.
+  Ket qua v8 cu (mang v6): ket_qua_cu_v8/.
+

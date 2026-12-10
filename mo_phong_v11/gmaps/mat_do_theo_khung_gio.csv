@@ -1,0 +1,101 @@
+﻿day,period,segment,street,direction,length_m,google,sim,speed_ratio,veh_per_km,pcu_per_km,n_frames
+weekday,noon,Nam Kỳ Khởi Nghĩa,Nam Kỳ Khởi Nghĩa,one-way,369.4,2.148,1.71,0.74,42.8,35.5,4
+weekday,noon,Nguyễn Thị Minh Khai - làn phía trên-trái ảnh,Nguyễn Thị Minh Khai,one-way,420.4,2.192,1.37,0.83,35.5,29.4,4
+weekday,noon,Nguyễn Thị Minh Khai - làn phía dưới-phải ảnh,Nguyễn Thị Minh Khai,one-way,420.4,2.065,1.37,0.83,35.5,29.4,4
+weekday,noon,Alexandre - làn phía trên-trái ảnh,Alexandre de Rhodes,SW,260.2,1.055,1.17,0.92,3.7,4.0,4
+weekday,noon,Alexandre - làn phía dưới-phải ảnh,Alexandre de Rhodes,NE,258.1,1.585,1.76,0.74,19.6,18.1,4
+weekday,noon,Lê Duẩn 1 - làn phía trên-trái ảnh,Lê Duẩn (J21-J8),SW,215.3,1.894,1.18,0.9,6.7,5.4,4
+weekday,noon,Lê Duẩn 1 - làn phía dưới-phải ảnh,Lê Duẩn (J21-J8),NE,211.2,1.649,1.67,0.77,25.6,20.4,4
+weekday,noon,Lê Duẩn 2 - làn phía trên-trái ảnh,Lê Duẩn (J29-K0),SW,307.5,1.774,1.81,0.7,61.7,50.7,4
+weekday,noon,Lê Duẩn 2 - làn phía dưới-phải ảnh,Lê Duẩn (J29-K0),NE,309.9,1.55,1.36,0.82,33.8,26.8,4
+weekday,noon,Hàn Thuyên,Hàn Thuyên,both,440.8,1.598,1.17,0.89,5.6,4.6,4
+weekday,noon,Nguyễn Du,Nguyễn Du,one-way,380.6,2.182,1.36,0.8,49.0,38.0,4
+weekday,noon,Hai Bà Trưng - làn phía trên-phải ảnh,Hai Bà Trưng,NW,497.1,2.046,2.34,0.54,79.4,65.2,4
+weekday,noon,Hai Bà Trưng - làn phía dưới-trái ảnh,Hai Bà Trưng,SE,496.1,2.643,1.82,0.7,64.1,52.4,4
+weekday,noon,Phạm Ngọc Thạch,Phạm Ngọc Thạch,both,193.6,1.957,1.5,0.79,23.6,18.2,4
+weekday,noon,Platauer,Pasteur,one-way,464.5,1.767,2.84,0.47,104.3,86.2,4
+weekday,noon,Phạm Ngọc Thạch 2,đoạn J15–J3 (tên theo vùng gốc),both,264.8,2.5,1.83,0.69,67.6,62.1,4
+weekday,noon,Paris 1,Công xã Paris (J8-J18),one-way,151.8,1.181,1.01,0.93,14.3,11.1,4
+weekday,noon,Paris 2,Công xã Paris (J29-J12),one-way,155.2,1.343,1.1,0.93,3.6,3.4,4
+weekday,noon,Nguyễn Văn Chiêm - làn phía trên ảnh,Nguyễn Văn Chiêm,SW,144.1,1.411,1.93,0.67,80.6,66.2,4
+weekday,noon,Nguyễn Văn Chiêm - làn phía dưới ảnh,Nguyễn Văn Chiêm,NE,145.7,1.987,3.35,0.28,155.9,136.6,4
+weekday,afternoon,Nam Kỳ Khởi Nghĩa,Nam Kỳ Khởi Nghĩa,one-way,369.4,1.574,1.71,0.73,40.8,32.5,6
+weekday,afternoon,Nguyễn Thị Minh Khai - làn phía trên-trái ảnh,Nguyễn Thị Minh Khai,one-way,420.4,2.091,1.32,0.84,28.8,23.1,6
+weekday,afternoon,Nguyễn Thị Minh Khai - làn phía dưới-phải ảnh,Nguyễn Thị Minh Khai,one-way,420.4,1.865,1.32,0.84,28.8,23.1,6
+weekday,afternoon,Alexandre - làn phía trên-trái ảnh,Alexandre de Rhodes,SW,260.2,1.079,1.17,0.92,2.6,2.8,6
+weekday,afternoon,Alexandre - làn phía dưới-phải ảnh,Alexandre de Rhodes,NE,258.1,1.48,1.97,0.66,35.7,32.1,6
+weekday,afternoon,Lê Duẩn 1 - làn phía trên-trái ảnh,Lê Duẩn (J21-J8),SW,215.3,1.589,1.39,0.85,8.6,7.1,6
+weekday,afternoon,Lê Duẩn 1 - làn phía dưới-phải ảnh,Lê Duẩn (J21-J8),NE,211.2,1.723,1.6,0.77,24.3,20.5,6
+weekday,afternoon,Lê Duẩn 2 - làn phía trên-trái ảnh,Lê Duẩn (J29-K0),SW,307.5,2.671,1.73,0.73,47.2,41.5,6
+weekday,afternoon,Lê Duẩn 2 - làn phía dưới-phải ảnh,Lê Duẩn (J29-K0),NE,309.9,1.703,1.41,0.8,35.0,30.0,6
+weekday,afternoon,Hàn Thuyên,Hàn Thuyên,both,440.8,1.542,1.17,0.9,4.3,3.4,6
+weekday,afternoon,Nguyễn Du,Nguyễn Du,one-way,380.6,2.369,1.58,0.76,60.7,48.8,6
+weekday,afternoon,Hai Bà Trưng - làn phía trên-phải ảnh,Hai Bà Trưng,NW,497.1,3.183,2.49,0.5,116.7,96.2,6
+weekday,afternoon,Hai Bà Trưng - làn phía dưới-trái ảnh,Hai Bà Trưng,SE,496.1,2.639,1.79,0.7,58.1,51.2,6
+weekday,afternoon,Phạm Ngọc Thạch,Phạm Ngọc Thạch,both,193.6,1.946,1.47,0.8,23.3,23.8,6
+weekday,afternoon,Platauer,Pasteur,one-way,464.5,1.612,2.91,0.45,122.1,97.8,6
+weekday,afternoon,Phạm Ngọc Thạch 2,đoạn J15–J3 (tên theo vùng gốc),both,264.8,3.667,2.48,0.47,198.7,171.5,6
+weekday,afternoon,Paris 1,Công xã Paris (J8-J18),one-way,151.8,1.745,1.01,0.92,18.0,13.3,6
+weekday,afternoon,Paris 2,Công xã Paris (J29-J12),one-way,155.2,1.271,1.33,0.85,10.8,10.1,6
+weekday,afternoon,Nguyễn Văn Chiêm - làn phía trên ảnh,Nguyễn Văn Chiêm,SW,144.1,1.268,2.63,0.49,137.6,106.0,6
+weekday,afternoon,Nguyễn Văn Chiêm - làn phía dưới ảnh,Nguyễn Văn Chiêm,NE,145.7,1.679,3.32,0.27,178.0,156.4,6
+weekday,dusk,Nam Kỳ Khởi Nghĩa,Nam Kỳ Khởi Nghĩa,one-way,369.4,2.462,1.32,0.83,14.2,11.8,4
+weekday,dusk,Nguyễn Thị Minh Khai - làn phía trên-trái ảnh,Nguyễn Thị Minh Khai,one-way,420.4,3.819,1.26,0.86,21.8,15.8,4
+weekday,dusk,Nguyễn Thị Minh Khai - làn phía dưới-phải ảnh,Nguyễn Thị Minh Khai,one-way,420.4,3.397,1.26,0.86,21.8,15.8,4
+weekday,dusk,Alexandre - làn phía trên-trái ảnh,Alexandre de Rhodes,SW,260.2,1.651,1.04,0.98,0.6,0.6,4
+weekday,dusk,Alexandre - làn phía dưới-phải ảnh,Alexandre de Rhodes,NE,258.1,2.786,1.49,0.82,9.7,6.9,4
+weekday,dusk,Lê Duẩn 1 - làn phía trên-trái ảnh,Lê Duẩn (J21-J8),SW,215.3,2.391,1.28,0.89,5.3,4.0,4
+weekday,dusk,Lê Duẩn 1 - làn phía dưới-phải ảnh,Lê Duẩn (J21-J8),NE,211.2,2.667,1.55,0.81,26.5,21.9,4
+weekday,dusk,Lê Duẩn 2 - làn phía trên-trái ảnh,Lê Duẩn (J29-K0),SW,307.5,2.743,2.16,0.62,74.1,63.0,4
+weekday,dusk,Lê Duẩn 2 - làn phía dưới-phải ảnh,Lê Duẩn (J29-K0),NE,309.9,1.979,1.51,0.78,38.0,31.1,4
+weekday,dusk,Hàn Thuyên,Hàn Thuyên,both,440.8,1.396,1.13,0.92,3.6,3.2,4
+weekday,dusk,Nguyễn Du,Nguyễn Du,one-way,380.6,2.481,1.45,0.78,54.2,43.3,4
+weekday,dusk,Hai Bà Trưng - làn phía trên-phải ảnh,Hai Bà Trưng,NW,497.1,3.001,2.28,0.58,77.2,61.0,4
+weekday,dusk,Hai Bà Trưng - làn phía dưới-trái ảnh,Hai Bà Trưng,SE,496.1,3.201,2.41,0.55,101.3,86.6,4
+weekday,dusk,Phạm Ngọc Thạch,Phạm Ngọc Thạch,both,193.6,2.581,1.25,0.87,15.8,11.8,4
+weekday,dusk,Platauer,Pasteur,one-way,464.5,2.753,2.66,0.52,84.7,70.0,4
+weekday,dusk,Phạm Ngọc Thạch 2,đoạn J15–J3 (tên theo vùng gốc),both,264.8,3.0,2.14,0.58,142.9,125.6,4
+weekday,dusk,Paris 1,Công xã Paris (J8-J18),one-way,151.8,1.566,1.03,0.92,13.8,10.0,4
+weekday,dusk,Paris 2,Công xã Paris (J29-J12),one-way,155.2,1.214,1.1,0.95,2.4,2.7,4
+weekday,dusk,Nguyễn Văn Chiêm - làn phía trên ảnh,Nguyễn Văn Chiêm,SW,144.1,1.823,2.25,0.58,88.0,68.8,4
+weekday,dusk,Nguyễn Văn Chiêm - làn phía dưới ảnh,Nguyễn Văn Chiêm,NE,145.7,2.063,2.33,0.57,63.1,59.3,4
+weekday,night,Nam Kỳ Khởi Nghĩa,Nam Kỳ Khởi Nghĩa,one-way,369.4,1.442,1.3,0.88,5.1,5.0,10
+weekday,night,Nguyễn Thị Minh Khai - làn phía trên-trái ảnh,Nguyễn Thị Minh Khai,one-way,420.4,1.367,1.08,0.92,8.4,6.2,10
+weekday,night,Nguyễn Thị Minh Khai - làn phía dưới-phải ảnh,Nguyễn Thị Minh Khai,one-way,420.4,1.206,1.08,0.92,8.4,6.2,10
+weekday,night,Alexandre - làn phía trên-trái ảnh,Alexandre de Rhodes,SW,260.2,1.033,1.01,1.0,0.1,0.1,10
+weekday,night,Alexandre - làn phía dưới-phải ảnh,Alexandre de Rhodes,NE,258.1,1.32,1.35,0.87,6.1,4.8,10
+weekday,night,Lê Duẩn 1 - làn phía trên-trái ảnh,Lê Duẩn (J21-J8),SW,215.3,1.303,1.11,0.93,2.4,2.9,10
+weekday,night,Lê Duẩn 1 - làn phía dưới-phải ảnh,Lê Duẩn (J21-J8),NE,211.2,1.294,1.27,0.89,9.1,8.2,10
+weekday,night,Lê Duẩn 2 - làn phía trên-trái ảnh,Lê Duẩn (J29-K0),SW,307.5,1.314,1.31,0.86,19.7,15.4,10
+weekday,night,Lê Duẩn 2 - làn phía dưới-phải ảnh,Lê Duẩn (J29-K0),NE,309.9,1.212,1.22,0.87,17.2,13.6,10
+weekday,night,Hàn Thuyên,Hàn Thuyên,both,440.8,1.311,1.09,0.95,1.7,1.4,10
+weekday,night,Nguyễn Du,Nguyễn Du,one-way,380.6,1.61,1.4,0.79,40.3,34.6,10
+weekday,night,Hai Bà Trưng - làn phía trên-phải ảnh,Hai Bà Trưng,NW,497.1,1.355,1.37,0.82,18.0,14.9,10
+weekday,night,Hai Bà Trưng - làn phía dưới-trái ảnh,Hai Bà Trưng,SE,496.1,1.52,1.56,0.77,32.3,27.5,10
+weekday,night,Phạm Ngọc Thạch,Phạm Ngọc Thạch,both,193.6,1.493,1.09,0.93,8.9,7.2,10
+weekday,night,Platauer,Pasteur,one-way,464.5,1.253,1.5,0.8,23.4,20.0,10
+weekday,night,Phạm Ngọc Thạch 2,đoạn J15–J3 (tên theo vùng gốc),both,264.8,1.4,1.21,0.88,21.6,19.2,10
+weekday,night,Paris 1,Công xã Paris (J8-J18),one-way,151.8,1.0,1.05,0.92,13.3,11.8,10
+weekday,night,Paris 2,Công xã Paris (J29-J12),one-way,155.2,1.249,1.0,0.97,1.2,0.8,10
+weekday,night,Nguyễn Văn Chiêm - làn phía trên ảnh,Nguyễn Văn Chiêm,SW,144.1,1.0,2.23,0.61,86.4,75.5,9
+weekday,night,Nguyễn Văn Chiêm - làn phía dưới ảnh,Nguyễn Văn Chiêm,NE,145.7,1.0,1.13,0.9,10.2,9.0,9
+weekday,midnight,Nam Kỳ Khởi Nghĩa,Nam Kỳ Khởi Nghĩa,one-way,369.4,1.235,1.13,0.93,2.9,2.6,5
+weekday,midnight,Nguyễn Thị Minh Khai - làn phía trên-trái ảnh,Nguyễn Thị Minh Khai,one-way,420.4,1.104,1.06,0.94,7.5,6.8,4
+weekday,midnight,Nguyễn Thị Minh Khai - làn phía dưới-phải ảnh,Nguyễn Thị Minh Khai,one-way,420.4,1.125,1.06,0.94,7.5,6.8,4
+weekday,midnight,Alexandre - làn phía trên-trái ảnh,Alexandre de Rhodes,SW,260.2,1.0,1.01,0.99,0.4,0.3,4
+weekday,midnight,Alexandre - làn phía dưới-phải ảnh,Alexandre de Rhodes,NE,258.1,1.312,1.31,0.89,3.2,2.5,4
+weekday,midnight,Lê Duẩn 1 - làn phía trên-trái ảnh,Lê Duẩn (J21-J8),SW,215.3,1.17,1.14,0.93,2.1,1.6,5
+weekday,midnight,Lê Duẩn 1 - làn phía dưới-phải ảnh,Lê Duẩn (J21-J8),NE,211.2,1.233,1.16,0.93,2.8,2.1,5
+weekday,midnight,Lê Duẩn 2 - làn phía trên-trái ảnh,Lê Duẩn (J29-K0),SW,307.5,1.228,1.16,0.93,5.8,4.6,5
+weekday,midnight,Lê Duẩn 2 - làn phía dưới-phải ảnh,Lê Duẩn (J29-K0),NE,309.9,1.225,1.12,0.92,5.2,4.1,5
+weekday,midnight,Hàn Thuyên,Hàn Thuyên,both,440.8,1.0,1.09,0.93,1.6,1.5,4
+weekday,midnight,Nguyễn Du,Nguyễn Du,one-way,380.6,1.24,1.23,0.87,14.2,12.2,5
+weekday,midnight,Hai Bà Trưng - làn phía trên-phải ảnh,Hai Bà Trưng,NW,497.1,1.334,1.24,0.88,6.8,5.7,5
+weekday,midnight,Hai Bà Trưng - làn phía dưới-trái ảnh,Hai Bà Trưng,SE,496.1,1.219,1.26,0.87,10.7,9.1,5
+weekday,midnight,Phạm Ngọc Thạch,Phạm Ngọc Thạch,both,193.6,1.499,1.12,0.92,9.7,8.1,5
+weekday,midnight,Platauer,Pasteur,one-way,464.5,1.123,1.33,0.86,10.2,8.2,5
+weekday,midnight,Phạm Ngọc Thạch 2,đoạn J15–J3 (tên theo vùng gốc),both,264.8,1.0,1.01,0.96,6.1,5.0,5
+weekday,midnight,Paris 1,Công xã Paris (J8-J18),one-way,151.8,1.0,1.01,0.94,5.0,4.0,5
+weekday,midnight,Paris 2,Công xã Paris (J29-J12),one-way,155.2,1.139,1.0,1.0,0.0,0.0,4
+weekday,midnight,Nguyễn Văn Chiêm - làn phía trên ảnh,Nguyễn Văn Chiêm,SW,144.1,1.75,2.18,0.62,59.0,48.9,4
+weekday,midnight,Nguyễn Văn Chiêm - làn phía dưới ảnh,Nguyễn Văn Chiêm,NE,145.7,1.166,1.01,0.95,3.7,2.7,4

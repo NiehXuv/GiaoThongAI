@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- HCMC mixed-traffic vehicle types for the mo_phong_v8 SUMO model (designed 2026-11-10 by the CAP-08 data side).
+
+     HOW TO USE
+       1. Load as an additional file, or paste the <vType>/<vTypeDistribution> blocks into the routes (scenarios.py VTYPES).
+       2. Give background flows type="hcmc_mix" instead of type="car"; SUMO then draws each vehicle's type from the mix.
+       3. Run SUMO with the SUBLANE model so motorbikes can ride side by side and filter between cars:
+              SUMO option lateral-resolution = 0.8 (with two dashes in front on the command line);
+              lanes in hcm_v6 are 3.2 m wide -> 4 sublanes of 0.8 m
+          Without it every motorbike takes a whole lane like a car, and capacity is badly underestimated.
+       4. Emergency vehicles keep their existing ev_* types (vClass emergency).
+       5. Keep step-length = 0.5 s (as run.py does): the motorbike reaction time tau = 0.8 s must not be shorter than a step.
+
+     SIZES: common models on District 1 roads. Motorbike = Honda Wave / Vision / Air Blade class (1.85-1.95 m x 0.7 m);
+     car = 4-5 seat sedan / small SUV; bus = HCMC city bus (10.5-12 m); "truck" = what our camera detector calls truck,
+     which on these streets is mostly vans, minibuses and light trucks (the COCO detector labels vans as trucks).
+
+     MIX (vTypeDistribution below) = PROVISIONAL, from our camera counts, daytime 07-18, 15 cameras, 7-10 Nov,
+     1.29 M detections: motorbike 43.0 %, car 49.6 %, bus 2.6 %, truck/van 4.8 % (night: 37 / 55 / 2 / 6 %).
+     The detector misses many small or bunched-up motorbikes, so 43 % is a LOWER BOUND for motorbikes. Replace the
+     probabilities with the manually checked shares (CAP-08 Stage 8) when they exist; per-road shares are in
+     study/density_by_period.csv (columns motorcycle/car/bus/truck per camera and period).
+
+     PCU used by the data side (study.py): motorbike 0.3, car 1.0, bus 2.5, truck 2.5.
+-->
+<additional>
+    <!-- maxSpeed is the vehicle's own limit; the lane speed limit (11.11 m/s = 40 km/h in hcm_v6) still caps it. -->
+    <vType id="motorbike" vClass="motorcycle" guiShape="motorcycle" color="1,0.8,0"
+           length="1.9" width="0.7" height="1.1" minGap="0.5"
+           maxSpeed="13.9" speedFactor="normc(1.0,0.15,0.6,1.4)"
+           accel="3.0" decel="5.0" emergencyDecel="7.0" sigma="0.5" tau="0.8"
+           latAlignment="arbitrary" minGapLat="0.3" maxSpeedLat="1.5"
+           lcSublane="2.0" lcPushy="0.5" lcAssertive="1.5"/>
+
+    <vType id="car" vClass="passenger" guiShape="passenger" color="0,0.4,1"
+           length="4.5" width="1.8" height="1.5" minGap="2.0"
+           maxSpeed="13.9" speedFactor="normc(1.0,0.1,0.7,1.3)"
+           accel="2.6" decel="4.5" emergencyDecel="7.0" sigma="0.5" tau="1.0"
+           latAlignment="center" minGapLat="0.5" maxSpeedLat="1.0"/>
+
+    <vType id="bus" vClass="bus" guiShape="bus" color="0,0.6,0.3"
+           length="11.0" width="2.5" height="3.2" minGap="2.5"
+           maxSpeed="11.1" accel="1.2" decel="4.0" emergencyDecel="6.0" sigma="0.3" tau="1.2"
+           latAlignment="center" minGapLat="0.6" maxSpeedLat="0.6"/>
+
+    <vType id="van_truck" vClass="delivery" guiShape="delivery" color="0.6,0.6,0.6"
+           length="6.0" width="2.0" height="2.4" minGap="2.0"
+           maxSpeed="13.9" accel="2.0" decel="4.5" emergencyDecel="6.5" sigma="0.4" tau="1.1"
+           latAlignment="center" minGapLat="0.5" maxSpeedLat="0.8"/>
+
+    <!-- provisional mix (see header); probabilities are normalised by SUMO -->
+    <vTypeDistribution id="hcmc_mix" vTypes="motorbike car bus van_truck" probabilities="0.430 0.496 0.026 0.048"/>
+</additional>

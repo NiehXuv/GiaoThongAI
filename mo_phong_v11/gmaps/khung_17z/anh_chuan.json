@@ -1,0 +1,115 @@
+{
+ "capturedAt": "2026-12-03T01:07:11.248Z",
+ "tabId": 1182465833,
+ "image": "GoogleMapsTraffic/traffic_map_2026-12-03T01-07-11-220Z.png",
+ "polygon": [
+  [
+   10.779565911463768,
+   106.69480184317257
+  ],
+  [
+   10.775580592035643,
+   106.69901354352427
+  ],
+  [
+   10.779198355743814,
+   106.70242820931821
+  ],
+  [
+   10.782761422626416,
+   106.7020056020773
+  ],
+  [
+   10.783507247167986,
+   106.70107892236823
+  ],
+  [
+   10.783175646782215,
+   106.69807631870816
+  ]
+ ],
+ "polygonCropPixels": [
+  [
+   0.35,
+   482.62
+  ],
+  [
+   383.29,
+   983.79
+  ],
+  [
+   688.51,
+   553.16
+  ],
+  [
+   656.04,
+   101.45
+  ],
+  [
+   572.38,
+   0.94
+  ],
+  [
+   296.09,
+   31.71
+  ]
+ ],
+ "cropBoundsInSourcePixels": {
+  "left": 267,
+  "top": 75,
+  "width": 690,
+  "height": 985
+ },
+ "outputSizePixels": [
+  690,
+  985
+ ],
+ "coordinateFrameVersion": 3,
+ "isReferenceCapture": true,
+ "outsidePolygonIsTransparent": true,
+ "cameraPresetVersion": 3,
+ "mapView": [
+  10.7797183,
+  106.7024896,
+  17,
+  "z",
+  0,
+  0,
+  0
+ ],
+ "calibrationMaxFitErrorPixels": 5.5596733266712866,
+ "extensionVersion": "2.5.0",
+ "captureTrigger": "start",
+ "refreshedBeforeCapture": true,
+ "refreshWaitSeconds": null,
+ "refreshMilliseconds": null,
+ "frameHash": "690x985-69e99012",
+ "sameAsPreviousFrame": false,
+ "polygonCropPixelsImageMatched": [
+  [
+   -5.38,
+   485.02
+  ],
+  [
+   381.64,
+   906.35
+  ],
+  [
+   686.94,
+   528.37
+  ],
+  [
+   651.19,
+   158.53
+  ],
+  [
+   569.48,
+   78.75
+  ],
+  [
+   298.95,
+   106.11
+  ]
+ ],
+ "note": "polygonCropPixels do tien ich tinh lech toi ~78 px (luong chup tab co vien den nen ti le khac anh hieu chuan); polygonCropPixelsImageMatched = 6 dinh cua anh chuan cu chuyen sang anh nay bang so khop anh (sai so ~0.5 px), dung de doi toa do."
+}
